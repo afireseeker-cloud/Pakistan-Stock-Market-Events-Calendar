@@ -35,7 +35,7 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-11-29T00:17:09Z"
+      "last_sync": "2026-11-30T00:39:03Z"
     },
     "current_account": {
       "unit": "USD million",
@@ -72,7 +72,7 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-11-29T00:17:09Z"
+      "last_sync": "2026-11-30T00:39:03Z"
     },
     "cpi_yoy": {
       "unit": "percent",
@@ -126,7 +126,7 @@
     }
   },
   "_about": "Macro values fetched directly from SBP and PBS by fetch_macro_values.py. attach_finhisaab_values.py prefers these over data/finhisaab_values.json.",
-  "generated_at": "2026-11-29T00:17:16Z",
+  "generated_at": "2026-11-30T00:39:10Z",
   "failures": [
     "CPI 2026-10: press release not found"
   ]
