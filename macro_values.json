@@ -35,7 +35,7 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-12-01T09:15:43Z"
+      "last_sync": "2026-12-02T16:51:05Z"
     },
     "current_account": {
       "unit": "USD million",
@@ -72,7 +72,7 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-12-01T09:15:43Z"
+      "last_sync": "2026-12-02T16:51:05Z"
     },
     "cpi_yoy": {
       "unit": "percent",
@@ -95,9 +95,15 @@
           "value": 10.26,
           "source": "pbs",
           "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Press-Release-September-2026.pdf"
+        },
+        {
+          "period": "2026-11",
+          "value": 9.74,
+          "source": "pbs",
+          "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Press-Release-November-2026.pdf"
         }
       ],
-      "last_sync": "2026-10-18T15:38:45Z"
+      "last_sync": "2026-12-02T16:51:14Z"
     },
     "policy_rate": {
       "unit": "percent",
@@ -126,7 +132,7 @@
     }
   },
   "_about": "Macro values fetched directly from SBP and PBS by fetch_macro_values.py. attach_finhisaab_values.py prefers these over data/finhisaab_values.json.",
-  "generated_at": "2026-12-01T09:15:52Z",
+  "generated_at": "2026-12-02T16:51:14Z",
   "failures": [
     "CPI 2026-10: press release not found"
   ]
