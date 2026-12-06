@@ -395,13 +395,15 @@ INFO: 11/31 rows unclassified (expected -- most PSX announcements are disclosure
 INFO: 1 cancelled/revoked events detected: [('GLOT', 'Board Meeting')]
 
 DONE: 6709 unique events written to events_psx_announcements.jsonl (93 duplicates dropped)
-OK    PSX announcements (169s)
+OK    PSX announcements (189s)
 
 ============================================================
 RUNNING: PSX notices
 ============================================================
 INFO: fetching 2026-09-06 to 2026-10-06...
+WARNING: fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/announcements. Retrying in 1s...
 INFO: page 1 (offset=0): 51 rows
+WARNING: fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/announcements. Retrying in 1s...
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
 INFO: page 4 (offset=150): 26 rows
@@ -411,6 +413,7 @@ INFO: 3 IPO-related notices found: [('2026-09-16', 'ipo_listing', 'LISTING OF NA
 INFO: 1 IPO-related notices found: [('2026-09-08', 'ipo_subscription', 'KTrade Securities Limited Public Subscription Resu')]
 INFO: fetching 2026-10-07 to 2026-11-06...
 INFO: page 1 (offset=0): 51 rows
+WARNING: fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/announcements. Retrying in 1s...
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
 INFO: page 4 (offset=150): 22 rows
@@ -427,7 +430,7 @@ INFO: 2 IPO-related notices found: [('2026-11-23', 'ipo_listing', 'LISTING OF AB
 INFO: 2 IPO-related notices found: [('2026-11-12', 'ipo_listing', 'LISTING OF RATED PRIVATELY PLACED UNSECURED & SUBO'), ('2026-11-10', 'ipo_subscription', 'TOpline Secrities Limited Initial Public Offering ')]
 
 DONE: 527 unique events written to events_psx_notices.jsonl (4 duplicates dropped)
-OK    PSX notices (14s)
+OK    PSX notices (19s)
 
 ============================================================
 RUNNING: PSX payouts
@@ -443,7 +446,7 @@ WARNING: skipped malformed payout row: time data '13/13/2025' does not match for
 INFO: 1/25 rows skipped as malformed
 
 DONE: 758 unique payout events written to events_psx_payouts.jsonl (4 duplicates dropped)
-OK    PSX payouts (34s)
+OK    PSX payouts (35s)
 
 ============================================================
 RUNNING: Merge all sources
@@ -483,198 +486,254 @@ OK    Merge all sources (0s)
 ============================================================
 RUNNING: Meeting date extraction (text + vision OCR)
 ============================================================
-INFO: 165 events eligible (7354 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname M identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
-  warnings.warn("tzname {tzname} identified but not understood.  "
-  [1/165] HTL: text
-  [2/165] ARPL: vision
-  [3/165] EPQL: text
-  [4/165] TREET: vision
-  [5/165] SYS: vision
-  [6/165] QUET: vision
-  [7/165] RPL: unresolved
-  [8/165] PAKD: vision
-  [9/165] ENGROH: unresolved
-  [10/165] BOK: vision
-  [11/165] UDPL: vision
-  [12/165] UBL: vision
-  [13/165] PAKT: vision
-  [14/165] BAPL: vision
-  [15/165] SNGP: vision
-  [16/165] GLOT: unresolved
-  [17/165] TREET: vision
-  [18/165] MCB: vision
-  [19/165] CPHL: unresolved
-  [20/165] FTMM: vision
-INFO: 20/165 processed -- 2 via text, 14 via vision
-  [21/165] BAPL: unresolved
-  [22/165] MSOT: unresolved
-  [23/165] MCBIM: unresolved
-  [24/165] STYLERS: unresolved
-  [25/165] CPHL: unresolved
-  [26/165] ASTM: unresolved
-  [27/165] DSL: unresolved
-  [28/165] JATM: unresolved
-  [29/165] GDL: vision
-  [30/165] EXIDE: unresolved
-  [31/165] SBL: unresolved
-  [32/165] YOUW: unresolved
-  [33/165] AKDSL: unresolved
-  [34/165] DAAG: unresolved
-  [35/165] ICCI: unresolved
-  [36/165] AHCL: unresolved
-  [37/165] ZAHID: unresolved
-  [38/165] CCM: unresolved
-  [39/165] NNAR: unresolved
-  [40/165] SRR: unresolved
-INFO: 40/165 processed -- 2 via text, 15 via vision
-  [41/165] GRR: unresolved
-  [42/165] DCR: unresolved
-  [43/165] PACE: unresolved
-  [44/165] ASTL: unresolved
-  [45/165] UDPL: unresolved
-  [46/165] LPGL: unresolved
-  [47/165] FCSC: unresolved
-  [48/165] CWHC: unresolved
-  [49/165] MDTL: unresolved
-  [50/165] FNEL: unresolved
-  [51/165] MSOT: unresolved
-  [52/165] AGHA: unresolved
-  [53/165] BUXL: unresolved
-  [54/165] KOSM: unresolved
-  [55/165] TOWL: unresolved
-  [56/165] BCL: unresolved
-  [57/165] PIBTL: unresolved
-  [58/165] PNSC: unresolved
-  [59/165] INKL: unresolved
-  [60/165] UBDL: unresolved
-INFO: 60/165 processed -- 2 via text, 15 via vision
-  [61/165] BFAGRO: unresolved
-  [62/165] ICL: unresolved
-  [63/165] NSRM: unresolved
-  [64/165] FTMM: unresolved
-  [65/165] TREET: unresolved
-  [66/165] KOIL: unresolved
-  [67/165] SHCM: unresolved
-  [68/165] ARCTM: unresolved
-  [69/165] PSO: unresolved
-  [70/165] KOHE: unresolved
-  [71/165] TREET: unresolved
-  [72/165] FTMM: unresolved
-  [73/165] IREIT: unresolved
-  [74/165] TREET: unresolved
-  [75/165] IMAGE: unresolved
-  [76/165] TSMF: unresolved
-  [77/165] FTSM: unresolved
-  [78/165] TBL: unresolved
-  [79/165] WASL: unresolved
-  [80/165] CNERGY: unresolved
-INFO: 80/165 processed -- 2 via text, 15 via vision
-  [81/165] ISIL: unresolved
-  [82/165] SHDT: unresolved
-  [83/165] BECO: unresolved
-  [84/165] SPL: unresolved
-  [85/165] GIL: unresolved
-  [86/165] SGABL: unresolved
-  [87/165] BFMOD: unresolved
-  [88/165] IDRT: unresolved
-  [89/165] FFL: unresolved
-  [90/165] BBFL: unresolved
-  [91/165] HAFL: unresolved
-  [92/165] BTL: unresolved
-  [93/165] FASM: unresolved
-  [94/165] BHAT: unresolved
-  [95/165] ELCM: unresolved
-  [96/165] ADMM: unresolved
-  [97/165] GIL: unresolved
-  [98/165] PRWM: unresolved
-  [99/165] ORM: unresolved
-  [100/165] PGLC: unresolved
-INFO: 100/165 processed -- 2 via text, 15 via vision
-  [101/165] STML: unresolved
-  [102/165] HAFL: unresolved
-  [103/165] IMS: unresolved
-  [104/165] SOYASUP: unresolved
-  [105/165] DINT: unresolved
-  [106/165] MUGHAL: unresolved
-  [107/165] CSAP: unresolved
-  [108/165] NCL: unresolved
-  [109/165] GEMMEL: unresolved
-  [110/165] KOHC: unresolved
-  [111/165] PTL: unresolved
-  [112/165] SARC: unresolved
-  [113/165] MFFL: unresolved
-  [114/165] LOADS: unresolved
-  [115/165] APL: unresolved
-  [116/165] 786: unresolved
-  [117/165] ITANZ: unresolved
-  [118/165] THCCL: unresolved
-  [119/165] MACTER: unresolved
-  [120/165] PREMA: unresolved
-INFO: 120/165 processed -- 2 via text, 15 via vision
-  [121/165] BIFO: unresolved
-  [122/165] JVDC: unresolved
-  [123/165] OML: unresolved
-  [124/165] FANM: unresolved
-  [125/165] AGIL: unresolved
-  [126/165] DEL: unresolved
-  [127/165] JDMT: unresolved
-  [128/165] EMCO: unresolved
-  [129/165] ALTN: unresolved
-  [130/165] ECOP: unresolved
-  [131/165] NICL: unresolved
-  [132/165] PPL: unresolved
-  [133/165] ZAHID: unresolved
-  [134/165] FFC: unresolved
-  [135/165] ENGROH: unresolved
-  [136/165] HUBC: unresolved
-  [137/165] ZTL: unresolved
-  [138/165] GGGL: unresolved
-  [139/165] IBLHL: unresolved
-  [140/165] DNCC: unresolved
-INFO: 140/165 processed -- 2 via text, 15 via vision
-  [141/165] FLYNG: unresolved
-  [142/165] UDLI: unresolved
-  [143/165] ATRL: unresolved
-  [144/165] FCL: unresolved
-  [145/165] FCL: unresolved
-  [146/165] SHEZ: unresolved
-  [147/165] SSGC: unresolved
-  [148/165] INIL: unresolved
-  [149/165] HUMNL: unresolved
-  [150/165] GGGL: unresolved
-  [151/165] ZAL: unresolved
-  [152/165] HRPL: unresolved
-  [153/165] GTYR: unresolved
-  [154/165] AGIC: unresolved
-  [155/165] NETSOL: unresolved
-  [156/165] ALAC: unresolved
-  [157/165] AHL: unresolved
-  [158/165] STCL: unresolved
-  [159/165] LSEFSL: unresolved
-  [160/165] LSECL: unresolved
-INFO: 160/165 processed -- 2 via text, 15 via vision
-  [161/165] LSEVL: unresolved
-  [162/165] AHL: unresolved
-  [163/165] MUREB: unresolved
-  [164/165] PRL: unresolved
-  [165/165] GADT: vision
+INFO: 147 events eligible (7372 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
+  [1/147] RPL: vision
+  [2/147] ENGROH: unresolved
+  [3/147] GLOT: unresolved
+  [4/147] CPHL: unresolved
+  [5/147] BAPL: unresolved
+  [6/147] MSOT: unresolved
+  [7/147] MCBIM: unresolved
+  [8/147] STYLERS: vision
+  [9/147] CPHL: unresolved
+  [10/147] ASTM: unresolved
+WARNING: https://dps.psx.com.pk/download/document/290180.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290180.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/290180.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290180.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/290180.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290180.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/290180.pdf after 3 fetch attempts
+  [11/147] DSL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/290175.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290175.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/290175.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290175.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/290175.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290175.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/290175.pdf after 3 fetch attempts
+  [12/147] JATM: unresolved
+  [13/147] EXIDE: unresolved
+  [14/147] SBL: unresolved
+  [15/147] YOUW: unresolved
+WARNING: https://dps.psx.com.pk/download/document/290083.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290083.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/290083.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290083.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/290083.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290083.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/290083.pdf after 3 fetch attempts
+  [16/147] AKDSL: unresolved
+  [17/147] DAAG: vision
+WARNING: https://dps.psx.com.pk/download/document/290061.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290061.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/290061.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290061.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/290061.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290061.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/290061.pdf after 3 fetch attempts
+  [18/147] ICCI: unresolved
+  [19/147] AHCL: unresolved
+  [20/147] ZAHID: unresolved
+INFO: 20/147 processed -- 0 via text, 3 via vision
+  [21/147] CCM: unresolved
+  [22/147] NNAR: unresolved
+  [23/147] SRR: unresolved
+  [24/147] GRR: unresolved
+  [25/147] DCR: unresolved
+WARNING: https://dps.psx.com.pk/download/document/290001.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290001.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/290001.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290001.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/290001.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290001.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/290001.pdf after 3 fetch attempts
+  [26/147] PACE: unresolved
+  [27/147] ASTL: unresolved
+  [28/147] UDPL: unresolved
+  [29/147] LPGL: unresolved
+  [30/147] FCSC: unresolved
+  [31/147] CWHC: unresolved
+  [32/147] MDTL: unresolved
+  [33/147] FNEL: unresolved
+  [34/147] MSOT: unresolved
+  [35/147] AGHA: unresolved
+  [36/147] BUXL: unresolved
+  [37/147] KOSM: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289925.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289925.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289925.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289925.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289925.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289925.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289925.pdf after 3 fetch attempts
+  [38/147] TOWL: unresolved
+  [39/147] BCL: unresolved
+  [40/147] PIBTL: unresolved
+INFO: 40/147 processed -- 0 via text, 3 via vision
+  [41/147] PNSC: unresolved
+  [42/147] INKL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289901.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289901.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289901.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289901.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289901.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289901.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289901.pdf after 3 fetch attempts
+  [43/147] UBDL: unresolved
+  [44/147] BFAGRO: unresolved
+  [45/147] ICL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289872.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289872.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289872.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289872.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289872.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289872.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289872.pdf after 3 fetch attempts
+  [46/147] NSRM: unresolved
+  [47/147] FTMM: unresolved
+  [48/147] TREET: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289857.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289857.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289857.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289857.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289857.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289857.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289857.pdf after 3 fetch attempts
+  [49/147] KOIL: unresolved
+  [50/147] SHCM: unresolved
+  [51/147] ARCTM: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289819.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289819.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289819.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289819.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289819.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289819.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289819.pdf after 3 fetch attempts
+  [52/147] PSO: unresolved
+  [53/147] KOHE: unresolved
+  [54/147] TREET: unresolved
+  [55/147] FTMM: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289792.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289792.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289792.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289792.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289792.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289792.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289792.pdf after 3 fetch attempts
+  [56/147] IREIT: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289791.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289791.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289791.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289791.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289791.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289791.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289791.pdf after 3 fetch attempts
+  [57/147] TREET: unresolved
+  [58/147] IMAGE: unresolved
+  [59/147] TSMF: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289786.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289786.pdf. Retrying in 1s...
+  [60/147] FTSM: unresolved
+INFO: 60/147 processed -- 0 via text, 3 via vision
+  [61/147] TBL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289766.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289766.pdf. Retrying in 1s...
+  [62/147] WASL: unresolved
+  [63/147] CNERGY: unresolved
+  [64/147] ISIL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289730.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289730.pdf. Retrying in 1s...
+  [65/147] SHDT: unresolved
+  [66/147] BECO: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289708.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289708.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289708.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289708.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289708.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289708.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289708.pdf after 3 fetch attempts
+  [67/147] SPL: unresolved
+  [68/147] GIL: unresolved
+  [69/147] SGABL: unresolved
+  [70/147] BFMOD: unresolved
+  [71/147] IDRT: unresolved
+  [72/147] FFL: unresolved
+  [73/147] BBFL: unresolved
+  [74/147] HAFL: unresolved
+  [75/147] BTL: unresolved
+  [76/147] FASM: unresolved
+  [77/147] BHAT: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289612.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289612.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289612.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289612.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289612.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289612.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289612.pdf after 3 fetch attempts
+  [78/147] ELCM: unresolved
+  [79/147] ADMM: unresolved
+  [80/147] GIL: unresolved
+INFO: 80/147 processed -- 0 via text, 3 via vision
+  [81/147] PRWM: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289491.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289491.pdf. Retrying in 1s...
+  [82/147] ORM: unresolved
+  [83/147] PGLC: unresolved
+  [84/147] STML: unresolved
+  [85/147] HAFL: unresolved
+  [86/147] IMS: unresolved
+  [87/147] SOYASUP: unresolved
+  [88/147] DINT: unresolved
+  [89/147] MUGHAL: unresolved
+  [90/147] CSAP: unresolved
+  [91/147] NCL: unresolved
+  [92/147] GEMMEL: unresolved
+  [93/147] KOHC: unresolved
+  [94/147] PTL: unresolved
+  [95/147] SARC: unresolved
+  [96/147] MFFL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289264.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289264.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289264.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289264.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289264.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289264.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289264.pdf after 3 fetch attempts
+  [97/147] LOADS: unresolved
+  [98/147] APL: unresolved
+  [99/147] 786: unresolved
+  [100/147] ITANZ: unresolved
+INFO: 100/147 processed -- 0 via text, 3 via vision
+WARNING: https://dps.psx.com.pk/download/document/289141.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289141.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/289141.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289141.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/289141.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289141.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/289141.pdf after 3 fetch attempts
+  [101/147] THCCL: unresolved
+  [102/147] MACTER: unresolved
+  [103/147] PREMA: unresolved
+  [104/147] BIFO: unresolved
+  [105/147] JVDC: unresolved
+  [106/147] OML: unresolved
+  [107/147] FANM: unresolved
+  [108/147] AGIL: unresolved
+  [109/147] DEL: unresolved
+  [110/147] JDMT: unresolved
+  [111/147] EMCO: unresolved
+  [112/147] ALTN: unresolved
+  [113/147] ECOP: unresolved
+  [114/147] NICL: unresolved
+  [115/147] PPL: unresolved
+  [116/147] ZAHID: unresolved
+  [117/147] FFC: unresolved
+  [118/147] ENGROH: unresolved
+WARNING: https://dps.psx.com.pk/download/document/288435.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288435.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/288435.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288435.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/288435.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288435.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/288435.pdf after 3 fetch attempts
+  [119/147] HUBC: unresolved
+WARNING: https://dps.psx.com.pk/download/document/288212.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288212.pdf. Retrying in 1s...
+  [120/147] ZTL: unresolved
+INFO: 120/147 processed -- 0 via text, 3 via vision
+  [121/147] GGGL: unresolved
+  [122/147] IBLHL: unresolved
+  [123/147] DNCC: unresolved
+  [124/147] FLYNG: unresolved
+  [125/147] UDLI: unresolved
+  [126/147] ATRL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/287518.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287518.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/287518.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287518.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/287518.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287518.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/287518.pdf after 3 fetch attempts
+  [127/147] FCL: unresolved
+  [128/147] FCL: unresolved
+  [129/147] SHEZ: unresolved
+  [130/147] SSGC: unresolved
+  [131/147] INIL: unresolved
+  [132/147] HUMNL: unresolved
+  [133/147] GGGL: unresolved
+WARNING: https://dps.psx.com.pk/download/document/287087.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287087.pdf. Retrying in 1s...
+WARNING: https://dps.psx.com.pk/download/document/287087.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287087.pdf. Retrying in 2s...
+WARNING: https://dps.psx.com.pk/download/document/287087.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287087.pdf. Retrying in 4s...
+WARNING: giving up on https://dps.psx.com.pk/download/document/287087.pdf after 3 fetch attempts
+  [134/147] ZAL: unresolved
+  [135/147] HRPL: unresolved
+  [136/147] GTYR: unresolved
+  [137/147] AGIC: unresolved
+  [138/147] NETSOL: unresolved
+  [139/147] ALAC: unresolved
+WARNING: https://dps.psx.com.pk/download/document/286601.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/286601.pdf. Retrying in 1s...
+  [140/147] AHL: unresolved
+INFO: 140/147 processed -- 0 via text, 3 via vision
+  [141/147] STCL: unresolved
+  [142/147] LSEFSL: unresolved
+  [143/147] LSECL: unresolved
+  [144/147] LSEVL: unresolved
+  [145/147] AHL: unresolved
+  [146/147] MUREB: unresolved
+  [147/147] PRL: unresolved
 
-DONE: 18/165 resolved this run (2 via text, 16 via vision), 1908 total events now show real scheduled dates, written to events_merged.json
-OK    Meeting date extraction (text + vision OCR) (1875s)
+DONE: 3/147 resolved this run (0 via text, 3 via vision), 1911 total events now show real scheduled dates, written to events_merged.json
+OK    Meeting date extraction (text + vision OCR) (1607s)
 
 ============================================================
 RUNNING: Sentiment classification
 ============================================================
-INFO: 3889 already cached, 0 rule-classified, 3565 skipped (no sentiment applicable), 65 need a Gemini call
-INFO: classifying batch 1/5 (15 events)...
-INFO: classifying batch 2/5 (15 events)...
-INFO: classifying batch 3/5 (15 events)...
-INFO: classifying batch 4/5 (15 events)...
-INFO: classifying batch 5/5 (5 events)...
+INFO: 3954 already cached, 0 rule-classified, 3565 skipped (no sentiment applicable), 0 need a Gemini call
 
 DONE: 3954/7519 events now have sentiment, written to events_merged.json
-OK    Sentiment classification (30s)
+OK    Sentiment classification (0s)
 
 ============================================================
 RUNNING: Fetch company domains
@@ -693,7 +752,7 @@ OK    Attach company logos (0s)
 ============================================================
 RUNNING: Fetch EPS data
 ============================================================
-INFO: 540 symbols total, 0 not due, 540 to fetch or retry
+INFO: 540 symbols total, 494 not due, 46 to fetch or retry
 WARNING: ABL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 1s...
 WARNING: ABL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 2s...
 WARNING: ABL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 4s...
@@ -702,7 +761,6 @@ WARNING: AKD-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server
 WARNING: AKD-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 2s...
 WARNING: AKD-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 4s...
 WARNING: giving up on AKD-FUNDS after 3 attempts
-INFO: 25/540 processed, 22 refreshed successfully, 3 unsuccessful
 WARNING: ALFALAH-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 1s...
 WARNING: ALFALAH-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 2s...
 WARNING: ALFALAH-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 4s...
@@ -711,7 +769,6 @@ WARNING: ALHAML-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Ser
 WARNING: ALHAML-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 2s...
 WARNING: ALHAML-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 4s...
 WARNING: giving up on ALHAML-FUNDS after 3 attempts
-INFO: 50/540 processed, 43 refreshed successfully, 7 unsuccessful
 WARNING: ATLAS-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 1s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 2s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 4s...
@@ -732,7 +789,6 @@ WARNING: BAHLTFC9 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: BAHLTFC9 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 2s...
 WARNING: BAHLTFC9 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 4s...
 WARNING: giving up on BAHLTFC9 after 3 attempts
-INFO: 75/540 processed, 63 refreshed successfully, 12 unsuccessful
 WARNING: BIPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 1s...
 WARNING: BIPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 2s...
 WARNING: BIPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 4s...
@@ -741,15 +797,10 @@ WARNING: BIPLSC2 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: BIPLSC2 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 2s...
 WARNING: BIPLSC2 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 4s...
 WARNING: giving up on BIPLSC2 after 3 attempts
-INFO: 100/540 processed, 86 refreshed successfully, 14 unsuccessful
-INFO: 125/540 processed, 111 refreshed successfully, 14 unsuccessful
-INFO: 150/540 processed, 136 refreshed successfully, 14 unsuccessful
 WARNING: FAYSAL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 1s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 2s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 4s...
 WARNING: giving up on FAYSAL-FUNDS after 3 attempts
-INFO: 175/540 processed, 160 refreshed successfully, 15 unsuccessful
-INFO: 200/540 processed, 185 refreshed successfully, 15 unsuccessful
 WARNING: HBL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 1s...
 WARNING: HBL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 2s...
 WARNING: HBL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 4s...
@@ -762,8 +813,6 @@ WARNING: HBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: HBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 2s...
 WARNING: HBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 4s...
 WARNING: giving up on HBLTFC3 after 3 attempts
-INFO: 225/540 processed, 207 refreshed successfully, 18 unsuccessful
-INFO: 250/540 processed, 232 refreshed successfully, 18 unsuccessful
 WARNING: JSBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 1s...
 WARNING: JSBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 2s...
 WARNING: JSBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 4s...
@@ -776,12 +825,11 @@ WARNING: JSIL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Serve
 WARNING: JSIL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 2s...
 WARNING: JSIL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 4s...
 WARNING: giving up on JSIL-FUNDS after 3 attempts
-INFO: 275/540 processed, 252 refreshed successfully, 23 unsuccessful
 WARNING: KFGB1 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 1s...
 WARNING: KFGB1 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 2s...
 WARNING: KFGB1 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 4s...
 WARNING: giving up on KFGB1 after 3 attempts
-INFO: 300/540 processed, 275 refreshed successfully, 25 unsuccessful
+INFO: 25/46 processed, 0 refreshed successfully, 25 unsuccessful
 WARNING: MCBIM-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 1s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 2s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 4s...
@@ -794,7 +842,6 @@ WARNING: MMBLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: MMBLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 2s...
 WARNING: MMBLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 4s...
 WARNING: giving up on MMBLTFC after 3 attempts
-INFO: 325/540 processed, 295 refreshed successfully, 30 unsuccessful
 WARNING: NBP-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 1s...
 WARNING: NBP-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 2s...
 WARNING: NBP-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 4s...
@@ -803,19 +850,14 @@ WARNING: NIT-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server
 WARNING: NIT-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 2s...
 WARNING: NIT-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 4s...
 WARNING: giving up on NIT-FUNDS after 3 attempts
-INFO: 350/540 processed, 315 refreshed successfully, 35 unsuccessful
 WARNING: OPENFUND fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 1s...
 WARNING: OPENFUND fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 2s...
 WARNING: OPENFUND fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 4s...
 WARNING: giving up on OPENFUND after 3 attempts
-INFO: 375/540 processed, 339 refreshed successfully, 36 unsuccessful
 WARNING: PFSLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 1s...
 WARNING: PFSLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 2s...
 WARNING: PFSLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 4s...
 WARNING: giving up on PFSLTFC after 3 attempts
-INFO: 400/540 processed, 363 refreshed successfully, 37 unsuccessful
-INFO: 425/540 processed, 388 refreshed successfully, 37 unsuccessful
-INFO: 450/540 processed, 413 refreshed successfully, 37 unsuccessful
 WARNING: SNBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 1s...
 WARNING: SNBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 2s...
 WARNING: SNBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 4s...
@@ -824,8 +866,6 @@ WARNING: SNBLTFC4 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: SNBLTFC4 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 2s...
 WARNING: SNBLTFC4 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 4s...
 WARNING: giving up on SNBLTFC4 after 3 attempts
-INFO: 475/540 processed, 435 refreshed successfully, 40 unsuccessful
-INFO: 500/540 processed, 459 refreshed successfully, 41 unsuccessful
 WARNING: TPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 1s...
 WARNING: TPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 2s...
 WARNING: TPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 4s...
@@ -842,10 +882,9 @@ WARNING: UBLTFC5 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: UBLTFC5 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 2s...
 WARNING: UBLTFC5 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 4s...
 WARNING: giving up on UBLTFC5 after 3 attempts
-INFO: 525/540 processed, 479 refreshed successfully, 46 unsuccessful
 
-DONE: 508/558 symbols have EPS data. 494 refreshed successfully; 46 unsuccessful. Written to eps_data_cache.json
-OK    Fetch EPS data (914s)
+DONE: 508/558 symbols have EPS data. 0 refreshed successfully; 46 unsuccessful. Written to eps_data_cache.json
+OK    Fetch EPS data (405s)
 
 ============================================================
 RUNNING: Attach EPS data
@@ -870,7 +909,7 @@ INFO: BPM6 {'current_account': {'2025-10-31': -307.0, '2026-09-30': -371.0, '202
   policy_rate      3 values, latest ('2026-10-26', 12.0)
 DONE: 0 values added or revised
 WARNING: CPI 2026-10: press release not found
-OK    Fetch macro values from SBP and PBS (11s)
+OK    Fetch macro values from SBP and PBS (12s)
 
 ============================================================
 RUNNING: Attach macro values (SBP/PBS first, FinHisaab fallback)
@@ -907,11 +946,11 @@ OK    Confirm SBP FX reserves (real values) (4s)
 ============================================================
 RUNNING: Export upcoming.json for the portfolio tracker
 ============================================================
-DONE: 191 events (33 company, 158 macro) written to upcoming.json
+DONE: 187 events (29 company, 158 macro) written to upcoming.json
 OK    Export upcoming.json for the portfolio tracker (0s)
 
 ============================================================
-PIPELINE SUMMARY (51.0 min total)
+PIPELINE SUMMARY (37.9 min total)
 ============================================================
   OK    sbp
   OK    pbs

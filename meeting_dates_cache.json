@@ -15789,9 +15789,10 @@
     "model": "gemini-3.1-flash-lite"
   },
   "psx-annc-DAAG-2026-11-26-1246": {
-    "scheduled_date": null,
+    "scheduled_date": "2026-11-27",
     "scheduled_time": null,
-    "method": null
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
   },
   "psx-annc-SELECT-2026-11-26-1230": {
     "scheduled_date": "2026-11-24",
@@ -16112,9 +16113,10 @@
     "model": "gemini-3.1-flash-lite"
   },
   "psx-annc-STYLERS-2026-11-30-1213": {
-    "scheduled_date": null,
+    "scheduled_date": "2026-11-26",
     "scheduled_time": null,
-    "method": null
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
   },
   "psx-annc-NML-2026-11-30-0954": {
     "scheduled_date": "2026-11-27",
@@ -16295,8 +16297,9 @@
     "model": "gemini-3.1-flash-lite"
   },
   "psx-annc-RPL-2026-12-04-1418": {
-    "scheduled_date": null,
+    "scheduled_date": "2026-11-25",
     "scheduled_time": null,
-    "method": null
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
   }
 }
