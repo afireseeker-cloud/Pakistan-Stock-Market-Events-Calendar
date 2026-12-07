@@ -12,7 +12,7 @@ RUNNING: PBS calendar
 ============================================================
 
 
--- 95 estimated events generated (2026-09-06 to 2027-12-05) --
+-- 95 estimated events generated (2026-09-07 to 2027-12-06) --
 OK    PBS calendar (0s)
 
 ============================================================
@@ -20,7 +20,7 @@ RUNNING: PAMA calendar
 ============================================================
 
 
--- 15 events generated (2026-09-06 to 2027-12-05) --
+-- 15 events generated (2026-09-07 to 2027-12-06) --
 OK    PAMA calendar (0s)
 
 ============================================================
@@ -64,7 +64,7 @@ OK    FinHisaab company announcements (fallback) (0s)
 ============================================================
 RUNNING: PSX announcements
 ============================================================
-INFO: fetching 2026-09-06 to 2026-10-06...
+INFO: fetching 2026-09-07 to 2026-10-07...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
@@ -105,71 +105,82 @@ INFO: page 37 (offset=1800): 51 rows
 INFO: page 38 (offset=1850): 51 rows
 INFO: page 39 (offset=1900): 51 rows
 INFO: page 40 (offset=1950): 51 rows
-INFO: page 41 (offset=2000): 17 rows
-INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['SZTM | Shahzad Textile Mills Limited NOTICE OF ANN', 'MFL | Matco Foods Limited NOTICE OF ANNAUL GENERAL', 'Notice of Annual Review Meeting for the year ended']
+INFO: page 41 (offset=2000): 51 rows
+INFO: page 42 (offset=2050): 51 rows
+INFO: page 43 (offset=2100): 51 rows
+INFO: page 44 (offset=2150): 51 rows
+INFO: page 45 (offset=2200): 51 rows
+INFO: page 46 (offset=2250): 21 rows
+INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Transmission of Annual Audited Accounts 30-06-2026', 'NEWS PAPER CUTTINGS - GHANI GLOBAL HOLDINGS LIMITE', 'Transmission of Annual Audited Accounts 30-06-2026']
+INFO: 1 cancelled/revoked events detected: [('SPAC1', 'SPAC1 | LSE SPAC-I Limited Notice of Ann')]
+INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Disclosure of Material Information', 'Notice of Annual Review Meeting', 'Newspaper Cuttings - GHANI CHEMICAL INDUSTRIES LIM']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Progress Report September-2026', 'Notice of Annual Review Meeting June-2026', 'Progress Report']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Progress Report September 2026', 'Publication of Notice of Annual Review Meeting in ', 'Notice of Annual Review Meeting']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Notice of Annual general Meting', 'Successful Issuance of SUKUK - PKR 2,000,000,000/-']
+INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'SZTM | Shahzad Textile Mills Limited NOTICE OF ANN', 'MFL | Matco Foods Limited NOTICE OF ANNAUL GENERAL']
 INFO: 1 cancelled/revoked events detected: [('STL', 'Notice of 47th Annual General Meeting, S')]
-INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Appointment of Chief Financial Officer', 'Publication of the Notice of Annual Review Meeting', 'Notice of 63rd Annual General Meeting_Post Publica']
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting -2026', 'Notice of Ultimate Beneficial Ownership', 'Notice of Extra Ordinary General Meeting 2026 - Ar']
-INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Miscellaneous Information', 'TRANSMISSION OF ANNUAL ACCOUNTS FOR THE PERIOD END']
+INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Appointment of Chief Financial Officer', 'Publication of the Notice of Annual Review Meeting', 'Notice of 63rd Annual General Meeting_Post Publica']
+INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting of First Treet Man', 'Notice of Annual Review Meeting -2026', 'Notice of Ultimate Beneficial Ownership']
+INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Production and Sales data regarding Four Wheelers ', 'Material Information', 'Miscellaneous Information']
 INFO: 1 cancelled/revoked events detected: [('UBDL', 'Notice of Annual General Meeting')]
 INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Quarterly Progress Report', 'Notice of Annual Review Meeting', 'DISCLOSURE OF MATERIAL INFORMATION']
 INFO: 1 cancelled/revoked events detected: [('GEMPAPL', 'Notice of Annual General Meeting')]
 INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting', 'Resignation of Independent Director', 'Submission of Final Offer Documents of Right Issue']
-INFO: 1 cancelled/revoked events detected: [('ALTN', 'Notice of Annual General Meeting')]
 INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DECISIONS OF THE BOARD - GHANI GLOBAL HOLDINGS LIM', 'Material Information', 'POST BALLOT PAPER']
+INFO: 1 cancelled/revoked events detected: [('ALTN', 'Notice of Annual General Meeting')]
 INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Dispatch/Credit of Remaining Bonus Shares under Se', 'EFUL | EFU Life Assurance Limited -NCCPL Notice', 'Declaration of Letter of Right of LSE Financial Se']
 INFO: 1 cancelled/revoked events detected: [('LIVEN', 'Notice of Annual General Meeting')]
 INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Sustainability Report for the year ended June 30, ', 'Annual Free-Float Certificate duly verified by the', 'Reporting of shares purchased (buy-back) by Engro ']
 INFO: 3 cancelled/revoked events detected: [('PIOC', 'Notice of Extraordinary General Meeting'), ('FZCM', 'Submission of Notice of Annual General M'), ('GATI', 'Notice of 46th Annual General Meeting')]
 INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Clarification Regarding Fake News Circulating on S', 'ALLOTMENT OF UNSUBSCRIBED SHARES AND FULL SUBSCRIP', 'Transmission of Annual Accounts for the Year ended']
 INFO: 1 cancelled/revoked events detected: [('ICL', 'Notice of Annual General Meeting')]
-INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['RESIGNATION AND APPOINTMENT OF CHIEF FINANCIAL OFF', 'Grant of Shariah Compliance Certificate', 'Notice Under Section 159(4) of the Companies Act, ']
+INFO: 3/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['RESIGNATION AND APPOINTMENT OF CHIEF FINANCIAL OFF', 'Grant of Shariah Compliance Certificate', 'Notice Under Section 159(4) of the Companies Act, ']
 INFO: 1 cancelled/revoked events detected: [('JKSM', 'Notice of Corporate Briefing Session')]
-INFO: 3/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'Sustainability Report for the Year Ended June 30, ', 'Material Information']
+INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Reporting of shares purchased (buy-back) by Engro ', 'Sustainability Report for the Year Ended June 30, ']
 INFO: 4 cancelled/revoked events detected: [('SRR', 'Emergent Board Meeting / Closed Period'), ('DCR', 'Emergent Board Meeting / Closed Period'), ('DAAG', 'Board Meeting'), ('ECOP', 'Notice of the 35th Annual General Meetin')]
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Resignation of Independent Director', 'Newspaper Cuttings - GHANI CHEMICAL INDUSTRIES LIM']
-INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['EFUL | EFU Life Assurance Limited Right Issue 42.8', 'Company Secretary', 'Transmission of Annual Financial Statement for the']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Resignation of Independent Director', 'Newspaper Cuttings - GHANI CHEMICAL INDUSTRIES LIM']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Company Secretary', 'EFUL | EFU Life Assurance Limited Right Issue 42.8', 'Company Secretary']
 INFO: 1 cancelled/revoked events detected: [('PAKD', 'Board Meeting Rescheduled')]
-INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['FZCM | Fazal Cloth Mills Limited Meeting in progre', 'Resignation of Company Secretary', 'Material Information']
-INFO: 2/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Submission of Mandatory Shariah Disclosures', 'Financial Resulta for the Year Ended 30th June 202']
-INFO: 3/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Final Right Offer Document of LSEFSL Circular u/s ', 'Financial Statement for the Year Ended June 30 202', 'Progress Report for the quarter ended September 30']
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Directors Report for the year ended June 30, 2026', 'Financial Statement for the year ended 30 June 202', 'Financial Statement for the year ended 30 June 202']
-INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Shariah Disclosure', 'Reappointment of Chairperson and Chief Executive', 'Disclosure of Material Information']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['FZCM | Fazal Cloth Mills Limited Meeting in progre', 'Resignation of Company Secretary', 'Material Information']
+INFO: 3/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['ABL Optimal Asset Allocation Fund-Finacial Stateme', 'Submission of Mandatory Shariah Disclosures', 'Financial Resulta for the Year Ended 30th June 202']
+INFO: 2/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Final Right Offer Document of LSEFSL Circular u/s ', 'Financial Statement for the Year Ended June 30 202']
+INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Progress Report for the quarter ended September 30', 'Directors Report for the year ended June 30, 2026', 'Financial Statement for the year ended 30 June 202']
+INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['ELECTION OF DIRECTORS', 'Shariah Disclosure', 'Reappointment of Chairperson and Chief Executive']
 INFO: 1 cancelled/revoked events detected: [('ECOP', 'Notice of the 35th Annual General Meetin')]
 INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting', 'Notice of Ultimate Beneficial Ownership', 'Financial Statement for the Year Ended June 30 202']
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Sad Demise of Director', 'Financial Statement for the Year Ended June 30 202', 'Financial Statement for the Year Ended June 30 202']
-INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Financial Statement for the Year Ended June 30 202', 'Financial Statement for the Year Ended June 30 202', 'Financial Statement for the Year Ended June 30 202']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Sad Demise of Director', 'Financial Statement for the Year Ended June 30 202', 'Financial Statement for the Year Ended June 30 202']
+INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['INTIMATION REGARDING CIRCULATION OF AI-GENERATED /', 'Financial Statement for the Year Ended June 30 202', 'Financial Statement for the Year Ended June 30 202']
 INFO: 1 cancelled/revoked events detected: [('YOUW', 'Board Meeting')]
 INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Link of video recording of CBS held on September 2', 'Reporting of shares purchased (buy-back) by Engro ']
 INFO: 1 cancelled/revoked events detected: [('AKGL', 'Board Meeting Annual Financial Results 3')]
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director', 'Material Information', 'MEETING - BOARD OF DIRECTORS']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director', 'Material Information', 'MEETING - BOARD OF DIRECTORS']
 INFO: 1 cancelled/revoked events detected: [('PAKD', 'Notice of Board Meeting to Approve Annua')]
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'Material Information', 'Board Directors Meeting']
+INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information Investment in M.P. Industries', 'Reporting of shares purchased (buy-back) by Engro ', 'Material Information']
 INFO: 1 cancelled/revoked events detected: [('KEL', 'Board Meeting Other Than Financial Resul')]
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Reporting of shares purchased (buy-back) by Engro ', 'Annual BOD Meeting']
+INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Material Information', 'Reporting of shares purchased (buy-back) by Engro ']
 INFO: 1 cancelled/revoked events detected: [('SAZEW', 'CORPORATE BRIEFING SESSION (CBS)')]
 INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['CHANGE OF DIRECTOR', 'Material Information', 'Fire incident at Blow Room (Unit No. 10) and resto']
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['APPOINTMENT OF CHIEF EXECUTIVE OFFICER OF FRIESLAN', 'Material Information', 'Submission of Mandatory Shariah Disclosures']
-INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['NOTIFICATION OF CHANGE OF REGISTERED OFFICE ADDRES', 'Reporting of shares purchased (buy-back) by Engro ', 'Sustainability Report for the Year Ended June 30, ']
+INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['APPOINTMENT OF CHIEF EXECUTIVE OFFICER OF FRIESLAN', 'Material Information', 'Submission of Mandatory Shariah Disclosures']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['29th Board Meeeting', 'NOTIFICATION OF CHANGE OF REGISTERED OFFICE ADDRES', 'Reporting of shares purchased (buy-back) by Engro ']
 INFO: 1 cancelled/revoked events detected: [('CHCC', 'otice of Annual General Meeting')]
 INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Issuance of No Objection Certificate (NOC) for Rel', 'Material Information']
 INFO: 1 cancelled/revoked events detected: [('MLCF', 'MLCF | Maple Leaf Cement Factory Limited')]
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material information', 'Material Information', 'DECISIONS OF THE BOARD - GHANI CHEMWORLD LIMITED']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material information', 'Material Information', 'DECISIONS OF THE BOARD - GHANI CHEMWORLD LIMITED']
 INFO: 1 cancelled/revoked events detected: [('MLCF', 'MLCF-Notice of Extraordinary General Mee')]
-INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Withdrawal of Notices of Intention to Offer for El', 'MANDATORY SHARIAH DISCLOSURE FOR THE HALF YEAR END', 'Reporting of shares purchased (buy-back) by Engro ']
+INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['PUBLIC NOTICE - Intimation Regarding Circulation o', 'Withdrawal of Notices of Intention to Offer for El', 'MANDATORY SHARIAH DISCLOSURE FOR THE HALF YEAR END']
 INFO: 1 cancelled/revoked events detected: [('ITANZ', 'Notice of Annual General Meeting for the')]
-INFO: 24/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Credit of Right Shares into CDS - Supernet Technol', 'Unusual Movement in Share Price of Mandviwalla MAU', 'SHARIAH DISCLOSURE FOR THE HALF YEAR ENDED JUNE 30']
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Submission of Mandatory Shariah Disclosures', 'Status of Subscription of Right Shares', 'DISCLOSURE PURSUANT TO SECTION 110 OF THE SECURITI']
+INFO: 23/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Credit of Right Shares into CDS - Supernet Technol', 'Unusual Movement in Share Price of Mandviwalla MAU']
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UNUSUAL MOVEMENT IN PRICE OF THE SHARES - FIL', 'Appointment Of Non-Executive Director', 'Submission of Mandatory Shariah Disclosures']
 INFO: 2 cancelled/revoked events detected: [('SAPT', 'Board Meeting'), ('PIOC', 'Certified Copy of Resolutions passed in ')]
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Appointment of Head of Internal Audit', 'Shariah Disclosure for the Half Year ended June 30', 'Notice of Annual Review Meeting 2026']
-INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Draft Right Offer Document of LSEFSL Circular u/s ', 'Allocation of Unsubscribed Right Shares and Approv']
+INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of 189th BOD Meeting', 'Appointment of Head of Internal Audit', 'Shariah Disclosure for the Half Year ended June 30']
+INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Draft Right Offer Document of LSEFSL Circular u/s ', 'Allocation of Unsubscribed Right Shares and Approv']
 INFO: 1 cancelled/revoked events detected: [('PRL', 'Notice of AGM - (Pre-Publication)')]
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UNUSUAL MOVEMENT IN PRICE OF THE SHARES OF THE PAK', 'Disclosure of Material Information', 'Reporting of shares purchased (buy-back) by Engro ']
-INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['PKGI | The Pakistan General Insurance Company Limi', 'Reporting of shares purchased (buy-back) by Engro ', 'DISCLOSURE UNDER TAKE OVER REGULATIONS']
-INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['MATERIAL INFORMATION', 'Material Information - Incorporation of LSE SPAC I', 'Disclosure of Material Information']
-INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director', 'Closed Period for Material Decision Through Resolu', 'UNUSUAL MOVEMENT IN PRICE OF THE CERTIFICATES OF F']
-INFO: 6/16 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Unusual Movement in Volume of the Shares of NETSOL', 'Intimation for extension in timeline for Public An', 'Intimation of extension of timeline for Public Ann']
-INFO: fetching 2026-10-07 to 2026-11-06...
+INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Right Shares Subscription Status - STL', 'Icrease in Authorized Capital', 'UNUSUAL MOVEMENT IN PRICE OF THE SHARES OF THE PAK']
+INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['FMR of Meezan Pakistan Exchange Traded Fund for th', 'PKGI | The Pakistan General Insurance Company Limi', 'Reporting of shares purchased (buy-back) by Engro ']
+INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Resignation of Company Secretary', 'MATERIAL INFORMATION', 'Material Information - Incorporation of LSE SPAC I']
+INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['INFORMATION IN RESPECT OF VOLUNTARILY WINDING-UP O', 'Material Information', 'Change of Director']
+INFO: 7/20 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Clarification regarding stories circulating on Soc', 'Unusual Movement in Volume of the Shares of NETSOL', 'Intimation for extension in timeline for Public An']
+INFO: fetching 2026-10-08 to 2026-11-07...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
@@ -231,12 +242,7 @@ INFO: page 58 (offset=2850): 51 rows
 INFO: page 59 (offset=2900): 51 rows
 INFO: page 60 (offset=2950): 51 rows
 INFO: page 61 (offset=3000): 51 rows
-INFO: page 62 (offset=3050): 51 rows
-INFO: page 63 (offset=3100): 51 rows
-INFO: page 64 (offset=3150): 51 rows
-INFO: page 65 (offset=3200): 51 rows
-INFO: page 66 (offset=3250): 51 rows
-INFO: page 67 (offset=3300): 6 rows
+INFO: page 62 (offset=3050): 2 rows
 INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DECISIONS OF THE BOARD - ALLOTMENT OF UNSUBSCRIBED', 'Notice of Ultimate Beneficial Ownership', 'TRANSMISSION OF ANNUAL AUDITED ACCOUNTS FOR THE YE']
 INFO: 2 cancelled/revoked events detected: [('TPLT', 'Notice of Annual General Meeting'), ('AATM', 'Agm resolution')]
 INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Right Shares Subscription Auditor Confirmation Cer', 'Material Information', 'Unusual Movement in Volume of the Shares']
@@ -313,14 +319,8 @@ INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure
 INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Resolution Under Section 140(2) of the C', 'APPLICATION FOR EXTENSION IN THE PERIOD FOR SUBMIS', 'Reporting of shares purchased (buy-back) by Engro ']
 INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Auditors Certificate and request for issuance of N', 'Progress Report', 'EXTENSION IN THE OF ANNUAL REVIEW MEETING YEAR END']
 INFO: 1 cancelled/revoked events detected: [('STPL', 'Notice of Annual General Meeting')]
-INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Transmission of Annual Audited Accounts 30-06-2026', 'Transmission of Annual Audited Accounts 30-06-2026', 'NEWS PAPER CUTTINGS - GHANI GLOBAL HOLDINGS LIMITE']
-INFO: 1 cancelled/revoked events detected: [('SPAC1', 'SPAC1 | LSE SPAC-I Limited Notice of Ann')]
-INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Disclosure of Material Information', 'Notice of Annual Review Meeting', 'Newspaper Cuttings - GHANI CHEMICAL INDUSTRIES LIM']
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Progress Report September-2026', 'Notice of Annual Review Meeting June-2026', 'Progress Report']
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Progress Report September 2026', 'Publication of Notice of Annual Review Meeting in ', 'Notice of Annual Review Meeting']
-INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Notice of Annual general Meting', 'Successful Issuance of SUKUK - PKR 2,000,000,000/-']
-INFO: 1/5 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ']
-INFO: fetching 2026-11-07 to 2026-12-05...
+INFO: 1/1 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Transmission of Annual Audited Accounts 30-06-2026']
+INFO: fetching 2026-11-08 to 2026-12-06...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
@@ -395,33 +395,30 @@ INFO: 11/31 rows unclassified (expected -- most PSX announcements are disclosure
 INFO: 1 cancelled/revoked events detected: [('GLOT', 'Board Meeting')]
 
 DONE: 6709 unique events written to events_psx_announcements.jsonl (93 duplicates dropped)
-OK    PSX announcements (189s)
+OK    PSX announcements (170s)
 
 ============================================================
 RUNNING: PSX notices
 ============================================================
-INFO: fetching 2026-09-06 to 2026-10-06...
-WARNING: fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/announcements. Retrying in 1s...
+INFO: fetching 2026-09-07 to 2026-10-07...
 INFO: page 1 (offset=0): 51 rows
-WARNING: fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/announcements. Retrying in 1s...
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
-INFO: page 4 (offset=150): 26 rows
+INFO: page 4 (offset=150): 29 rows
 INFO: 2 IPO-related notices found: [('2026-10-01', 'ipo_prospectus', 'Revised-FOR ALL CONCERNED PLACEMENT OF REVISED DRA'), ('2026-09-29', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
 INFO: 4 IPO-related notices found: [('2026-09-28', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF'), ('2026-09-23', 'ipo_listing', 'LISTING OF RATED, UNSECURED, SUBORDINATED, PRIVATE'), ('2026-09-23', 'ipo_subscription', 'Topline Securities Limited & Growth Securities Lim'), ('2026-09-23', 'ipo_subscription', 'Topline Securities Limited & Growth Securities Lim')]
 INFO: 3 IPO-related notices found: [('2026-09-16', 'ipo_listing', 'LISTING OF NAYA NAZIMABAD APARTMENT REIT (NNAR)'), ('2026-09-15', 'ipo_book_building', 'BOOK BUILDING OF SE FRUITS AND VEGETABLE LIMITED'), ('2026-09-14', 'ipo_listing', 'LISTING OF AGRO PROCESSORS & ATMOSPHERIC GASES LIM')]
 INFO: 1 IPO-related notices found: [('2026-09-08', 'ipo_subscription', 'KTrade Securities Limited Public Subscription Resu')]
-INFO: fetching 2026-10-07 to 2026-11-06...
+INFO: fetching 2026-10-08 to 2026-11-07...
 INFO: page 1 (offset=0): 51 rows
-WARNING: fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/announcements. Retrying in 1s...
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
-INFO: page 4 (offset=150): 22 rows
+INFO: page 4 (offset=150): 19 rows
 INFO: 4 IPO-related notices found: [('2026-11-06', 'ipo_subscription', 'Topline Securities Limited - General Public Awaren'), ('2026-11-02', 'ipo_subscription', 'TOpline Securities Limited General Public Awarenes'), ('2026-10-30', 'ipo_prospectus', 'PLACEMENT OF DRAFT PROSPECTUS OF “ADAL FINTECH LIM'), ('2026-10-30', 'ipo_book_building', 'BOOK BUILDING OF ABHI MICROFINANCE BANK LIMITED')]
 INFO: 2 IPO-related notices found: [('2026-10-28', 'ipo_listing', 'LISTING OF NINGBO GREEN LIGHT ENERGY LIMITED (NGLE'), ('2026-10-22', 'ipo_subscription', 'COMPLETION OF IPO REFUND PROCESS FOR SE FRUITS AND')]
 INFO: 1 IPO-related notices found: [('2026-10-16', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
 INFO: 1 IPO-related notices found: [('2026-10-08', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
-INFO: fetching 2026-11-07 to 2026-12-05...
+INFO: fetching 2026-11-08 to 2026-12-06...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
@@ -430,7 +427,7 @@ INFO: 2 IPO-related notices found: [('2026-11-23', 'ipo_listing', 'LISTING OF AB
 INFO: 2 IPO-related notices found: [('2026-11-12', 'ipo_listing', 'LISTING OF RATED PRIVATELY PLACED UNSECURED & SUBO'), ('2026-11-10', 'ipo_subscription', 'TOpline Secrities Limited Initial Public Offering ')]
 
 DONE: 527 unique events written to events_psx_notices.jsonl (4 duplicates dropped)
-OK    PSX notices (19s)
+OK    PSX notices (14s)
 
 ============================================================
 RUNNING: PSX payouts
@@ -446,7 +443,7 @@ WARNING: skipped malformed payout row: time data '13/13/2025' does not match for
 INFO: 1/25 rows skipped as malformed
 
 DONE: 758 unique payout events written to events_psx_payouts.jsonl (4 duplicates dropped)
-OK    PSX payouts (35s)
+OK    PSX payouts (29s)
 
 ============================================================
 RUNNING: Merge all sources
@@ -464,281 +461,188 @@ INFO: loaded 758 events from psx_payouts (events_psx_payouts.jsonl)
 INFO: loaded 97 events from finhisaab_announcements (events_finhisaab_company.json)
 INFO: 54 FinHisaab events dropped -- the same PSX document is already in the PSX feed
 INFO: 142 duplicate ids dropped on merge
-INFO: 625 events trimmed outside [2026-09-06, 2027-12-05]
+INFO: 686 events trimmed outside [2026-09-08, 2027-12-07]
 
-DONE: 7519 total events written to events_merged.json
-  window: 2026-09-06 to 2027-12-05
-  finhisaab_announcements    25
+DONE: 7458 total events written to events_merged.json
+  window: 2026-09-08 to 2027-12-07
+  finhisaab_announcements    21
   pama_auto_sales         15
   pbs_calendar            95
-  psx_announcements     6633
+  psx_announcements     6581
   psx_holidays             2
-  psx_notices            461
-  psx_payouts            170
+  psx_notices            459
+  psx_payouts            167
   sbp_current_account     14
   sbp_fx_reserves         65
   sbp_mpc                 25
   sbp_remittances         14
 
-Date range: 2026-09-07 to 2027-12-03
+Date range: 2026-09-08 to 2027-12-03
 OK    Merge all sources (0s)
 
 ============================================================
 RUNNING: Meeting date extraction (text + vision OCR)
 ============================================================
-INFO: 147 events eligible (7372 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
-  [1/147] RPL: vision
-  [2/147] ENGROH: unresolved
-  [3/147] GLOT: unresolved
-  [4/147] CPHL: unresolved
-  [5/147] BAPL: unresolved
-  [6/147] MSOT: unresolved
-  [7/147] MCBIM: unresolved
-  [8/147] STYLERS: vision
-  [9/147] CPHL: unresolved
-  [10/147] ASTM: unresolved
-WARNING: https://dps.psx.com.pk/download/document/290180.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290180.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/290180.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290180.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/290180.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290180.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/290180.pdf after 3 fetch attempts
-  [11/147] DSL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/290175.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290175.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/290175.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290175.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/290175.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290175.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/290175.pdf after 3 fetch attempts
-  [12/147] JATM: unresolved
-  [13/147] EXIDE: unresolved
-  [14/147] SBL: unresolved
-  [15/147] YOUW: unresolved
-WARNING: https://dps.psx.com.pk/download/document/290083.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290083.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/290083.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290083.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/290083.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290083.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/290083.pdf after 3 fetch attempts
-  [16/147] AKDSL: unresolved
-  [17/147] DAAG: vision
-WARNING: https://dps.psx.com.pk/download/document/290061.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290061.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/290061.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290061.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/290061.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290061.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/290061.pdf after 3 fetch attempts
-  [18/147] ICCI: unresolved
-  [19/147] AHCL: unresolved
-  [20/147] ZAHID: unresolved
-INFO: 20/147 processed -- 0 via text, 3 via vision
-  [21/147] CCM: unresolved
-  [22/147] NNAR: unresolved
-  [23/147] SRR: unresolved
-  [24/147] GRR: unresolved
-  [25/147] DCR: unresolved
-WARNING: https://dps.psx.com.pk/download/document/290001.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290001.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/290001.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290001.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/290001.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/290001.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/290001.pdf after 3 fetch attempts
-  [26/147] PACE: unresolved
-  [27/147] ASTL: unresolved
-  [28/147] UDPL: unresolved
-  [29/147] LPGL: unresolved
-  [30/147] FCSC: unresolved
-  [31/147] CWHC: unresolved
-  [32/147] MDTL: unresolved
-  [33/147] FNEL: unresolved
-  [34/147] MSOT: unresolved
-  [35/147] AGHA: unresolved
-  [36/147] BUXL: unresolved
-  [37/147] KOSM: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289925.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289925.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289925.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289925.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289925.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289925.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289925.pdf after 3 fetch attempts
-  [38/147] TOWL: unresolved
-  [39/147] BCL: unresolved
-  [40/147] PIBTL: unresolved
-INFO: 40/147 processed -- 0 via text, 3 via vision
-  [41/147] PNSC: unresolved
-  [42/147] INKL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289901.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289901.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289901.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289901.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289901.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289901.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289901.pdf after 3 fetch attempts
-  [43/147] UBDL: unresolved
-  [44/147] BFAGRO: unresolved
-  [45/147] ICL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289872.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289872.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289872.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289872.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289872.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289872.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289872.pdf after 3 fetch attempts
-  [46/147] NSRM: unresolved
-  [47/147] FTMM: unresolved
-  [48/147] TREET: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289857.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289857.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289857.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289857.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289857.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289857.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289857.pdf after 3 fetch attempts
-  [49/147] KOIL: unresolved
-  [50/147] SHCM: unresolved
-  [51/147] ARCTM: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289819.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289819.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289819.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289819.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289819.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289819.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289819.pdf after 3 fetch attempts
-  [52/147] PSO: unresolved
-  [53/147] KOHE: unresolved
-  [54/147] TREET: unresolved
-  [55/147] FTMM: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289792.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289792.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289792.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289792.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289792.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289792.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289792.pdf after 3 fetch attempts
-  [56/147] IREIT: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289791.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289791.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289791.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289791.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289791.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289791.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289791.pdf after 3 fetch attempts
-  [57/147] TREET: unresolved
-  [58/147] IMAGE: unresolved
-  [59/147] TSMF: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289786.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289786.pdf. Retrying in 1s...
-  [60/147] FTSM: unresolved
-INFO: 60/147 processed -- 0 via text, 3 via vision
-  [61/147] TBL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289766.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289766.pdf. Retrying in 1s...
-  [62/147] WASL: unresolved
-  [63/147] CNERGY: unresolved
-  [64/147] ISIL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289730.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289730.pdf. Retrying in 1s...
-  [65/147] SHDT: unresolved
-  [66/147] BECO: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289708.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289708.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289708.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289708.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289708.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289708.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289708.pdf after 3 fetch attempts
-  [67/147] SPL: unresolved
-  [68/147] GIL: unresolved
-  [69/147] SGABL: unresolved
-  [70/147] BFMOD: unresolved
-  [71/147] IDRT: unresolved
-  [72/147] FFL: unresolved
-  [73/147] BBFL: unresolved
-  [74/147] HAFL: unresolved
-  [75/147] BTL: unresolved
-  [76/147] FASM: unresolved
-  [77/147] BHAT: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289612.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289612.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289612.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289612.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289612.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289612.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289612.pdf after 3 fetch attempts
-  [78/147] ELCM: unresolved
-  [79/147] ADMM: unresolved
-  [80/147] GIL: unresolved
-INFO: 80/147 processed -- 0 via text, 3 via vision
-  [81/147] PRWM: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289491.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289491.pdf. Retrying in 1s...
-  [82/147] ORM: unresolved
-  [83/147] PGLC: unresolved
-  [84/147] STML: unresolved
-  [85/147] HAFL: unresolved
-  [86/147] IMS: unresolved
-  [87/147] SOYASUP: unresolved
-  [88/147] DINT: unresolved
-  [89/147] MUGHAL: unresolved
-  [90/147] CSAP: unresolved
-  [91/147] NCL: unresolved
-  [92/147] GEMMEL: unresolved
-  [93/147] KOHC: unresolved
-  [94/147] PTL: unresolved
-  [95/147] SARC: unresolved
-  [96/147] MFFL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289264.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289264.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289264.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289264.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289264.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289264.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289264.pdf after 3 fetch attempts
-  [97/147] LOADS: unresolved
-  [98/147] APL: unresolved
-  [99/147] 786: unresolved
-  [100/147] ITANZ: unresolved
-INFO: 100/147 processed -- 0 via text, 3 via vision
-WARNING: https://dps.psx.com.pk/download/document/289141.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289141.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/289141.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289141.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/289141.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289141.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/289141.pdf after 3 fetch attempts
-  [101/147] THCCL: unresolved
-  [102/147] MACTER: unresolved
-  [103/147] PREMA: unresolved
-  [104/147] BIFO: unresolved
-  [105/147] JVDC: unresolved
-  [106/147] OML: unresolved
-  [107/147] FANM: unresolved
-  [108/147] AGIL: unresolved
-  [109/147] DEL: unresolved
-  [110/147] JDMT: unresolved
-  [111/147] EMCO: unresolved
-  [112/147] ALTN: unresolved
-  [113/147] ECOP: unresolved
-  [114/147] NICL: unresolved
-  [115/147] PPL: unresolved
-  [116/147] ZAHID: unresolved
-  [117/147] FFC: unresolved
-  [118/147] ENGROH: unresolved
-WARNING: https://dps.psx.com.pk/download/document/288435.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288435.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/288435.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288435.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/288435.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288435.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/288435.pdf after 3 fetch attempts
-  [119/147] HUBC: unresolved
-WARNING: https://dps.psx.com.pk/download/document/288212.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/288212.pdf. Retrying in 1s...
-  [120/147] ZTL: unresolved
-INFO: 120/147 processed -- 0 via text, 3 via vision
-  [121/147] GGGL: unresolved
-  [122/147] IBLHL: unresolved
-  [123/147] DNCC: unresolved
-  [124/147] FLYNG: unresolved
-  [125/147] UDLI: unresolved
-  [126/147] ATRL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/287518.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287518.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/287518.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287518.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/287518.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287518.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/287518.pdf after 3 fetch attempts
-  [127/147] FCL: unresolved
-  [128/147] FCL: unresolved
-  [129/147] SHEZ: unresolved
-  [130/147] SSGC: unresolved
-  [131/147] INIL: unresolved
-  [132/147] HUMNL: unresolved
-  [133/147] GGGL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/287087.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287087.pdf. Retrying in 1s...
-WARNING: https://dps.psx.com.pk/download/document/287087.pdf fetch failed (attempt 2/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287087.pdf. Retrying in 2s...
-WARNING: https://dps.psx.com.pk/download/document/287087.pdf fetch failed (attempt 3/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/287087.pdf. Retrying in 4s...
-WARNING: giving up on https://dps.psx.com.pk/download/document/287087.pdf after 3 fetch attempts
-  [134/147] ZAL: unresolved
-  [135/147] HRPL: unresolved
-  [136/147] GTYR: unresolved
-  [137/147] AGIC: unresolved
-  [138/147] NETSOL: unresolved
-  [139/147] ALAC: unresolved
-WARNING: https://dps.psx.com.pk/download/document/286601.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/286601.pdf. Retrying in 1s...
-  [140/147] AHL: unresolved
-INFO: 140/147 processed -- 0 via text, 3 via vision
-  [141/147] STCL: unresolved
-  [142/147] LSEFSL: unresolved
-  [143/147] LSECL: unresolved
-  [144/147] LSEVL: unresolved
-  [145/147] AHL: unresolved
-  [146/147] MUREB: unresolved
-  [147/147] PRL: unresolved
+INFO: 137 events eligible (7321 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
+  [1/137] ENGROH: unresolved
+  [2/137] GLOT: unresolved
+  [3/137] CPHL: unresolved
+  [4/137] BAPL: unresolved
+  [5/137] MSOT: unresolved
+  [6/137] MCBIM: unresolved
+  [7/137] CPHL: unresolved
+  [8/137] ASTM: unresolved
+  [9/137] DSL: unresolved
+  [10/137] JATM: unresolved
+  [11/137] EXIDE: unresolved
+  [12/137] SBL: unresolved
+  [13/137] YOUW: unresolved
+  [14/137] AKDSL: unresolved
+  [15/137] ICCI: unresolved
+  [16/137] AHCL: unresolved
+  [17/137] ZAHID: unresolved
+  [18/137] CCM: unresolved
+  [19/137] NNAR: unresolved
+  [20/137] SRR: unresolved
+INFO: 20/137 processed -- 0 via text, 0 via vision
+  [21/137] GRR: unresolved
+  [22/137] DCR: unresolved
+  [23/137] PACE: unresolved
+  [24/137] ASTL: unresolved
+  [25/137] UDPL: unresolved
+  [26/137] LPGL: unresolved
+  [27/137] FCSC: unresolved
+  [28/137] CWHC: unresolved
+  [29/137] MDTL: unresolved
+  [30/137] FNEL: unresolved
+  [31/137] MSOT: unresolved
+  [32/137] AGHA: unresolved
+  [33/137] BUXL: unresolved
+  [34/137] KOSM: unresolved
+  [35/137] TOWL: unresolved
+  [36/137] BCL: unresolved
+  [37/137] PIBTL: unresolved
+  [38/137] PNSC: unresolved
+  [39/137] INKL: unresolved
+  [40/137] UBDL: unresolved
+INFO: 40/137 processed -- 0 via text, 0 via vision
+  [41/137] BFAGRO: unresolved
+  [42/137] ICL: unresolved
+  [43/137] NSRM: unresolved
+  [44/137] FTMM: unresolved
+  [45/137] TREET: unresolved
+  [46/137] KOIL: unresolved
+  [47/137] SHCM: unresolved
+  [48/137] ARCTM: unresolved
+  [49/137] PSO: unresolved
+  [50/137] KOHE: unresolved
+  [51/137] TREET: unresolved
+  [52/137] FTMM: unresolved
+  [53/137] IREIT: unresolved
+  [54/137] TREET: unresolved
+  [55/137] IMAGE: unresolved
+  [56/137] TSMF: unresolved
+  [57/137] FTSM: unresolved
+  [58/137] TBL: unresolved
+  [59/137] WASL: unresolved
+  [60/137] CNERGY: unresolved
+INFO: 60/137 processed -- 0 via text, 0 via vision
+  [61/137] ISIL: unresolved
+  [62/137] SHDT: unresolved
+  [63/137] BECO: unresolved
+  [64/137] SPL: unresolved
+  [65/137] GIL: unresolved
+  [66/137] SGABL: unresolved
+  [67/137] BFMOD: unresolved
+  [68/137] IDRT: unresolved
+  [69/137] FFL: unresolved
+  [70/137] BBFL: unresolved
+  [71/137] HAFL: unresolved
+  [72/137] BTL: unresolved
+  [73/137] FASM: unresolved
+  [74/137] BHAT: unresolved
+  [75/137] ELCM: unresolved
+  [76/137] ADMM: unresolved
+  [77/137] GIL: unresolved
+  [78/137] PRWM: unresolved
+  [79/137] ORM: unresolved
+  [80/137] PGLC: unresolved
+INFO: 80/137 processed -- 0 via text, 0 via vision
+  [81/137] STML: unresolved
+  [82/137] HAFL: unresolved
+  [83/137] IMS: unresolved
+  [84/137] SOYASUP: unresolved
+  [85/137] DINT: unresolved
+  [86/137] MUGHAL: unresolved
+  [87/137] CSAP: unresolved
+  [88/137] NCL: unresolved
+  [89/137] GEMMEL: unresolved
+  [90/137] KOHC: unresolved
+  [91/137] PTL: unresolved
+  [92/137] SARC: unresolved
+  [93/137] MFFL: unresolved
+  [94/137] LOADS: unresolved
+  [95/137] APL: unresolved
+  [96/137] 786: unresolved
+  [97/137] ITANZ: unresolved
+  [98/137] THCCL: unresolved
+  [99/137] MACTER: unresolved
+  [100/137] PREMA: unresolved
+INFO: 100/137 processed -- 0 via text, 0 via vision
+  [101/137] BIFO: unresolved
+  [102/137] JVDC: unresolved
+  [103/137] OML: unresolved
+  [104/137] FANM: unresolved
+  [105/137] AGIL: unresolved
+  [106/137] DEL: unresolved
+  [107/137] JDMT: unresolved
+  [108/137] EMCO: unresolved
+  [109/137] ALTN: unresolved
+  [110/137] ECOP: unresolved
+  [111/137] NICL: unresolved
+  [112/137] PPL: unresolved
+  [113/137] ZAHID: unresolved
+  [114/137] FFC: unresolved
+  [115/137] ENGROH: unresolved
+  [116/137] HUBC: unresolved
+  [117/137] ZTL: unresolved
+  [118/137] GGGL: unresolved
+  [119/137] IBLHL: unresolved
+  [120/137] DNCC: unresolved
+INFO: 120/137 processed -- 0 via text, 0 via vision
+  [121/137] FLYNG: unresolved
+  [122/137] UDLI: unresolved
+  [123/137] ATRL: unresolved
+  [124/137] FCL: unresolved
+  [125/137] FCL: unresolved
+  [126/137] SHEZ: unresolved
+  [127/137] SSGC: unresolved
+  [128/137] INIL: unresolved
+  [129/137] HUMNL: unresolved
+  [130/137] GGGL: unresolved
+  [131/137] ZAL: unresolved
+  [132/137] HRPL: unresolved
+  [133/137] GTYR: unresolved
+  [134/137] AGIC: unresolved
+  [135/137] NETSOL: unresolved
+  [136/137] ALAC: unresolved
+  [137/137] AHL: unresolved
 
-DONE: 3/147 resolved this run (0 via text, 3 via vision), 1911 total events now show real scheduled dates, written to events_merged.json
-OK    Meeting date extraction (text + vision OCR) (1607s)
+DONE: 0/137 resolved this run (0 via text, 0 via vision), 1901 total events now show real scheduled dates, written to events_merged.json
+OK    Meeting date extraction (text + vision OCR) (1646s)
 
 ============================================================
 RUNNING: Sentiment classification
 ============================================================
-INFO: 3954 already cached, 0 rule-classified, 3565 skipped (no sentiment applicable), 0 need a Gemini call
+INFO: 3914 already cached, 0 rule-classified, 3544 skipped (no sentiment applicable), 0 need a Gemini call
 
-DONE: 3954/7519 events now have sentiment, written to events_merged.json
+DONE: 3914/7458 events now have sentiment, written to events_merged.json
 OK    Sentiment classification (0s)
 
 ============================================================
 RUNNING: Fetch company domains
 ============================================================
-INFO: 540 symbols total, 540 already cached, 0 to fetch
+INFO: 539 symbols total, 539 already cached, 0 to fetch
 
 DONE: 507/558 symbols have a resolved website domain, written to company_domains_cache.json
 OK    Fetch company domains (0s)
@@ -746,13 +650,13 @@ OK    Fetch company domains (0s)
 ============================================================
 RUNNING: Attach company logos
 ============================================================
-DONE: logo_url attached to 6151 events, written to events_merged.json
+DONE: logo_url attached to 6101 events, written to events_merged.json
 OK    Attach company logos (0s)
 
 ============================================================
 RUNNING: Fetch EPS data
 ============================================================
-INFO: 540 symbols total, 494 not due, 46 to fetch or retry
+INFO: 539 symbols total, 0 not due, 539 to fetch or retry
 WARNING: ABL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 1s...
 WARNING: ABL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 2s...
 WARNING: ABL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 4s...
@@ -761,6 +665,7 @@ WARNING: AKD-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server
 WARNING: AKD-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 2s...
 WARNING: AKD-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 4s...
 WARNING: giving up on AKD-FUNDS after 3 attempts
+INFO: 25/539 processed, 22 refreshed successfully, 3 unsuccessful
 WARNING: ALFALAH-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 1s...
 WARNING: ALFALAH-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 2s...
 WARNING: ALFALAH-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 4s...
@@ -769,6 +674,7 @@ WARNING: ALHAML-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Ser
 WARNING: ALHAML-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 2s...
 WARNING: ALHAML-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 4s...
 WARNING: giving up on ALHAML-FUNDS after 3 attempts
+INFO: 50/539 processed, 43 refreshed successfully, 7 unsuccessful
 WARNING: ATLAS-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 1s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 2s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 4s...
@@ -789,6 +695,7 @@ WARNING: BAHLTFC9 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: BAHLTFC9 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 2s...
 WARNING: BAHLTFC9 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 4s...
 WARNING: giving up on BAHLTFC9 after 3 attempts
+INFO: 75/539 processed, 63 refreshed successfully, 12 unsuccessful
 WARNING: BIPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 1s...
 WARNING: BIPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 2s...
 WARNING: BIPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 4s...
@@ -797,10 +704,15 @@ WARNING: BIPLSC2 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: BIPLSC2 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 2s...
 WARNING: BIPLSC2 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 4s...
 WARNING: giving up on BIPLSC2 after 3 attempts
+INFO: 100/539 processed, 86 refreshed successfully, 14 unsuccessful
+INFO: 125/539 processed, 111 refreshed successfully, 14 unsuccessful
+INFO: 150/539 processed, 136 refreshed successfully, 14 unsuccessful
 WARNING: FAYSAL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 1s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 2s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 4s...
 WARNING: giving up on FAYSAL-FUNDS after 3 attempts
+INFO: 175/539 processed, 160 refreshed successfully, 15 unsuccessful
+INFO: 200/539 processed, 185 refreshed successfully, 15 unsuccessful
 WARNING: HBL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 1s...
 WARNING: HBL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 2s...
 WARNING: HBL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 4s...
@@ -813,6 +725,8 @@ WARNING: HBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: HBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 2s...
 WARNING: HBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 4s...
 WARNING: giving up on HBLTFC3 after 3 attempts
+INFO: 225/539 processed, 207 refreshed successfully, 18 unsuccessful
+INFO: 250/539 processed, 232 refreshed successfully, 18 unsuccessful
 WARNING: JSBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 1s...
 WARNING: JSBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 2s...
 WARNING: JSBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 4s...
@@ -825,11 +739,12 @@ WARNING: JSIL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Serve
 WARNING: JSIL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 2s...
 WARNING: JSIL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 4s...
 WARNING: giving up on JSIL-FUNDS after 3 attempts
+INFO: 275/539 processed, 252 refreshed successfully, 23 unsuccessful
 WARNING: KFGB1 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 1s...
 WARNING: KFGB1 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 2s...
 WARNING: KFGB1 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 4s...
 WARNING: giving up on KFGB1 after 3 attempts
-INFO: 25/46 processed, 0 refreshed successfully, 25 unsuccessful
+INFO: 300/539 processed, 275 refreshed successfully, 25 unsuccessful
 WARNING: MCBIM-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 1s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 2s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 4s...
@@ -842,6 +757,7 @@ WARNING: MMBLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: MMBLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 2s...
 WARNING: MMBLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 4s...
 WARNING: giving up on MMBLTFC after 3 attempts
+INFO: 325/539 processed, 295 refreshed successfully, 30 unsuccessful
 WARNING: NBP-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 1s...
 WARNING: NBP-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 2s...
 WARNING: NBP-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 4s...
@@ -850,14 +766,19 @@ WARNING: NIT-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server
 WARNING: NIT-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 2s...
 WARNING: NIT-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 4s...
 WARNING: giving up on NIT-FUNDS after 3 attempts
+INFO: 350/539 processed, 315 refreshed successfully, 35 unsuccessful
 WARNING: OPENFUND fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 1s...
 WARNING: OPENFUND fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 2s...
 WARNING: OPENFUND fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 4s...
 WARNING: giving up on OPENFUND after 3 attempts
+INFO: 375/539 processed, 339 refreshed successfully, 36 unsuccessful
 WARNING: PFSLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 1s...
 WARNING: PFSLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 2s...
 WARNING: PFSLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 4s...
 WARNING: giving up on PFSLTFC after 3 attempts
+INFO: 400/539 processed, 363 refreshed successfully, 37 unsuccessful
+INFO: 425/539 processed, 388 refreshed successfully, 37 unsuccessful
+INFO: 450/539 processed, 413 refreshed successfully, 37 unsuccessful
 WARNING: SNBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 1s...
 WARNING: SNBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 2s...
 WARNING: SNBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 4s...
@@ -866,6 +787,8 @@ WARNING: SNBLTFC4 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: SNBLTFC4 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 2s...
 WARNING: SNBLTFC4 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 4s...
 WARNING: giving up on SNBLTFC4 after 3 attempts
+INFO: 475/539 processed, 435 refreshed successfully, 40 unsuccessful
+INFO: 500/539 processed, 459 refreshed successfully, 41 unsuccessful
 WARNING: TPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 1s...
 WARNING: TPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 2s...
 WARNING: TPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 4s...
@@ -882,20 +805,21 @@ WARNING: UBLTFC5 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: UBLTFC5 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 2s...
 WARNING: UBLTFC5 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 4s...
 WARNING: giving up on UBLTFC5 after 3 attempts
+INFO: 525/539 processed, 479 refreshed successfully, 46 unsuccessful
 
-DONE: 508/558 symbols have EPS data. 0 refreshed successfully; 46 unsuccessful. Written to eps_data_cache.json
-OK    Fetch EPS data (405s)
+DONE: 508/558 symbols have EPS data. 493 refreshed successfully; 46 unsuccessful. Written to eps_data_cache.json
+OK    Fetch EPS data (1041s)
 
 ============================================================
 RUNNING: Attach EPS data
 ============================================================
-DONE: EPS data attached to 1506 results events, written to events_merged.json
+DONE: EPS data attached to 1497 results events, written to events_merged.json
 OK    Attach EPS data (0s)
 
 ============================================================
 RUNNING: Attach Shariah compliance
 ============================================================
-DONE: shariah_compliant attached to 6125 events, written to events_merged.json
+DONE: shariah_compliant attached to 6075 events, written to events_merged.json
 INFO: 50 symbols in your events had no match in the compliance list (funds/ETFs/ ecomposites not covered by this notice, or symbols that have since changed): ['786', 'ABL-FUNDS', 'AKD-FUNDS', 'ALFALAH-FUNDS', 'ALHAML-FUNDS', 'ASLCPS', 'ASLPS', 'ATLAS-FUNDS', 'AWT-FUNDS', 'BAFLTFC6', 'BAHLTFC10', 'BAHLTFC9', 'BIPLSC', 'BIPLSC2', 'CWHC']...
 OK    Attach Shariah compliance (0s)
 
@@ -909,7 +833,7 @@ INFO: BPM6 {'current_account': {'2025-10-31': -307.0, '2026-09-30': -371.0, '202
   policy_rate      3 values, latest ('2026-10-26', 12.0)
 DONE: 0 values added or revised
 WARNING: CPI 2026-10: press release not found
-OK    Fetch macro values from SBP and PBS (12s)
+OK    Fetch macro values from SBP and PBS (10s)
 
 ============================================================
 RUNNING: Attach macro values (SBP/PBS first, FinHisaab fallback)
@@ -931,7 +855,7 @@ INFO: gemini-3.5-flash-lite HTTP 429, trying the next model
 INFO: gemini-3.1-flash-lite HTTP 429, trying the next model
 INFO: sbp-mpc-2026-12-14: None (0 sources) -> None
 DONE: 1 CPI/MPC events in the next 10 days, 0 carry a broker expectation
-OK    Broker expectations for CPI and MPC (5s)
+OK    Broker expectations for CPI and MPC (6s)
 
 ============================================================
 RUNNING: Confirm SBP FX reserves (real values)
@@ -946,11 +870,11 @@ OK    Confirm SBP FX reserves (real values) (4s)
 ============================================================
 RUNNING: Export upcoming.json for the portfolio tracker
 ============================================================
-DONE: 187 events (29 company, 158 macro) written to upcoming.json
+DONE: 186 events (28 company, 158 macro) written to upcoming.json
 OK    Export upcoming.json for the portfolio tracker (0s)
 
 ============================================================
-PIPELINE SUMMARY (37.9 min total)
+PIPELINE SUMMARY (48.7 min total)
 ============================================================
   OK    sbp
   OK    pbs
