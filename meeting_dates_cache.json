@@ -16360,5 +16360,100 @@
     "scheduled_date": "2026-12-15",
     "scheduled_time": "09:30",
     "method": "text"
+  },
+  "psx-annc-BATA-2026-12-10-1117": {
+    "scheduled_date": "2026-12-17",
+    "scheduled_time": "14:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-SIBL-2026-12-10-1012": {
+    "scheduled_date": "2026-12-14",
+    "scheduled_time": "15:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-STPL-2026-12-09-1523": {
+    "scheduled_date": "2026-12-31",
+    "scheduled_time": "10:00",
+    "method": "text"
+  },
+  "psx-annc-SYS-2026-12-09-1304": {
+    "scheduled_date": "2026-12-30",
+    "scheduled_time": "13:00",
+    "method": "text"
+  },
+  "psx-annc-HMIM-2026-12-09-1148": {
+    "scheduled_date": "2026-12-08",
+    "scheduled_time": "10:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-MIRKS-2026-12-09-1519": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
+  },
+  "psx-annc-HBL-2026-12-09-1505": {
+    "scheduled_date": "2026-12-17",
+    "scheduled_time": "10:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-BOK-2026-12-09-1458": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
+  },
+  "psx-annc-JSGCL-2026-12-09-1456": {
+    "scheduled_date": "2026-12-17",
+    "scheduled_time": "10:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-PINL-2026-12-09-1455": {
+    "scheduled_date": "2026-12-15",
+    "scheduled_time": "11:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-MRNS-2026-12-09-1211": {
+    "scheduled_date": "2026-12-16",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-BECO-2026-12-09-1403": {
+    "scheduled_date": "2026-11-26",
+    "scheduled_time": "11:30",
+    "method": "text"
+  },
+  "psx-annc-LSEVL-2026-12-09-1325": {
+    "scheduled_date": "2026-12-16",
+    "scheduled_time": "15:40",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-LSECL-2026-12-09-1321": {
+    "scheduled_date": "2026-12-16",
+    "scheduled_time": "16:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-LSEFSL-2026-12-09-1316": {
+    "scheduled_date": "2026-12-16",
+    "scheduled_time": "16:20",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-IML-2026-12-09-1051": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
+  },
+  "psx-annc-SYS-2026-12-09-0902": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
   }
 }
