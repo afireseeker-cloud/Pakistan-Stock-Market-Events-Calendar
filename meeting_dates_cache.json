@@ -16509,5 +16509,39 @@
     "scheduled_date": null,
     "scheduled_time": null,
     "method": null
+  },
+  "psx-annc-GATI-2026-12-11-1604": {
+    "scheduled_date": "2026-12-22",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-GATI-2026-12-11-1601": {
+    "scheduled_date": "2026-12-22",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-SHJS-2026-12-11-1613": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
+  },
+  "psx-annc-JDWS-2026-12-11-1448": {
+    "scheduled_date": "2026-12-18",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-NATM-2026-12-11-1622": {
+    "scheduled_date": "2026-12-16",
+    "scheduled_time": "16:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-IML-2026-12-11-1459": {
+    "scheduled_date": "2026-12-10",
+    "scheduled_time": "11:00",
+    "method": "text"
   }
 }

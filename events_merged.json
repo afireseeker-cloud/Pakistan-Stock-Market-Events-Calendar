@@ -1,104 +1,5 @@
 [
   {
-    "id": "fh-6a9a906d5486456240aecc69",
-    "type": "board_meeting",
-    "status": "confirmed",
-    "date": "2026-09-12",
-    "time": "09:30",
-    "scope": "company",
-    "symbol": "ECOP",
-    "sector": "MISCELLANEOUS",
-    "title": "Intimation of the 153rd Meeting of the Board of ECOP",
-    "company_name": "Ecopack Limited",
-    "source_url": "https://dps.psx.com.pk/download/image/282271-1.gif",
-    "payload": {
-      "summary": "Ecopack Limited has notified the PSX that a meeting of its Board of Directors will be held on September 12, 2026, to consider the annual financial results for the period ended June 30, 2026, and potential entitlements. A closed period is in effect from September 4, 2026, to September 12, 2026.",
-      "filed_date": "2026-09-04",
-      "document_url": null,
-      "image_url": "https://dps.psx.com.pk/download/image/282271-1.gif",
-      "finhisaab_id": "6a9a906d5486456240aecc69",
-      "news_type": "BOARD_MEETING",
-      "impact": "low",
-      "date_source": "finhisaab",
-      "purpose": null,
-      "will_consider_results": true,
-      "will_consider_entitlement": null,
-      "financial_period_ended": null,
-      "financial_period_type": null
-    },
-    "revision_of": null,
-    "source": "finhisaab_announcements",
-    "sentiment": "neutral",
-    "shariah_compliant": true,
-    "logo_url": "https://img.logo.dev/ecopack.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64"
-  },
-  {
-    "id": "fh-6a9aaa555486456240afd2dc",
-    "type": "board_meeting",
-    "status": "confirmed",
-    "date": "2026-09-12",
-    "time": "10:00",
-    "scope": "company",
-    "symbol": "BIPL",
-    "sector": "COMMERCIAL BANKS",
-    "title": "Board Meeting Other Than Financial Results",
-    "company_name": "BankIslami Pakistan Limited",
-    "source_url": "https://dps.psx.com.pk/download/document/282286.pdf",
-    "payload": {
-      "summary": "BankIslami Pakistan Limited announced that a meeting of its Board of Directors will be held on September 12, 2026, to discuss the strategy of the bank. A closed period has been declared from September 04, 2026, to September 12, 2026.",
-      "filed_date": "2026-09-04",
-      "document_url": "https://dps.psx.com.pk/download/document/282286.pdf",
-      "image_url": "https://dps.psx.com.pk/download/image/282286-1.gif",
-      "finhisaab_id": "6a9aaa555486456240afd2dc",
-      "news_type": "BOARD_MEETING",
-      "impact": "low",
-      "date_source": "finhisaab",
-      "purpose": "To consider the Strategy of the Bank.",
-      "will_consider_results": false,
-      "will_consider_entitlement": false,
-      "financial_period_ended": null,
-      "financial_period_type": null
-    },
-    "revision_of": null,
-    "source": "finhisaab_announcements",
-    "sentiment": "neutral",
-    "shariah_compliant": true,
-    "logo_url": "https://img.logo.dev/bankislami.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64"
-  },
-  {
-    "id": "fh-6a991d184ac29bbf4b141718",
-    "type": "board_meeting",
-    "status": "confirmed",
-    "date": "2026-09-12",
-    "time": "16:00",
-    "scope": "company",
-    "symbol": "SHFA",
-    "sector": "MISCELLANEOUS",
-    "title": "Board Meeting",
-    "company_name": "Shifa International Hospitals Limited",
-    "source_url": "https://dps.psx.com.pk/download/document/282202.pdf",
-    "payload": {
-      "summary": "Shifa International Hospitals Ltd. has announced that a meeting of its Board of Directors will be held on September 12, 2026, to consider the annual financial statements for the financial year ended June 30, 2026. A closed period is in effect from September 04, 2026, to September 12, 2026.",
-      "filed_date": "2026-09-03",
-      "document_url": "https://dps.psx.com.pk/download/document/282202.pdf",
-      "image_url": "https://dps.psx.com.pk/download/image/282202-1.gif",
-      "finhisaab_id": "6a991d184ac29bbf4b141718",
-      "news_type": "BOARD_MEETING",
-      "impact": "low",
-      "date_source": "finhisaab",
-      "purpose": "Consideration of Annual Financial Statements for the Financial Year ended June 30, 2026",
-      "will_consider_results": true,
-      "will_consider_entitlement": true,
-      "financial_period_ended": "2026-06-30",
-      "financial_period_type": "ANNUAL"
-    },
-    "revision_of": null,
-    "source": "finhisaab_announcements",
-    "sentiment": "neutral",
-    "shariah_compliant": true,
-    "logo_url": "https://img.logo.dev/shifa.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64"
-  },
-  {
     "id": "psx-annc-PCAL-2026-09-14-1323",
     "type": "agm",
     "status": "confirmed",
@@ -202703,6 +202604,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/packages.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -202730,6 +202632,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/dataagrolimited.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -202757,6 +202660,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/internationalknitwear.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -202784,6 +202688,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/nestle.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -202811,6 +202716,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/ecopack.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -202838,6 +202744,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/wahdatpoultryfarm.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -202865,6 +202772,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/barkatfrisian.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -202892,6 +202800,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/jubileegeneral.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203118,6 +203027,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/psopk.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -203145,6 +203055,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/dataagrolimited.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -203172,6 +203083,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "positive",
     "logo_url": "https://img.logo.dev/nextcapital.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203199,6 +203111,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "negative",
     "logo_url": "https://img.logo.dev/sibl.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203226,6 +203139,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/gammonpakistan.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203253,6 +203167,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/bankmakramah.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203280,6 +203195,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "positive",
     "logo_url": "https://img.logo.dev/arifhabibltd.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203307,6 +203223,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/bawanyair.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203334,6 +203251,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/ansarisugar.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -203383,7 +203301,8 @@
       "filed_time": "16:30"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-09-1541",
@@ -203403,7 +203322,8 @@
       "filed_time": "15:41"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "negative"
   },
   {
     "id": "psx-notice-2026-12-09-1312",
@@ -203423,7 +203343,8 @@
       "filed_time": "13:12"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-09-1142",
@@ -203443,7 +203364,8 @@
       "filed_time": "11:42"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-09-1138",
@@ -203463,7 +203385,8 @@
       "filed_time": "11:38"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-09-1135",
@@ -203483,7 +203406,8 @@
       "filed_time": "11:35"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-09-1132",
@@ -203503,7 +203427,8 @@
       "filed_time": "11:32"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-09-1038",
@@ -203523,7 +203448,8 @@
       "filed_time": "10:38"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-09-1033",
@@ -203543,7 +203469,8 @@
       "filed_time": "10:33"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "negative"
   },
   {
     "id": "psx-notice-2026-12-09-1545",
@@ -204081,6 +204008,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/packages.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204108,6 +204036,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/waves.net.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204135,6 +204064,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/efuinsurance.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204162,6 +204092,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/crescenttextile.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204189,6 +204120,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/pakoil.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204216,6 +204148,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/murreebrewery.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204243,6 +204176,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/alnoorsugar.co?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204270,6 +204204,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/shahmuradsugar.co?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204474,6 +204409,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "negative",
     "logo_url": "https://img.logo.dev/itanzgroup.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204501,6 +204437,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/abhibank.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64"
   },
   {
@@ -204527,6 +204464,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/lse.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204554,6 +204492,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/bankmakramah.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204581,6 +204520,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/amtextile.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204608,6 +204548,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/escortsbank.net?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204635,6 +204576,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/mcb.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204662,6 +204604,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/ipak.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204689,6 +204632,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/habibinsurance.net?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -204716,6 +204660,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "positive",
     "logo_url": "https://img.logo.dev/fast-cables.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204743,6 +204688,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/arifhabibdolmenreit.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -204764,7 +204710,8 @@
       "filed_time": "17:41"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-10-1737",
@@ -204784,7 +204731,8 @@
       "filed_time": "17:37"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-10-1714",
@@ -204804,7 +204752,8 @@
       "filed_time": "17:14"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-10-1709",
@@ -204824,7 +204773,8 @@
       "filed_time": "17:09"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-10-1658",
@@ -204844,7 +204794,8 @@
       "filed_time": "16:58"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-10-0951",
@@ -204864,7 +204815,8 @@
       "filed_time": "09:51"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-10-0948",
@@ -204884,7 +204836,8 @@
       "filed_time": "09:48"
     },
     "revision_of": null,
-    "source": "psx_notices"
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "psx-notice-2026-12-10-1503",
@@ -204905,6 +204858,147 @@
     },
     "revision_of": null,
     "source": "psx_notices"
+  },
+  {
+    "id": "psx-annc-GATI-2026-12-11-1604",
+    "type": "agm",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "11:00",
+    "scope": "company",
+    "symbol": "GATI",
+    "sector": null,
+    "title": "ADDENDUM TO THE NOTICE OF EXTRAORDINARY GENERAL MEETING",
+    "company_name": "Gatron (Industries) Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290950.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290950.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290950-1.gif",
+      "filed_time": "16:04",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null,
+      "filed_date": "2026-12-11",
+      "date_source": "vision"
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "logo_url": "https://img.logo.dev/gatron.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-GATI-2026-12-11-1601",
+    "type": "agm",
+    "status": "confirmed",
+    "date": "2026-12-22",
+    "time": "11:00",
+    "scope": "company",
+    "symbol": "GATI",
+    "sector": null,
+    "title": "Material Information Additional Agenda Item for the Extraordinary General Meeting to be held on December 22, 2026",
+    "company_name": "Gatron (Industries) Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290949.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290949.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290949-1.gif",
+      "filed_time": "16:01",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null,
+      "filed_date": "2026-12-11",
+      "date_source": "vision"
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "logo_url": "https://img.logo.dev/gatron.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-SHJS-2026-12-11-1613",
+    "type": "board_meeting",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "SHJS",
+    "sector": null,
+    "title": "Board Meeting Other Than Financial Results",
+    "company_name": "Shahtaj Sugar Mills Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290952.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290952.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290952-1.gif",
+      "filed_time": "16:13",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "logo_url": "https://img.logo.dev/shahtajsugar.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": false
+  },
+  {
+    "id": "psx-annc-KEL-2026-12-11-1543",
+    "type": "board_meeting",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "KEL",
+    "sector": null,
+    "title": "Board Meeting Other Than Financial Results",
+    "company_name": "K-Electric Limited",
+    "source_url": "https://dps.psx.com.pk/download/image/290945-1.gif",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": null,
+      "image_url": "https://dps.psx.com.pk/download/image/290945-1.gif",
+      "filed_time": "15:43",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "logo_url": "https://img.logo.dev/ke.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-JDWS-2026-12-11-1448",
+    "type": "board_meeting",
+    "status": "confirmed",
+    "date": "2026-12-18",
+    "time": "11:00",
+    "scope": "company",
+    "symbol": "JDWS",
+    "sector": null,
+    "title": "Board Meeting",
+    "company_name": "JDW Sugar Mills Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290938.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290938.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290938-1.gif",
+      "filed_time": "14:48",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null,
+      "filed_date": "2026-12-11",
+      "date_source": "vision"
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "logo_url": "https://img.logo.dev/jdw-group.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
   },
   {
     "id": "psx-annc-GATI-2026-12-11-1108",
@@ -205021,6 +205115,114 @@
     "shariah_compliant": true
   },
   {
+    "id": "psx-annc-BIPLSC2-2026-12-11-1425",
+    "type": "book_closure",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "BIPLSC2",
+    "sector": null,
+    "title": "Book Closure of BankIslami Ehad Sukuk II (BIPLSC2)",
+    "company_name": "BIPLSC2",
+    "source_url": "https://dps.psx.com.pk/download/document/290934.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290934.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290934-1.gif",
+      "filed_time": "14:25",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements"
+  },
+  {
+    "id": "psx-annc-BIPLSC-2026-12-11-1420",
+    "type": "book_closure",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "BIPLSC",
+    "sector": null,
+    "title": "Book Closure of Banklslami Ehad Sukuk I (BIPLSC)",
+    "company_name": "BIPLSC",
+    "source_url": "https://dps.psx.com.pk/download/document/290933.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290933.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290933-1.gif",
+      "filed_time": "14:20",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements"
+  },
+  {
+    "id": "psx-annc-NATM-2026-12-11-1622",
+    "type": "corporate_briefing",
+    "status": "confirmed",
+    "date": "2026-12-16",
+    "time": "16:00",
+    "scope": "company",
+    "symbol": "NATM",
+    "sector": null,
+    "title": "Notice of Corporate Briefing Session",
+    "company_name": "Nadeem Textile Mills Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290954.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290954.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290954-1.gif",
+      "filed_time": "16:22",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null,
+      "filed_date": "2026-12-11",
+      "date_source": "vision"
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "logo_url": "https://img.logo.dev/nadeem.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-IML-2026-12-11-1459",
+    "type": "corporate_briefing",
+    "status": "confirmed",
+    "date": "2026-12-10",
+    "time": "11:00",
+    "scope": "company",
+    "symbol": "IML",
+    "sector": null,
+    "title": "Video Recording of Corporate Briefing Session",
+    "company_name": "Imperial  Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290939.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290939.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290939-1.gif",
+      "filed_time": "14:59",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null,
+      "filed_date": "2026-12-11",
+      "date_source": "text"
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "logo_url": "https://img.logo.dev/imperiallimited.co?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": false
+  },
+  {
     "id": "psx-annc-MARI-2026-12-11-1111",
     "type": "corporate_briefing",
     "status": "confirmed",
@@ -205070,7 +205272,91 @@
     "source": "psx_notices"
   },
   {
-    "id": "psx-annc-CSIL-2026-12-11-1140",
+    "id": "psx-annc-EFUL-2026-12-11-1623",
+    "type": "director_disclosure",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "EFUL",
+    "sector": null,
+    "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+    "company_name": "EFU Life Assurance Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290955.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290955.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290955-1.gif",
+      "filed_time": "16:23",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/efulife.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": false
+  },
+  {
+    "id": "psx-annc-CJPL-2026-12-11-1549",
+    "type": "director_disclosure",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "CJPL",
+    "sector": null,
+    "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+    "company_name": "Crescent Jute Products Limited",
+    "source_url": "https://dps.psx.com.pk/download/image/290946-1.gif",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": null,
+      "image_url": "https://dps.psx.com.pk/download/image/290946-1.gif",
+      "filed_time": "15:49",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/cresjute.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": false
+  },
+  {
+    "id": "psx-annc-EFUG-2026-12-11-1513",
+    "type": "director_disclosure",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "EFUG",
+    "sector": null,
+    "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
+    "company_name": "EFU General Insurance Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290940.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290940.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290940-1.gif",
+      "filed_time": "15:13",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/efuinsurance.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": false
+  },
+  {
+    "id": "psx-annc-CSIL-2026-12-11-1447",
     "type": "director_disclosure",
     "status": "confirmed",
     "date": "2026-12-11",
@@ -205080,19 +205366,20 @@
     "sector": null,
     "title": "Disclosure of Interest by a Director CEO, or Executive of a listed company and their Spouses and the Substantial Shareholders u/c 5.6.1.(d) of PSX Regulations",
     "company_name": "Crescent Star Insurance Limited",
-    "source_url": "https://dps.psx.com.pk/download/document/290924.pdf",
+    "source_url": "https://dps.psx.com.pk/download/document/290937.pdf",
     "payload": {
       "will_consider_results": null,
-      "pdf_url": "https://dps.psx.com.pk/download/document/290924.pdf",
-      "image_url": "https://dps.psx.com.pk/download/image/290924-1.gif",
-      "filed_time": "11:40",
+      "pdf_url": "https://dps.psx.com.pk/download/document/290937.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290937-1.gif",
+      "filed_time": "14:47",
       "agenda_in_title": false,
       "agenda_extracted": false,
-      "announcement_revoked": true,
-      "raw_status_tag": "REVOKED"
+      "announcement_revoked": false,
+      "raw_status_tag": null
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/cstarinsurance.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -205120,6 +205407,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/ubldigital.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -205147,6 +205435,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/tplcorp.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -205168,6 +205457,174 @@
     },
     "revision_of": null,
     "source": "sbp_fx_reserves"
+  },
+  {
+    "id": "psx-annc-NATM-2026-12-11-1626",
+    "type": "other_announcement",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "NATM",
+    "sector": null,
+    "title": "General Meetings / Briefing Sessions",
+    "company_name": "Nadeem Textile Mills Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290956.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290956.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290956-1.gif",
+      "filed_time": "16:26",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/nadeem.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-CHCC-2026-12-11-1618",
+    "type": "other_announcement",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "CHCC",
+    "sector": null,
+    "title": "BUY BACK OF SHARES OF CHERAT CEMENT COMPANY LIMITED -CANCELLATION OF SHARES",
+    "company_name": "Cherat Cement Company Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290953.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290953.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290953-1.gif",
+      "filed_time": "16:18",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "positive",
+    "logo_url": "https://img.logo.dev/gfg.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-FECM-2026-12-11-1534",
+    "type": "other_announcement",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "FECM",
+    "sector": null,
+    "title": "Unusual Movement in volume of the shares of First Elite Capital Modaraba (FECM)",
+    "company_name": "First Elite Capital Modaraba",
+    "source_url": "https://dps.psx.com.pk/download/document/290944.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290944.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290944-1.gif",
+      "filed_time": "15:34",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/fecm.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-ZIL-2026-12-11-1516",
+    "type": "other_announcement",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "ZIL",
+    "sector": null,
+    "title": "Material Information",
+    "company_name": "ZIL Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290941.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290941.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290941-1.gif",
+      "filed_time": "15:16",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/zil.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": true
+  },
+  {
+    "id": "psx-annc-AATM-2026-12-11-1427",
+    "type": "other_announcement",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "AATM",
+    "sector": null,
+    "title": "change of email address",
+    "company_name": "Ali Asghar Textile Mills Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290935.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290935.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290935-1.gif",
+      "filed_time": "14:27",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/aatml.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": false
+  },
+  {
+    "id": "psx-annc-SEPL-2026-12-11-1404",
+    "type": "other_announcement",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "company",
+    "symbol": "SEPL",
+    "sector": null,
+    "title": "Material Information",
+    "company_name": "Security Papers Limited",
+    "source_url": "https://dps.psx.com.pk/download/document/290932.pdf",
+    "payload": {
+      "will_consider_results": null,
+      "pdf_url": "https://dps.psx.com.pk/download/document/290932.pdf",
+      "image_url": "https://dps.psx.com.pk/download/image/290932-1.gif",
+      "filed_time": "14:04",
+      "agenda_in_title": false,
+      "agenda_extracted": false,
+      "announcement_revoked": false,
+      "raw_status_tag": null
+    },
+    "revision_of": null,
+    "source": "psx_announcements",
+    "sentiment": "neutral",
+    "logo_url": "https://img.logo.dev/security-papers.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
+    "shariah_compliant": false
   },
   {
     "id": "psx-annc-SEPL-2026-12-11-1357",
@@ -205193,6 +205650,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/security-papers.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -205220,6 +205678,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/apnabank.com.pk?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -205247,6 +205706,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/karamceramics.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -205274,6 +205734,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/arifhabibdolmenreit.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
   },
@@ -205301,6 +205762,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/pacepakistan.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": false
   },
@@ -205328,6 +205790,7 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/zumaresources.ltd?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64"
   },
   {
@@ -205354,8 +205817,30 @@
     },
     "revision_of": null,
     "source": "psx_announcements",
+    "sentiment": "neutral",
     "logo_url": "https://img.logo.dev/faysalbank.com?token=pk_HqHqRLPqThSG7MTmZqI8Cg&size=64",
     "shariah_compliant": true
+  },
+  {
+    "id": "psx-notice-2026-12-11-1628",
+    "type": "other_psx_notice",
+    "status": "confirmed",
+    "date": "2026-12-11",
+    "time": null,
+    "scope": "market",
+    "symbol": null,
+    "sector": null,
+    "company_name": null,
+    "title": "IT Network Activity - NCCPL Network Infrastructure-NCCPL Notice",
+    "source_url": "https://dps.psx.com.pk/download/attachment/290957-1.pdf",
+    "payload": {
+      "pdf_url": "https://dps.psx.com.pk/download/attachment/290957-1.pdf",
+      "image_url": null,
+      "filed_time": "16:28"
+    },
+    "revision_of": null,
+    "source": "psx_notices",
+    "sentiment": "neutral"
   },
   {
     "id": "pbs-spi-2026-12-11",
