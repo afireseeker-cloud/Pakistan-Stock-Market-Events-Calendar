@@ -12,7 +12,7 @@ RUNNING: PBS calendar
 ============================================================
 
 
--- 95 estimated events generated (2026-09-14 to 2027-12-13) --
+-- 95 estimated events generated (2026-09-15 to 2027-12-14) --
 OK    PBS calendar (0s)
 
 ============================================================
@@ -20,7 +20,7 @@ RUNNING: PAMA calendar
 ============================================================
 
 
--- 16 events generated (2026-09-14 to 2027-12-13) --
+-- 15 events generated (2026-09-15 to 2027-12-14) --
 OK    PAMA calendar (0s)
 
 ============================================================
@@ -64,7 +64,7 @@ OK    FinHisaab company announcements (fallback) (0s)
 ============================================================
 RUNNING: PSX announcements
 ============================================================
-INFO: fetching 2026-09-14 to 2026-10-14...
+INFO: fetching 2026-09-15 to 2026-10-15...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
@@ -113,33 +113,35 @@ INFO: page 45 (offset=2200): 51 rows
 INFO: page 46 (offset=2250): 51 rows
 INFO: page 47 (offset=2300): 51 rows
 INFO: page 48 (offset=2350): 51 rows
-INFO: page 49 (offset=2400): 21 rows
-INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['PROGRESS REPORT FOR THE QUARTER ENDED 30-09-2026', 'PROGRESS REPORT FOR THE QUARTER ENDED 30-09-2026', 'PROGRESS REPORT FOR THE QUARTER ENDED 30-09-2026']
-INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Unusual Movement in Price and Volume of the Shares', 'Sukuk III - Disclosure of Principal Redemption and', 'Unusual Movement in Price of the Shares of Company']
+INFO: page 49 (offset=2400): 8 rows
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Change of Director.', 'FMR of Meezan Pakistan Exchange Traded Fund for th']
+INFO: 1 cancelled/revoked events detected: [('BAPL', 'Notice of Closure of Share Transfer Book')]
+INFO: 19/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Disclosure of Material Information - Credit of Sha', 'INTIMATION OF PURCHASE / BUY-BACK OF SHARES BY AGP', 'PROGRESS REPORT FOR THE QUARTER ENDED 30-09-2026']
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Unusual Movement in Price and Volume of the Shares', 'Sukuk III - Disclosure of Principal Redemption and']
 INFO: 2 cancelled/revoked events detected: [('ANTM', 'Corporate briefing Session'), ('BAPL', 'Right Issue Ordinary Shares Book Closure')]
-INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Final Right Offer Documents', 'Dispatch of Letter of Rights and CDC Intimation Le', 'Miscellaneous Information Commencement of operatio']
+INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Newspaper publication', 'Miscellaneous', 'Final Right Offer Documents']
 INFO: 1 cancelled/revoked events detected: [('NICL', 'Board Meeting and Closed Period')]
-INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Mandatory Shariah Disclosures for the Year ended J', 'Change of President and CEO', 'Credit of Unpaid Rights of LSE Financial Services ']
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Approval of Extension in Time for Holding the Annu', 'Correction/Clarification Notice', 'Material Information']
+INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Mandatory Shariah Disclosures for the Year ended J', 'Change of President and CEO', 'Credit of Unpaid Rights of LSE Financial Services ']
+INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['SUBMISSION OF SHARIAH DISCLOSURE FOR THE YEAR ENDE', 'Credit of Bonus Share Certificates', 'Approval of Extension in Time for Holding the Annu']
 INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Resolution Under Section 140(2) of the C', 'Notice of Resolution Under Section 140(2) of the C', 'Notice of Resolution Under Section 140(2) of the C']
 INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Disclosure of Material Information', 'Credit of Right Shares into CDS - Waves Home Appli', 'Auditors Certificate and request for issuance of N']
 INFO: 1 cancelled/revoked events detected: [('STPL', 'Notice of Annual General Meeting')]
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'Transmission of Annual Audited Accounts 30-06-2026', 'Transmission of Annual Audited Accounts 30-06-2026']
+INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'Transmission of Annual Audited Accounts 30-06-2026', 'Transmission of Annual Audited Accounts 30-06-2026']
 INFO: 1 cancelled/revoked events detected: [('SPAC1', 'SPAC1 | LSE SPAC-I Limited Notice of Ann')]
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Transmission of Annual Audited Accounts for the ye', 'Material Information', 'Disclosure of Material Information']
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Progress Report September-2026', 'Notice of Annual Review Meeting June-2026', 'Progress Report']
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Progress Report September 2026', 'Publication of Notice of Annual Review Meeting in ', 'Notice of Annual Review Meeting']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Transmission o f Annual Audited Accounts for the y', 'Transmission of Annual Audited Accounts for the ye', 'Material Information']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Newspaper Cuttings', 'Progress Report September-2026', 'Notice of Annual Review Meeting June-2026']
+INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Rebalancing of Alfalah Consumer Index ETF (ACIETF)', 'Progress Report September 2026', 'Publication of Notice of Annual Review Meeting in ']
 INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Notice of Annual general Meting', 'Successful Issuance of SUKUK - PKR 2,000,000,000/-']
-INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'SZTM | Shahzad Textile Mills Limited NOTICE OF ANN', 'MFL | Matco Foods Limited NOTICE OF ANNAUL GENERAL']
+INFO: 3/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'SZTM | Shahzad Textile Mills Limited NOTICE OF ANN', 'MFL | Matco Foods Limited NOTICE OF ANNAUL GENERAL']
+INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting for the year ended', 'Notice u/s 159(4) of The Companies Act, 2017 Regar', 'Appointment of Chief Financial Officer']
 INFO: 1 cancelled/revoked events detected: [('STL', 'Notice of 47th Annual General Meeting, S')]
-INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice u/s 159(4) of The Companies Act, 2017 Regar', 'Appointment of Chief Financial Officer', 'Publication of the Notice of Annual Review Meeting']
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Independent Director/Chairman of the Aud', 'Notice of Annual Review Meeting of First Treet Man', 'Notice of Annual Review Meeting -2026']
+INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Appointment of Chairman and Chief Executive Office', 'Change of Independent Director/Chairman of the Aud', 'Notice of Annual Review Meeting of First Treet Man']
 INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['SUBMISSION OF MANDATORY SHARIAH DISCLOSURES', 'Notice Annual Review Meeting (ARM)', 'Production and Sales data regarding Four Wheelers ']
 INFO: 1 cancelled/revoked events detected: [('UBDL', 'Notice of Annual General Meeting')]
 INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Quarterly Progress Report', 'Notice of Annual Review Meeting', 'DISCLOSURE OF MATERIAL INFORMATION']
 INFO: 1 cancelled/revoked events detected: [('GEMPAPL', 'Notice of Annual General Meeting')]
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Issuance of Ordinary Shares of Tariq Corporation L', 'Miscellaneous Information', 'Notice of Annual Review Meeting']
-INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DECISIONS OF THE BOARD - GHANI GLOBAL HOLDINGS LIM', 'Material Information', 'POST BALLOT PAPER']
+INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Issuance of Ordinary Shares of Tariq Corporation L', 'Miscellaneous Information', 'Notice of Annual Review Meeting']
+INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DISCLOSURE OF MATERIAL INFORMATION', 'DECISIONS OF THE BOARD - GHANI GLOBAL HOLDINGS LIM', 'Material Information']
 INFO: 1 cancelled/revoked events detected: [('ALTN', 'Notice of Annual General Meeting')]
 INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Un usual movement of shares', 'Dispatch/Credit of Remaining Bonus Shares under Se', 'EFUL | EFU Life Assurance Limited -NCCPL Notice']
 INFO: 1 cancelled/revoked events detected: [('LIVEN', 'Notice of Annual General Meeting')]
@@ -149,45 +151,43 @@ INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure
 INFO: 1 cancelled/revoked events detected: [('ICL', 'Notice of Annual General Meeting')]
 INFO: 2/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['RESIGNATION AND APPOINTMENT OF CHIEF FINANCIAL OFF', 'Grant of Shariah Compliance Certificate']
 INFO: 1 cancelled/revoked events detected: [('JKSM', 'Notice of Corporate Briefing Session')]
-INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice Under Section 159(4) of the Companies Act, ', 'General Meetings / Briefing Sessions', 'Reporting of shares purchased (buy-back) by Engro ']
+INFO: 4/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice Under Section 159(4) of the Companies Act, ', 'General Meetings / Briefing Sessions', 'Reporting of shares purchased (buy-back) by Engro ']
 INFO: 3 cancelled/revoked events detected: [('SRR', 'Emergent Board Meeting / Closed Period'), ('DCR', 'Emergent Board Meeting / Closed Period'), ('DAAG', 'Board Meeting')]
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Resignation of Independent Director', 'Newspaper Cuttings - GHANI CHEMICAL INDUSTRIES LIM']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Material Information', 'Resignation of Independent Director']
 INFO: 1 cancelled/revoked events detected: [('ECOP', 'Notice of the 35th Annual General Meetin')]
-INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Head of Internal Audit', 'Closed Period for Material Decision Through Resolu', 'Company Secretary']
+INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Appointment of Company Secretary', 'Change of Head of Internal Audit', 'Closed Period for Material Decision Through Resolu']
 INFO: 1 cancelled/revoked events detected: [('PAKD', 'Board Meeting Rescheduled')]
 INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Reporting of shares purchased (buy-back) by Engro ', 'FZCM | Fazal Cloth Mills Limited Meeting in progre']
 INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DISCLOSURE OF MATERIAL INFORMATION REGARDING SUCCE', 'Corporate information of the funds under managemen', 'ABL Optimal Asset Allocation Fund-Finacial Stateme']
-INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Final Right Offer Document of LSEFSL Circular u/s ', 'Financial Statement for the Year Ended June 30 202', 'Progress Report for the quarter ended September 30']
-INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['ELECTION OF DIRECTORS', 'Shariah Disclosure', 'Reappointment of Chairperson and Chief Executive']
+INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Final Right Offer Document of LSEFSL Circular u/s ', 'Financial Statement for the Year Ended June 30 202', 'Progress Report for the quarter ended September 30']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Right Issue drat offer document', 'ELECTION OF DIRECTORS', 'Shariah Disclosure']
 INFO: 1 cancelled/revoked events detected: [('ECOP', 'Notice of the 35th Annual General Meetin')]
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting', 'Notice of Ultimate Beneficial Ownership', 'Financial Statement for the Year Ended June 30 202']
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting', 'Presentation of CBS 2026', 'Status of Subscribtion of Right Shares']
-INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Financial Statement for the Year Ended June 30 202', 'INTIMATION REGARDING CIRCULATION OF AI-GENERATED /', 'Financial Statement for the Year Ended June 30 202']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice of Annual Review Meeting', 'Notice of Ultimate Beneficial Ownership', 'Financial Statement for the Year Ended June 30 202']
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'Notice of Annual Review Meeting', 'Presentation of CBS 2026']
+INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Financial Statement for the Year Ended June 30 202', 'INTIMATION REGARDING CIRCULATION OF AI-GENERATED /', 'Financial Statement for the Year Ended June 30 202']
+INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['MATERIAL INFORMATION', 'Material Information', 'Link of video recording of CBS held on September 2']
 INFO: 1 cancelled/revoked events detected: [('YOUW', 'Board Meeting')]
-INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Link of video recording of CBS held on September 2', 'Material Information']
 INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Induction of Directors and Key Management in M.P. ', 'Change of Director', 'Material Information']
 INFO: 2 cancelled/revoked events detected: [('AKGL', 'Board Meeting Annual Financial Results 3'), ('PAKD', 'Notice of Board Meeting to Approve Annua')]
-INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['EXTRACT OF THE RESOLUTIONS PASSED BY THE MEMBERS', 'Election of Directors', 'Material Information Investment in M.P. Industries']
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['EXTRACT OF THE RESOLUTIONS PASSED BY THE MEMBERS', 'Election of Directors', 'Material Information Investment in M.P. Industries']
 INFO: 1 cancelled/revoked events detected: [('KEL', 'Board Meeting Other Than Financial Resul')]
-INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['MATERIAL INFORMATION CHANGE OF LEGAL ADVISOR', 'Credit/Allotment of Modaraba Certificates - Right ', 'DISCLOSURE OF MATERIAL INFORMATION']
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Disclosure of material Information', 'Material Information', 'Filling of Certified Copy of Resolutions Passed by']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'MATERIAL INFORMATION CHANGE OF LEGAL ADVISOR', 'Credit/Allotment of Modaraba Certificates - Right ']
+INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Disclosure of material Information', 'Material Information', 'Filling of Certified Copy of Resolutions Passed by']
 INFO: 1 cancelled/revoked events detected: [('SAZEW', 'CORPORATE BRIEFING SESSION (CBS)')]
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'APPOINTMENT OF CHIEF EXECUTIVE OFFICER OF FRIESLAN', 'Material Information']
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['29th Board Meeeting', 'NOTIFICATION OF CHANGE OF REGISTERED OFFICE ADDRES', 'Reporting of shares purchased (buy-back) by Engro ']
+INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'Material Information', 'APPOINTMENT OF CHIEF EXECUTIVE OFFICER OF FRIESLAN']
+INFO: 7/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information - Approval for Installation o', '29th Board Meeeting', 'NOTIFICATION OF CHANGE OF REGISTERED OFFICE ADDRES']
 INFO: 1 cancelled/revoked events detected: [('CHCC', 'otice of Annual General Meeting')]
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DISCLOSURE OF MATERIAL INFORMATION', '188th BOD Meeting', 'Material Information']
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['President and Chief Executive Officer Designate of', 'Material information', 'Material Information']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DISCLOSURE OF MATERIAL INFORMATION', '188th BOD Meeting', 'Material Information']
+INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['RESIGNATION OF CHIEF EXECUTIVE OFFICER AND DIRECTO', 'President and Chief Executive Officer Designate of', 'Material information']
 INFO: 2 cancelled/revoked events detected: [('MLCF', 'MLCF | Maple Leaf Cement Factory Limited'), ('MLCF', 'MLCF-Notice of Extraordinary General Mee')]
 INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['PUBLIC NOTICE - Intimation Regarding Circulation o', 'Withdrawal of Notices of Intention to Offer for El', 'MANDATORY SHARIAH DISCLOSURE FOR THE HALF YEAR END']
 INFO: 1 cancelled/revoked events detected: [('ITANZ', 'Notice of Annual General Meeting for the')]
 INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Mandatory Shariah Disclosure for Half Year Ended 3', 'Shariah Disclosures for the Half Year ended June 3', 'Resignation of Chief Financial Officer']
 INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Resignation of Company Secretary', 'Unusual movement in Volume of the Shares of First ', 'Unusual movement in Volume of the Shares of Media ']
 INFO: 2 cancelled/revoked events detected: [('SAPT', 'Board Meeting'), ('PIOC', 'Certified Copy of Resolutions passed in ')]
-INFO: 6/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Names of Directors Elected at the Election of Dire', 'Notice of 189th BOD Meeting', 'Appointment of Head of Internal Audit']
-INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'FNEL | First National Equities Limited UNUSUAL MOV', 'Material Information']
-INFO: 8/20 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['PUBLIC NOTICE - Intimation Regarding Circulation o', 'Decision of the Board – Declaration of Right Share', 'Right Shares Subscription Status - STL']
-INFO: 1 cancelled/revoked events detected: [('PRL', 'Notice of AGM - (Pre-Publication)')]
-INFO: fetching 2026-10-15 to 2026-11-14...
+INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Names of Directors Elected at the Election of Dire', 'Notice of 189th BOD Meeting', 'Appointment of Head of Internal Audit']
+INFO: 2/7 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Shariah Disclosures for Financial Statement 30 Jun', 'Reporting of shares purchased (buy-back) by Engro ']
+INFO: fetching 2026-10-16 to 2026-11-15...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
@@ -246,8 +246,7 @@ INFO: page 55 (offset=2700): 51 rows
 INFO: page 56 (offset=2750): 51 rows
 INFO: page 57 (offset=2800): 51 rows
 INFO: page 58 (offset=2850): 51 rows
-INFO: page 59 (offset=2900): 51 rows
-INFO: page 60 (offset=2950): 35 rows
+INFO: page 59 (offset=2900): 31 rows
 INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Dissimination of Video Link for CBS 2026', 'Disclosure of Material Information / Change of Fir']
 INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Name of External Auditors', 'Miscellaneous Information - Resignation of Head of', 'General Meetings / Briefing Sessions']
 INFO: 3 cancelled/revoked events detected: [('SAIF', 'Notice of Corporate Briefing Session'), ('KOHTM', 'Notice of Corporate Briefing Session'), ('TELE', 'Notice of Annual General Meeting')]
@@ -322,10 +321,8 @@ INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure
 INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Reporting of shares purchased (buy-back) by Engro ', 'INTIMATION OF PURCHASE / BUY-BACK OF SHARES BY AGP', 'Material Information']
 INFO: 5/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['CENI | Century Insurance Company Limited-CDC', 'Auditors Certificate Regarding Subscription of Rig', 'MATERIAL INFORMATION-SALE OF LAND']
 INFO: 3 cancelled/revoked events detected: [('DKTM', 'Approval of Extension in Time for Holdin'), ('DMTM', 'Approval of Extension in Time for Holdin'), ('DFML', 'Approval of Extension in Time for Holdin')]
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director - Fauji Fertilizer Company Limi', 'Shariah Disclosures for the year ended June 30, 20', 'CENI | Century Insurance Company Limited -NCCPL No']
-INFO: 7/34 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director', 'Appoitment of and Date of Joining of Chief Executi', 'Reporting of shares purchased (Buy-Back) by Cherat']
-INFO: 1 cancelled/revoked events detected: [('BAPL', 'Notice of Closure of Share Transfer Book')]
-INFO: fetching 2026-11-15 to 2026-12-13...
+INFO: 7/30 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director - Fauji Fertilizer Company Limi', 'Shariah Disclosures for the year ended June 30, 20', 'CENI | Century Insurance Company Limited -NCCPL No']
+INFO: fetching 2026-11-16 to 2026-12-14...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
@@ -353,81 +350,81 @@ INFO: page 24 (offset=1150): 51 rows
 INFO: page 25 (offset=1200): 51 rows
 INFO: page 26 (offset=1250): 51 rows
 INFO: page 27 (offset=1300): 51 rows
-INFO: page 28 (offset=1350): 39 rows
-INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'BUY BACK OF SHARES OF CHERAT CEMENT COMPANY LIMITE', 'Unusual Movement in volume of the shares of First ']
-INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Unusual Movement in the volume of shares Amex Ltd', 'Resignation of Company Secretary', 'Approval of Annual Budget of MCB Bank Limited- 202']
-INFO: 26/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UNUSUAL MOVEMENT IN VOLUME OF THE SHARES - GAMMON ', 'DISCLOSURE OF MATERIAL INFORMATION', 'Publication of Public Announcement of Intention by']
-INFO: 29/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Notice Under Section 159(4) Of The Companies Act, ', 'Material Information', 'CREDIT OF RIGHT SECURITIES INTO CDS- PREMIER INSUR']
-INFO: 2 cancelled/revoked events detected: [('HTL', 'Notice of Closure of Share Transfer Book'), ('HTL', 'Notice of Closure of Share Transfer Book')]
-INFO: 29/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['ISSUANCE OF NO OBJECTION CERTIFICATE (NOC) FOR REL', 'Revised Shariah Disclosure for the Year Ended 30-J', 'General Meetings / Briefing Sessions']
-INFO: 1 cancelled/revoked events detected: [('HTL', 'Notice of Extraordinary General Meeting ')]
-INFO: 19/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['IPO Progress Report', 'FRACTIONAL SHARES', 'I NAV of UBL Pakistan Enterprise Exchange Traded F']
-INFO: 20/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DISCLOSURE OF MATERIAL INFORMATION', 'Unusual Movement in Volume of the Shares of Hascol', 'Notice of Change of Company Name (After publicatio']
-INFO: 19/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Name of External Auditors', 'Unusual movement in price of the shares of Grays L', 'Authorization of 786 Smart Pension Fund']
-INFO: 26/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Miscellaneous Information', 'General Meetings / Briefing Sessions']
-INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DISCLOSURE OF MATERIAL INFORMATION', 'MATERIAL INFORMATION - SHUTDOWN OF SHABBIR TILES A', 'UNUSUAL MOVEMENT IN PRICE OF THE CERTIFICATES OF P']
-INFO: 21/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Convening of Corporste Briefing Session - 2026', 'Re-submisson of Shariah Disclosure For The Year En']
+INFO: page 28 (offset=1350): 51 rows
+INFO: page 29 (offset=1400): 19 rows
+INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Credit of Ordinary Shares Pursuant to the Sub-Divi', 'Interim Distribution Alhamra Wada Plan XXII', 'BOP | The Bank of Punjab Auditors Certificate']
+INFO: 15/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['RESIGNATION OF CHIEF EXECUTIVE OFFICER AND APPOINT', 'Board Decision through Resolution by Circular', 'Corporate Briefing 2025-2026']
+INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['MATERIAL INFORMATION - ENHANCEMENT OF SOLAR CAPACI', 'MANDATORY SHARIAH DISCLOSURE FOR THE YEAR ENDED JU', 'Update regarding Board of Management']
+INFO: 28/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director', 'Change of Director', 'Publication of PAO to acquire up to 159,094,939 or']
+INFO: 33/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Withdrawal of Public Announcement of Intention to ', 'Credit of Right Shares into CDS.']
+INFO: 3 cancelled/revoked events detected: [('HTL', 'Notice of Closure of Share Transfer Book'), ('HTL', 'Notice of Closure of Share Transfer Book'), ('HTL', 'Notice of Extraordinary General Meeting ')]
+INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Public Announcement For Buy Back of Shares in Acco', 'UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF TISL', 'Material Information']
+INFO: 23/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Decision of the Board of Directors', 'General Meetings / Briefing Sessions', 'Material Information']
+INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['STL - Updated Shariah Compliance Disclosure for th', 'Unusual Movement in price of the shares of The Nat', 'Submission of Mandatory Shariah Disclosures']
+INFO: 25/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Re-Appointment of Chairman', 'Appointment of Chief Executive Officer', 'Unusal Movement In Price of the Shares']
+INFO: 21/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Certified Copy of ARM Resolutions 2026', 'Revised Shariah Disclosure']
+INFO: 20/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['INCOMPLETE SUBMISSION OF MANDATORY SHARIAH DISCLOS', 'Revised Shariah Disclosures for the year ended Jun', 'Shariah Disclosure under Clause VII of Part I of S']
 INFO: 1 cancelled/revoked events detected: [('THCCL', 'CERTIFIED COPY OF THE RESOLUTIONS PASSED')]
-INFO: 20/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Incomplete Submission of Mandatory Shariah Disclos', 'Shariah Disclosure for the Financial Year Ended Ju', 'Disclosure of Material Information_Call Option_JSB']
-INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['INCOMPLETE SUBMISSION OF MANDATORYSHARIAH DISCLOSU', 'General Meetings / Briefing Sessions', 'Incomplete submission of mandatory shariah disclos']
-INFO: 1 cancelled/revoked events detected: [('AATM', 'Notice of Corporate Briefing Session')]
-INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Resignation of CFO and Appointment of Acting CFO', 'General Meetings / Briefing Sessions', 'CERTIFIED COPY OF RESOLUTION PASSED BY THE SHAREHO']
-INFO: 1 cancelled/revoked events detected: [('AHCL', 'Presentation of Corporate Briefing Sessi')]
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['CBS Presentation Ghani Value Glass Ltd', 'Submission of Presentation for CBS 2026 of D. G. K', 'Board Decision through Resolution by Circular']
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Presentation of Corporate Briefing FY - 2026', 'General Meetings / Briefing Sessions']
-INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'General Meetings / Briefing Sessions', 'Intimation of Subscription Amount for Right Shares']
+INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director of Fauji Cement Company Limited', 'Revised Shariah Disclosure', 'Submission of Mandatory Shariah Disclosure']
+INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'SUBMISSSION OF MANDATORY SHARIAH DISCLOURES', 'Incomplete Submission of Mandatory Shariah Disclos']
+INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Shariah Disclosure for the Financial Year Ended Ju', 'Mandatory Shariah Disclosure for the Year Ended Ju']
+INFO: 2 cancelled/revoked events detected: [('AATM', 'Notice of Corporate Briefing Session'), ('AHCL', 'Presentation of Corporate Briefing Sessi')]
+INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['ZAL | Zarea Limited -CDC Notice', 'General Meetings / Briefing Sessions', 'Revised Shariah Disclosure']
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'NEWSPAPER CUTTINGS PUBLICATION OF NOTICES REGARDIN', 'Notice of 191 BOD Meeting']
+INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Briefing Sessions', 'Postponement of Election of Directors u/s 158(2) o', 'Dispatch of Letter of Rights']
 INFO: 1 cancelled/revoked events detected: [('KFGB1', 'Book closure notice')]
-INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Quarterly Progress Report As at 30 September 2026', 'General Meetings / Briefing Sessions', 'General Meetings / Briefing Sessions']
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Appointment of Executive Director', 'CORPORATE BRIEFING PRESENTATION JUNE 30, 2026', 'General Meetings / Briefing Sessions - 2026']
+INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Purchase (Buy-back) of the shares under Section 88', 'General Meetings / Briefing Sessions', 'Right Shares Subscription Status']
+INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['MCBIM | MCB Investment Management Limited Change i', 'CHANGE OF NAME OF EXTERNAL AUDITORS', 'Corporate Briefing Presentation 2026']
 INFO: 2 cancelled/revoked events detected: [('DGKC', 'Holding of Corporate Briefing Session of'), ('PAKL', 'Notice of Corporate Briefing Session')]
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Disclosure under Section 96 of the Securities Act,', 'Publication of Notice regarding Dispatch of Physic', 'General Meetings / Briefing Sessions-2026']
-INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Notice of Change of Registered Office Address (bef', 'Presentation of Corportate Briefing Session 2026']
+INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Biogas Power Generation Project', 'General Meetings / Briefing Sessions', 'General Meetings / Briefing Sessions']
+INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Increase in Authorised Capital', 'General Meetings / Briefing Sessions', 'Acceptance of Employees Stock Option']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['FIXATION OF NUMBER OF DIRECTORS TO BE ELECTED', 'General Meetings / Briefing Sessions', 'General Meetings / Briefing Sessions']
 INFO: 2 cancelled/revoked events detected: [('AATM', 'Notice of Corporate Briefing Session'), ('RUBY', 'Notice of Corporate Briefing Session')]
-INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UVIC | The Universal Insurance Company Limited -CD', 'Change of Registered office of the Company', 'Appointment of Chairman']
-INFO: 9/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['CBS Presentation Ghani Glass Ltd', 'General Meetings / Briefing Sessions', 'General Meetings / Briefing Sessions']
+INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change in name of External Auditors', 'ASIC | Asia Insurance Company Limited NCCPL Notice', 'UVIC | The Universal Insurance Company Limited -NC']
 INFO: 1 cancelled/revoked events detected: [('ASL', 'Presentation of Corporate Briefing Sessi')]
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Half Yearly Progress Audited Report on Post Issue ', 'Publication of Public Announcement of Intention by', 'Material Information - Transfer of BESOS shares ba']
-INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Profit Payment of BAFL TFC8 8th Coupon Payment', 'Material Information']
+INFO: 10/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Decisions of the Board Shares Allotment Committee', 'Appointment of Acting Chief Financial Officer']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Declaration of Letter of Right of Zarea Limited as', 'MoU with JazzCash and PSX for GoP Ijarah Sukuk']
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Resignation of Chief Financial Officer', 'Publication of Public Announcement of Intention by']
 INFO: 1 cancelled/revoked events detected: [('GIL', 'Notice of Corporate Briefing Session 202')]
-INFO: 14/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Withdrawal of Public Announcement of Intention and', 'General Meetings / Briefing Sessions']
-INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of External Auditors Bawany Air Products Li', 'DISCLOSURE UNDER TAKE OVER REGULATIONS - NRSL', 'Submission of Mandatory Shariah Disclosure Account']
-INFO: 7/38 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Request for Update of Company Website Link in Comp', 'HUBCO - PSX - 8379 Disclosure of Material Informat']
+INFO: 21/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Corporate Briefing Presentation 2026', 'RECEIPT OF FIRST TRANCHE - EQUITY INJECTION BY GOV', 'DNCC | Dandot Cement Company Limited Auditors Cert']
+INFO: 8/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'CHANGE OFOF EXTERNAL AUDITORSNAME', 'RESULT OF ELECTION OF DIRECTORS']
 INFO: 1 cancelled/revoked events detected: [('ADMM', 'Notice of Corporate Briefing Session')]
+INFO: 6/18 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Request for Update of Company Website Link in Comp', 'HUBCO - PSX - 8379 Disclosure of Material Informat', 'Material Information']
 
-DONE: 6702 unique events written to events_psx_announcements.jsonl (90 duplicates dropped)
-OK    PSX announcements (175s)
+DONE: 6667 unique events written to events_psx_announcements.jsonl (88 duplicates dropped)
+OK    PSX announcements (163s)
 
 ============================================================
 RUNNING: PSX notices
 ============================================================
-INFO: fetching 2026-09-14 to 2026-10-14...
-INFO: page 1 (offset=0): 51 rows
-INFO: page 2 (offset=50): 51 rows
-INFO: page 3 (offset=100): 51 rows
-INFO: page 4 (offset=150): 35 rows
-INFO: 1 IPO-related notices found: [('2026-10-08', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
-INFO: 3 IPO-related notices found: [('2026-10-01', 'ipo_prospectus', 'Revised-FOR ALL CONCERNED PLACEMENT OF REVISED DRA'), ('2026-09-29', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF'), ('2026-09-28', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
-INFO: 3 IPO-related notices found: [('2026-09-23', 'ipo_listing', 'LISTING OF RATED, UNSECURED, SUBORDINATED, PRIVATE'), ('2026-09-23', 'ipo_subscription', 'Topline Securities Limited & Growth Securities Lim'), ('2026-09-23', 'ipo_subscription', 'Topline Securities Limited & Growth Securities Lim')]
-INFO: 3 IPO-related notices found: [('2026-09-16', 'ipo_listing', 'LISTING OF NAYA NAZIMABAD APARTMENT REIT (NNAR)'), ('2026-09-15', 'ipo_book_building', 'BOOK BUILDING OF SE FRUITS AND VEGETABLE LIMITED'), ('2026-09-14', 'ipo_listing', 'LISTING OF AGRO PROCESSORS & ATMOSPHERIC GASES LIM')]
-INFO: fetching 2026-10-15 to 2026-11-14...
-INFO: page 1 (offset=0): 51 rows
-INFO: page 2 (offset=50): 51 rows
-INFO: page 3 (offset=100): 51 rows
-INFO: page 4 (offset=150): 28 rows
-INFO: 3 IPO-related notices found: [('2026-11-12', 'ipo_listing', 'LISTING OF RATED PRIVATELY PLACED UNSECURED & SUBO'), ('2026-11-10', 'ipo_subscription', 'TOpline Secrities Limited Initial Public Offering '), ('2026-11-06', 'ipo_subscription', 'Topline Securities Limited - General Public Awaren')]
-INFO: 3 IPO-related notices found: [('2026-11-02', 'ipo_subscription', 'TOpline Securities Limited General Public Awarenes'), ('2026-10-30', 'ipo_prospectus', 'PLACEMENT OF DRAFT PROSPECTUS OF “ADAL FINTECH LIM'), ('2026-10-30', 'ipo_book_building', 'BOOK BUILDING OF ABHI MICROFINANCE BANK LIMITED')]
-INFO: 2 IPO-related notices found: [('2026-10-28', 'ipo_listing', 'LISTING OF NINGBO GREEN LIGHT ENERGY LIMITED (NGLE'), ('2026-10-22', 'ipo_subscription', 'COMPLETION OF IPO REFUND PROCESS FOR SE FRUITS AND')]
-INFO: 1 IPO-related notices found: [('2026-10-16', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
-INFO: fetching 2026-11-15 to 2026-12-13...
+INFO: fetching 2026-09-15 to 2026-10-15...
 INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
 INFO: page 4 (offset=150): 37 rows
+INFO: 1 IPO-related notices found: [('2026-10-08', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
+INFO: 3 IPO-related notices found: [('2026-10-01', 'ipo_prospectus', 'Revised-FOR ALL CONCERNED PLACEMENT OF REVISED DRA'), ('2026-09-29', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF'), ('2026-09-28', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
+INFO: 3 IPO-related notices found: [('2026-09-23', 'ipo_listing', 'LISTING OF RATED, UNSECURED, SUBORDINATED, PRIVATE'), ('2026-09-23', 'ipo_subscription', 'Topline Securities Limited & Growth Securities Lim'), ('2026-09-23', 'ipo_subscription', 'Topline Securities Limited & Growth Securities Lim')]
+INFO: 2 IPO-related notices found: [('2026-09-16', 'ipo_listing', 'LISTING OF NAYA NAZIMABAD APARTMENT REIT (NNAR)'), ('2026-09-15', 'ipo_book_building', 'BOOK BUILDING OF SE FRUITS AND VEGETABLE LIMITED')]
+INFO: fetching 2026-10-16 to 2026-11-15...
+INFO: page 1 (offset=0): 51 rows
+INFO: page 2 (offset=50): 51 rows
+INFO: page 3 (offset=100): 51 rows
+INFO: page 4 (offset=150): 19 rows
+INFO: 3 IPO-related notices found: [('2026-11-12', 'ipo_listing', 'LISTING OF RATED PRIVATELY PLACED UNSECURED & SUBO'), ('2026-11-10', 'ipo_subscription', 'TOpline Secrities Limited Initial Public Offering '), ('2026-11-06', 'ipo_subscription', 'Topline Securities Limited - General Public Awaren')]
+INFO: 3 IPO-related notices found: [('2026-11-02', 'ipo_subscription', 'TOpline Securities Limited General Public Awarenes'), ('2026-10-30', 'ipo_prospectus', 'PLACEMENT OF DRAFT PROSPECTUS OF “ADAL FINTECH LIM'), ('2026-10-30', 'ipo_book_building', 'BOOK BUILDING OF ABHI MICROFINANCE BANK LIMITED')]
+INFO: 2 IPO-related notices found: [('2026-10-28', 'ipo_listing', 'LISTING OF NINGBO GREEN LIGHT ENERGY LIMITED (NGLE'), ('2026-10-22', 'ipo_subscription', 'COMPLETION OF IPO REFUND PROCESS FOR SE FRUITS AND')]
+INFO: 1 IPO-related notices found: [('2026-10-16', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF DRAFT PROSPECTUS OF')]
+INFO: fetching 2026-11-16 to 2026-12-14...
+INFO: page 1 (offset=0): 51 rows
+INFO: page 2 (offset=50): 51 rows
+INFO: page 3 (offset=100): 51 rows
+INFO: page 4 (offset=150): 38 rows
 INFO: 1 IPO-related notices found: [('2026-12-09', 'ipo_listing', 'LISTING OF JS KSE100 EXCHANGE TRADED FUND')]
 INFO: 2 IPO-related notices found: [('2026-11-23', 'ipo_listing', 'LISTING OF ABHI MICROFINANCE BANK LIMITED'), ('2026-11-19', 'ipo_prospectus', 'FOR ALL CONCERNED PLACEMENT OF REVISED DRAFT PROSP')]
 
-DONE: 543 unique events written to events_psx_notices.jsonl (4 duplicates dropped)
-OK    PSX notices (13s)
+DONE: 537 unique events written to events_psx_notices.jsonl (4 duplicates dropped)
+OK    PSX notices (21s)
 
 ============================================================
 RUNNING: PSX payouts
@@ -443,190 +440,192 @@ WARNING: skipped malformed payout row: time data '13/13/2025' does not match for
 INFO: 1/25 rows skipped as malformed
 
 DONE: 758 unique payout events written to events_psx_payouts.jsonl (4 duplicates dropped)
-OK    PSX payouts (32s)
+OK    PSX payouts (35s)
 
 ============================================================
 RUNNING: Merge all sources
 ============================================================
 INFO: loaded 30 events from sbp_mpc (events_sbp.json)
 INFO: loaded 95 events from pbs_calendar (events_pbs.json)
-INFO: loaded 16 events from pama_auto_sales (events_pama.json)
+INFO: loaded 15 events from pama_auto_sales (events_pama.json)
 INFO: loaded 16 events from psx_holidays (events_holidays.json)
 INFO: loaded 15 events from sbp_remittances (events_remittances.json)
 INFO: loaded 65 events from sbp_fx_reserves (events_fx_reserves.json)
 INFO: loaded 14 events from sbp_current_account (events_current_account.json)
-INFO: loaded 6702 events from psx_announcements (events_psx_announcements.jsonl)
-INFO: loaded 543 events from psx_notices (events_psx_notices.jsonl)
+INFO: loaded 6667 events from psx_announcements (events_psx_announcements.jsonl)
+INFO: loaded 537 events from psx_notices (events_psx_notices.jsonl)
 INFO: loaded 758 events from psx_payouts (events_psx_payouts.jsonl)
 INFO: loaded 97 events from finhisaab_announcements (events_finhisaab_company.json)
 INFO: 53 FinHisaab events dropped -- the same PSX document is already in the PSX feed
-INFO: 140 duplicate ids dropped on merge
-INFO: 662 events trimmed outside [2026-09-14, 2027-12-13]
+INFO: 139 duplicate ids dropped on merge
+INFO: 663 events trimmed outside [2026-09-15, 2027-12-14]
 
-DONE: 7496 total events written to events_merged.json
-  window: 2026-09-14 to 2027-12-13
-  pama_auto_sales         16
+DONE: 7454 total events written to events_merged.json
+  window: 2026-09-15 to 2027-12-14
+  pama_auto_sales         15
   pbs_calendar            95
-  psx_announcements     6628
+  psx_announcements     6594
   psx_holidays             2
-  psx_notices            476
+  psx_notices            470
   psx_payouts            160
   sbp_current_account     14
   sbp_fx_reserves         65
-  sbp_mpc                 25
+  sbp_mpc                 24
   sbp_remittances         15
 
-Date range: 2026-09-14 to 2027-12-13
+Date range: 2026-09-15 to 2027-12-13
 OK    Merge all sources (0s)
 
 ============================================================
 RUNNING: Meeting date extraction (text + vision OCR)
 ============================================================
-INFO: 126 events eligible (7370 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
-  [1/126] SHJS: unresolved
-  [2/126] QUET: unresolved
-  [3/126] IML: unresolved
-  [4/126] SYS: unresolved
-  [5/126] ENGROH: unresolved
-  [6/126] GLOT: unresolved
-  [7/126] BAPL: unresolved
-  [8/126] MCBIM: unresolved
-  [9/126] CPHL: unresolved
-  [10/126] ASTM: unresolved
-  [11/126] DSL: unresolved
-  [12/126] JATM: unresolved
-  [13/126] EXIDE: unresolved
-  [14/126] SBL: unresolved
-  [15/126] YOUW: unresolved
-  [16/126] AKDSL: unresolved
-  [17/126] ICCI: unresolved
-  [18/126] AHCL: unresolved
-  [19/126] ZAHID: unresolved
-  [20/126] CCM: unresolved
-INFO: 20/126 processed -- 0 via text, 0 via vision
-  [21/126] NNAR: unresolved
-  [22/126] SRR: unresolved
-  [23/126] GRR: unresolved
-  [24/126] DCR: unresolved
-  [25/126] PACE: unresolved
-  [26/126] ASTL: unresolved
-  [27/126] UDPL: unresolved
-  [28/126] LPGL: unresolved
-  [29/126] FCSC: unresolved
-  [30/126] CWHC: unresolved
-  [31/126] MDTL: unresolved
-  [32/126] FNEL: unresolved
-  [33/126] MSOT: unresolved
-  [34/126] AGHA: unresolved
-  [35/126] BUXL: unresolved
-  [36/126] KOSM: unresolved
-  [37/126] TOWL: unresolved
-  [38/126] BCL: unresolved
-  [39/126] PIBTL: unresolved
-  [40/126] PNSC: unresolved
-INFO: 40/126 processed -- 0 via text, 0 via vision
-  [41/126] INKL: unresolved
-  [42/126] UBDL: unresolved
-  [43/126] BFAGRO: unresolved
-  [44/126] ICL: unresolved
-  [45/126] NSRM: unresolved
-  [46/126] FTMM: unresolved
-  [47/126] TREET: unresolved
-  [48/126] KOIL: unresolved
-  [49/126] SHCM: unresolved
-  [50/126] ARCTM: unresolved
-  [51/126] PSO: unresolved
-  [52/126] KOHE: unresolved
-  [53/126] TREET: unresolved
-  [54/126] FTMM: unresolved
-  [55/126] IREIT: unresolved
-  [56/126] TREET: unresolved
-  [57/126] IMAGE: unresolved
-  [58/126] TSMF: unresolved
-  [59/126] FTSM: unresolved
-  [60/126] TBL: unresolved
-INFO: 60/126 processed -- 0 via text, 0 via vision
-  [61/126] WASL: unresolved
-  [62/126] CNERGY: unresolved
-  [63/126] ISIL: unresolved
-  [64/126] SHDT: unresolved
-  [65/126] BECO: unresolved
-  [66/126] SPL: unresolved
-  [67/126] GIL: unresolved
-  [68/126] SGABL: unresolved
-  [69/126] BFMOD: unresolved
-  [70/126] IDRT: unresolved
-  [71/126] FFL: unresolved
-  [72/126] BBFL: unresolved
-  [73/126] HAFL: unresolved
-  [74/126] BTL: unresolved
-  [75/126] FASM: unresolved
-  [76/126] BHAT: unresolved
-  [77/126] ELCM: unresolved
-  [78/126] ADMM: unresolved
-  [79/126] GIL: unresolved
-  [80/126] PRWM: unresolved
-INFO: 80/126 processed -- 0 via text, 0 via vision
-  [81/126] ORM: unresolved
-  [82/126] PGLC: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [83/126] STML: unresolved
-  [84/126] HAFL: unresolved
-  [85/126] IMS: unresolved
-  [86/126] SOYASUP: unresolved
-  [87/126] DINT: unresolved
-  [88/126] MUGHAL: unresolved
-  [89/126] CSAP: unresolved
-  [90/126] NCL: unresolved
-  [91/126] GEMMEL: unresolved
-  [92/126] KOHC: unresolved
-  [93/126] PTL: unresolved
-  [94/126] SARC: unresolved
-  [95/126] MFFL: unresolved
-  [96/126] LOADS: unresolved
-  [97/126] APL: unresolved
-  [98/126] 786: unresolved
-  [99/126] ITANZ: unresolved
-  [100/126] THCCL: unresolved
-INFO: 100/126 processed -- 0 via text, 0 via vision
-  [101/126] MACTER: unresolved
-  [102/126] PREMA: unresolved
-  [103/126] BIFO: unresolved
-  [104/126] JVDC: unresolved
-  [105/126] OML: unresolved
-  [106/126] FANM: unresolved
-  [107/126] AGIL: unresolved
-  [108/126] DEL: unresolved
-  [109/126] JDMT: unresolved
-  [110/126] EMCO: unresolved
-  [111/126] ALTN: unresolved
-  [112/126] ECOP: unresolved
-  [113/126] NICL: unresolved
-  [114/126] PPL: unresolved
-  [115/126] ZAHID: unresolved
-  [116/126] FFC: unresolved
-  [117/126] ENGROH: unresolved
-  [118/126] HUBC: unresolved
-  [119/126] ZTL: unresolved
-  [120/126] GGGL: unresolved
-INFO: 120/126 processed -- 0 via text, 0 via vision
-  [121/126] IBLHL: unresolved
-  [122/126] DNCC: unresolved
-  [123/126] FLYNG: unresolved
-  [124/126] UDLI: unresolved
-  [125/126] ATRL: unresolved
-  [126/126] FCL: unresolved
+INFO: 125 events eligible (7329 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
+  [1/125] AGL: vision
+  [2/125] FFC: vision
+  [3/125] JAZZSURE: text
+  [4/125] SHJS: unresolved
+  [5/125] QUET: unresolved
+  [6/125] IML: unresolved
+  [7/125] SYS: unresolved
+  [8/125] ENGROH: unresolved
+  [9/125] GLOT: unresolved
+  [10/125] BAPL: unresolved
+  [11/125] MCBIM: unresolved
+  [12/125] CPHL: unresolved
+  [13/125] ASTM: unresolved
+  [14/125] DSL: unresolved
+  [15/125] JATM: unresolved
+  [16/125] EXIDE: unresolved
+  [17/125] SBL: unresolved
+  [18/125] YOUW: unresolved
+  [19/125] AKDSL: unresolved
+  [20/125] ICCI: unresolved
+INFO: 20/125 processed -- 1 via text, 2 via vision
+  [21/125] AHCL: unresolved
+  [22/125] ZAHID: unresolved
+  [23/125] CCM: unresolved
+  [24/125] NNAR: unresolved
+  [25/125] SRR: unresolved
+  [26/125] GRR: unresolved
+  [27/125] DCR: unresolved
+  [28/125] PACE: unresolved
+  [29/125] ASTL: unresolved
+  [30/125] UDPL: unresolved
+  [31/125] LPGL: unresolved
+  [32/125] FCSC: unresolved
+  [33/125] CWHC: unresolved
+  [34/125] MDTL: unresolved
+  [35/125] FNEL: unresolved
+  [36/125] MSOT: unresolved
+  [37/125] AGHA: unresolved
+  [38/125] BUXL: unresolved
+  [39/125] KOSM: unresolved
+  [40/125] TOWL: unresolved
+INFO: 40/125 processed -- 1 via text, 2 via vision
+  [41/125] BCL: unresolved
+  [42/125] PIBTL: unresolved
+  [43/125] PNSC: unresolved
+  [44/125] INKL: unresolved
+  [45/125] UBDL: unresolved
+  [46/125] BFAGRO: unresolved
+  [47/125] ICL: unresolved
+  [48/125] NSRM: unresolved
+  [49/125] FTMM: unresolved
+  [50/125] TREET: unresolved
+  [51/125] KOIL: unresolved
+  [52/125] SHCM: unresolved
+  [53/125] ARCTM: unresolved
+  [54/125] PSO: unresolved
+  [55/125] KOHE: unresolved
+  [56/125] TREET: unresolved
+  [57/125] FTMM: unresolved
+  [58/125] IREIT: unresolved
+  [59/125] TREET: unresolved
+  [60/125] IMAGE: unresolved
+INFO: 60/125 processed -- 1 via text, 2 via vision
+  [61/125] TSMF: unresolved
+  [62/125] FTSM: unresolved
+  [63/125] TBL: unresolved
+  [64/125] WASL: unresolved
+  [65/125] CNERGY: unresolved
+  [66/125] ISIL: unresolved
+  [67/125] SHDT: unresolved
+  [68/125] BECO: unresolved
+  [69/125] SPL: unresolved
+  [70/125] GIL: unresolved
+  [71/125] SGABL: unresolved
+  [72/125] BFMOD: unresolved
+  [73/125] IDRT: unresolved
+  [74/125] FFL: unresolved
+  [75/125] BBFL: unresolved
+  [76/125] HAFL: unresolved
+  [77/125] BTL: unresolved
+  [78/125] FASM: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289643.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289643.pdf. Retrying in 1s...
+  [79/125] BHAT: unresolved
+  [80/125] ELCM: unresolved
+INFO: 80/125 processed -- 1 via text, 2 via vision
+  [81/125] ADMM: unresolved
+  [82/125] GIL: unresolved
+  [83/125] PRWM: unresolved
+  [84/125] ORM: unresolved
+  [85/125] PGLC: unresolved
+  [86/125] STML: unresolved
+  [87/125] HAFL: unresolved
+  [88/125] IMS: unresolved
+  [89/125] SOYASUP: unresolved
+  [90/125] DINT: unresolved
+  [91/125] MUGHAL: unresolved
+  [92/125] CSAP: unresolved
+  [93/125] NCL: unresolved
+  [94/125] GEMMEL: unresolved
+  [95/125] KOHC: unresolved
+  [96/125] PTL: unresolved
+  [97/125] SARC: unresolved
+  [98/125] MFFL: unresolved
+  [99/125] LOADS: unresolved
+  [100/125] APL: unresolved
+INFO: 100/125 processed -- 1 via text, 2 via vision
+  [101/125] 786: unresolved
+  [102/125] ITANZ: unresolved
+  [103/125] THCCL: unresolved
+  [104/125] MACTER: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289186.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289186.pdf. Retrying in 1s...
+  [105/125] PREMA: unresolved
+  [106/125] BIFO: unresolved
+  [107/125] JVDC: unresolved
+  [108/125] OML: unresolved
+  [109/125] FANM: unresolved
+WARNING: https://dps.psx.com.pk/download/document/289024.pdf fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/download/document/289024.pdf. Retrying in 1s...
+  [110/125] AGIL: unresolved
+  [111/125] DEL: unresolved
+  [112/125] JDMT: unresolved
+  [113/125] EMCO: unresolved
+  [114/125] ALTN: unresolved
+  [115/125] ECOP: unresolved
+  [116/125] NICL: unresolved
+  [117/125] PPL: unresolved
+  [118/125] ZAHID: unresolved
+  [119/125] FFC: unresolved
+  [120/125] ENGROH: unresolved
+INFO: 120/125 processed -- 1 via text, 2 via vision
+  [121/125] HUBC: unresolved
+  [122/125] ZTL: unresolved
+  [123/125] GGGL: unresolved
+  [124/125] IBLHL: unresolved
+  [125/125] DNCC: unresolved
 
-DONE: 0/126 resolved this run (0 via text, 0 via vision), 1914 total events now show real scheduled dates, written to events_merged.json
-OK    Meeting date extraction (text + vision OCR) (1524s)
+DONE: 3/125 resolved this run (1 via text, 2 via vision), 1907 total events now show real scheduled dates, written to events_merged.json
+OK    Meeting date extraction (text + vision OCR) (1280s)
 
 ============================================================
 RUNNING: Sentiment classification
 ============================================================
-INFO: 3928 already cached, 0 rule-classified, 3568 skipped (no sentiment applicable), 0 need a Gemini call
+INFO: 3882 already cached, 0 rule-classified, 3559 skipped (no sentiment applicable), 13 need a Gemini call
+INFO: classifying batch 1/1 (13 events)...
 
-DONE: 3928/7496 events now have sentiment, written to events_merged.json
-OK    Sentiment classification (0s)
+DONE: 3895/7454 events now have sentiment, written to events_merged.json
+OK    Sentiment classification (2s)
 
 ============================================================
 RUNNING: Fetch company domains
@@ -639,13 +638,13 @@ OK    Fetch company domains (0s)
 ============================================================
 RUNNING: Attach company logos
 ============================================================
-DONE: logo_url attached to 6107 events, written to events_merged.json
+DONE: logo_url attached to 6063 events, written to events_merged.json
 OK    Attach company logos (0s)
 
 ============================================================
 RUNNING: Fetch EPS data
 ============================================================
-INFO: 544 symbols total, 1 not due, 543 to fetch or retry
+INFO: 544 symbols total, 497 not due, 47 to fetch or retry
 WARNING: ABL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 1s...
 WARNING: ABL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 2s...
 WARNING: ABL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 4s...
@@ -654,7 +653,6 @@ WARNING: AKD-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server
 WARNING: AKD-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 2s...
 WARNING: AKD-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 4s...
 WARNING: giving up on AKD-FUNDS after 3 attempts
-INFO: 25/543 processed, 22 refreshed successfully, 3 unsuccessful
 WARNING: ALFALAH-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 1s...
 WARNING: ALFALAH-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 2s...
 WARNING: ALFALAH-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALFALAH-FUNDS. Retrying in 4s...
@@ -663,7 +661,6 @@ WARNING: ALHAML-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Ser
 WARNING: ALHAML-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 2s...
 WARNING: ALHAML-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 4s...
 WARNING: giving up on ALHAML-FUNDS after 3 attempts
-INFO: 50/543 processed, 43 refreshed successfully, 7 unsuccessful
 WARNING: ATLAS-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 1s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 2s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 4s...
@@ -684,7 +681,6 @@ WARNING: BAHLTFC9 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: BAHLTFC9 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 2s...
 WARNING: BAHLTFC9 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 4s...
 WARNING: giving up on BAHLTFC9 after 3 attempts
-INFO: 75/543 processed, 63 refreshed successfully, 12 unsuccessful
 WARNING: BIPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 1s...
 WARNING: BIPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 2s...
 WARNING: BIPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 4s...
@@ -693,15 +689,10 @@ WARNING: BIPLSC2 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: BIPLSC2 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 2s...
 WARNING: BIPLSC2 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 4s...
 WARNING: giving up on BIPLSC2 after 3 attempts
-INFO: 100/543 processed, 86 refreshed successfully, 14 unsuccessful
-INFO: 125/543 processed, 111 refreshed successfully, 14 unsuccessful
-INFO: 150/543 processed, 136 refreshed successfully, 14 unsuccessful
 WARNING: FAYSAL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 1s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 2s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 4s...
 WARNING: giving up on FAYSAL-FUNDS after 3 attempts
-INFO: 175/543 processed, 160 refreshed successfully, 15 unsuccessful
-INFO: 200/543 processed, 185 refreshed successfully, 15 unsuccessful
 WARNING: HBL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 1s...
 WARNING: HBL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 2s...
 WARNING: HBL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 4s...
@@ -714,8 +705,6 @@ WARNING: HBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: HBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 2s...
 WARNING: HBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 4s...
 WARNING: giving up on HBLTFC3 after 3 attempts
-INFO: 225/543 processed, 207 refreshed successfully, 18 unsuccessful
-INFO: 250/543 processed, 232 refreshed successfully, 18 unsuccessful
 WARNING: JSBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 1s...
 WARNING: JSBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 2s...
 WARNING: JSBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 4s...
@@ -728,12 +717,11 @@ WARNING: JSIL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Serve
 WARNING: JSIL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 2s...
 WARNING: JSIL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 4s...
 WARNING: giving up on JSIL-FUNDS after 3 attempts
-INFO: 275/543 processed, 253 refreshed successfully, 22 unsuccessful
+INFO: 25/47 processed, 1 refreshed successfully, 24 unsuccessful
 WARNING: KFGB1 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 1s...
 WARNING: KFGB1 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 2s...
 WARNING: KFGB1 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 4s...
 WARNING: giving up on KFGB1 after 3 attempts
-INFO: 300/543 processed, 275 refreshed successfully, 25 unsuccessful
 WARNING: MCBIM-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 1s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 2s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 4s...
@@ -746,12 +734,10 @@ WARNING: MMBLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: MMBLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 2s...
 WARNING: MMBLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 4s...
 WARNING: giving up on MMBLTFC after 3 attempts
-INFO: 325/543 processed, 296 refreshed successfully, 29 unsuccessful
 WARNING: NBP-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 1s...
 WARNING: NBP-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 2s...
 WARNING: NBP-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 4s...
 WARNING: giving up on NBP-FUNDS after 3 attempts
-INFO: 350/543 processed, 317 refreshed successfully, 33 unsuccessful
 WARNING: NIT-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 1s...
 WARNING: NIT-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 2s...
 WARNING: NIT-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 4s...
@@ -760,14 +746,10 @@ WARNING: OPENFUND fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: OPENFUND fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 2s...
 WARNING: OPENFUND fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 4s...
 WARNING: giving up on OPENFUND after 3 attempts
-INFO: 375/543 processed, 339 refreshed successfully, 36 unsuccessful
 WARNING: PFSLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 1s...
 WARNING: PFSLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 2s...
 WARNING: PFSLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 4s...
 WARNING: giving up on PFSLTFC after 3 attempts
-INFO: 400/543 processed, 363 refreshed successfully, 37 unsuccessful
-INFO: 425/543 processed, 388 refreshed successfully, 37 unsuccessful
-INFO: 450/543 processed, 413 refreshed successfully, 37 unsuccessful
 WARNING: SNBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 1s...
 WARNING: SNBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 2s...
 WARNING: SNBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 4s...
@@ -776,8 +758,6 @@ WARNING: SNBLTFC4 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: SNBLTFC4 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 2s...
 WARNING: SNBLTFC4 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 4s...
 WARNING: giving up on SNBLTFC4 after 3 attempts
-INFO: 475/543 processed, 435 refreshed successfully, 40 unsuccessful
-INFO: 500/543 processed, 459 refreshed successfully, 41 unsuccessful
 WARNING: TPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 1s...
 WARNING: TPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 2s...
 WARNING: TPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 4s...
@@ -794,21 +774,20 @@ WARNING: UBLTFC5 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: UBLTFC5 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 2s...
 WARNING: UBLTFC5 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 4s...
 WARNING: giving up on UBLTFC5 after 3 attempts
-INFO: 525/543 processed, 479 refreshed successfully, 46 unsuccessful
 
-DONE: 509/559 symbols have EPS data. 497 refreshed successfully; 46 unsuccessful. Written to eps_data_cache.json
-OK    Fetch EPS data (1118s)
+DONE: 509/559 symbols have EPS data. 1 refreshed successfully; 46 unsuccessful. Written to eps_data_cache.json
+OK    Fetch EPS data (323s)
 
 ============================================================
 RUNNING: Attach EPS data
 ============================================================
-DONE: EPS data attached to 1485 results events, written to events_merged.json
+DONE: EPS data attached to 1478 results events, written to events_merged.json
 OK    Attach EPS data (0s)
 
 ============================================================
 RUNNING: Attach Shariah compliance
 ============================================================
-DONE: shariah_compliant attached to 6077 events, written to events_merged.json
+DONE: shariah_compliant attached to 6035 events, written to events_merged.json
 INFO: 51 symbols in your events had no match in the compliance list (funds/ETFs/ ecomposites not covered by this notice, or symbols that have since changed): ['786', 'ABHI', 'ABL-FUNDS', 'AKD-FUNDS', 'ALFALAH-FUNDS', 'ALHAML-FUNDS', 'ASLCPS', 'ASLPS', 'ATLAS-FUNDS', 'AWT-FUNDS', 'BAFLTFC6', 'BAHLTFC10', 'BAHLTFC9', 'BIPLSC', 'BIPLSC2']...
 OK    Attach Shariah compliance (0s)
 
@@ -822,14 +801,14 @@ INFO: BPM6 {'current_account': {'2025-10-31': -307.0, '2026-09-30': -371.0, '202
   policy_rate      3 values, latest ('2026-10-26', 12.0)
 DONE: 0 values added or revised
 WARNING: CPI 2026-10: press release not found
-OK    Fetch macro values from SBP and PBS (9s)
+OK    Fetch macro values from SBP and PBS (24s)
 
 ============================================================
 RUNNING: Attach macro values (SBP/PBS first, FinHisaab fallback)
 ============================================================
   remittances      2/3 past events filled (2 from sbp)
   current_account  2/2 past events filled (2 from sbp)
-  mpc              2/2 past events filled (2 from sbp)
+  mpc              1/2 past events filled (1 from sbp)
   cpi_monthly      2/3 past events filled (2 from pbs)
 OK    Attach macro values (SBP/PBS first, FinHisaab fallback) (0s)
 
@@ -854,16 +833,16 @@ INFO: no prior week in history yet -- this is either the first run, or last week
 INFO: confirmed event for 2026-12-04
 
 DONE: written to events_merged.json
-OK    Confirm SBP FX reserves (real values) (3s)
+OK    Confirm SBP FX reserves (real values) (4s)
 
 ============================================================
 RUNNING: Export upcoming.json for the portfolio tracker
 ============================================================
-DONE: 205 events (46 company, 159 macro) written to upcoming.json
+DONE: 211 events (52 company, 159 macro) written to upcoming.json
 OK    Export upcoming.json for the portfolio tracker (0s)
 
 ============================================================
-PIPELINE SUMMARY (48.0 min total)
+PIPELINE SUMMARY (31.0 min total)
 ============================================================
   OK    sbp
   OK    pbs
