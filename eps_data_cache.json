@@ -2352,8 +2352,8 @@
   },
   "JSGBETF": {
     "resolved": false,
-    "fetched_at": "2026-12-15T14:25:53+00:00",
-    "last_attempt_at": "2026-12-15T14:25:53+00:00"
+    "fetched_at": "2026-12-16T08:25:04+00:00",
+    "last_attempt_at": "2026-12-16T08:25:04+00:00"
   },
   "JSGCL": {
     "resolved": true,
@@ -2882,8 +2882,8 @@
   },
   "MZNPETF": {
     "resolved": false,
-    "fetched_at": "2026-12-15T14:28:49+00:00",
-    "last_attempt_at": "2026-12-15T14:28:49+00:00"
+    "fetched_at": "2026-12-16T08:25:12+00:00",
+    "last_attempt_at": "2026-12-16T08:25:12+00:00"
   },
   "NATF": {
     "resolved": true,
@@ -3127,8 +3127,8 @@
   },
   "OPENFUND": {
     "resolved": false,
-    "last_attempt_at": "2026-12-15T14:30:11+00:00",
-    "fetched_at": "2026-12-15T14:30:11+00:00"
+    "last_attempt_at": "2026-12-16T08:25:19+00:00",
+    "fetched_at": "2026-12-16T08:25:19+00:00"
   },
   "ORM": {
     "resolved": true,
