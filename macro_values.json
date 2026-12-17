@@ -17,6 +17,12 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         },
         {
+          "period": "2025-11-30",
+          "value": 3188.0,
+          "source": "sbp",
+          "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
+        },
+        {
           "period": "2026-08-31",
           "value": 3657.0,
           "source": "sbp",
@@ -33,9 +39,15 @@
           "value": 3892.0,
           "source": "sbp",
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
+        },
+        {
+          "period": "2026-11-30",
+          "value": 3687.0,
+          "source": "sbp",
+          "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-12-17T00:34:50Z"
+      "last_sync": "2026-12-17T22:25:00Z"
     },
     "current_account": {
       "unit": "USD million",
@@ -54,6 +66,12 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         },
         {
+          "period": "2025-11-30",
+          "value": 16.0,
+          "source": "sbp",
+          "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
+        },
+        {
           "period": "2026-08-31",
           "value": -73.0,
           "source": "sbp",
@@ -67,12 +85,18 @@
         },
         {
           "period": "2026-10-31",
-          "value": 39.0,
+          "value": 65.0,
+          "source": "sbp",
+          "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
+        },
+        {
+          "period": "2026-11-30",
+          "value": -158.0,
           "source": "sbp",
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-12-17T00:34:50Z"
+      "last_sync": "2026-12-17T22:25:00Z"
     },
     "cpi_yoy": {
       "unit": "percent",
@@ -132,7 +156,7 @@
     }
   },
   "_about": "Macro values fetched directly from SBP and PBS by fetch_macro_values.py. attach_finhisaab_values.py prefers these over data/finhisaab_values.json.",
-  "generated_at": "2026-12-17T00:35:12Z",
+  "generated_at": "2026-12-17T22:25:23Z",
   "failures": [
     "CPI 2026-10: press release not found",
     "MPC 2026-12-14: statement not found"
