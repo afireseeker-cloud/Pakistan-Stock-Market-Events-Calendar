@@ -16920,5 +16920,80 @@
     "scheduled_time": "15:30",
     "method": "vision",
     "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-SSOM-2026-12-22-1523": {
+    "scheduled_date": "2026-12-22",
+    "scheduled_time": "11:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-SIEM-2026-12-22-1508": {
+    "scheduled_date": "2027-01-14",
+    "scheduled_time": null,
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-GATI-2026-12-22-1214": {
+    "scheduled_date": "2026-12-22",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-FABL-2026-12-22-1135": {
+    "scheduled_date": "2027-01-13",
+    "scheduled_time": "10:00",
+    "method": "text"
+  },
+  "psx-annc-NONS-2026-12-22-1520": {
+    "scheduled_date": "2026-12-29",
+    "scheduled_time": "11:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-ABHI-2026-12-22-1513": {
+    "scheduled_date": "2026-12-22",
+    "scheduled_time": "14:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-SBL-2026-12-22-1505": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
+  },
+  "psx-annc-SASML-2026-12-22-1448": {
+    "scheduled_date": "2026-12-30",
+    "scheduled_time": "12:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-UVIC-2026-12-22-1428": {
+    "scheduled_date": "2026-12-22",
+    "scheduled_time": null,
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-BIPL-2026-12-22-1422": {
+    "scheduled_date": "2026-12-22",
+    "scheduled_time": "10:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-HABSM-2026-12-22-1214": {
+    "scheduled_date": "2026-12-29",
+    "scheduled_time": "12:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-JSML-2026-12-22-1108": {
+    "scheduled_date": "2026-12-29",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-TELE-2026-12-22-1011": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
   }
 }
