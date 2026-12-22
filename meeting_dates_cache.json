@@ -16851,5 +16851,74 @@
     "scheduled_time": "10:30",
     "method": "vision",
     "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-AGSML-2026-12-21-1440": {
+    "scheduled_date": "2027-01-11",
+    "scheduled_time": "09:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-JGICL-2026-12-21-1116": {
+    "scheduled_date": "2026-12-21",
+    "scheduled_time": "09:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-EFERT-2026-12-21-1515": {
+    "scheduled_date": "2026-12-21",
+    "scheduled_time": null,
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-AGL-2026-12-21-1339": {
+    "scheduled_date": "2026-12-21",
+    "scheduled_time": "13:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-SML-2026-12-21-1254": {
+    "scheduled_date": "2026-12-28",
+    "scheduled_time": "10:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-FFC-2026-12-21-1222": {
+    "scheduled_date": "2026-12-21",
+    "scheduled_time": "10:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-GLOT-2026-12-21-1137": {
+    "scheduled_date": "2026-12-28",
+    "scheduled_time": "09:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-ATIL-2026-12-21-0959": {
+    "scheduled_date": "2026-12-29",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-CHBL-2026-12-21-1511": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
+  },
+  "psx-annc-TSPL-2026-12-21-1343": {
+    "scheduled_date": "2026-12-24",
+    "scheduled_time": "09:00",
+    "method": "text"
+  },
+  "psx-annc-SSGC-2026-12-21-1339": {
+    "scheduled_date": null,
+    "scheduled_time": null,
+    "method": null
+  },
+  "psx-annc-FPRM-2026-12-21-1129": {
+    "scheduled_date": "2026-12-24",
+    "scheduled_time": "15:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
   }
 }
