@@ -17058,5 +17058,75 @@
     "scheduled_time": "15:30",
     "method": "vision",
     "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-UDLI-2026-12-24-1429": {
+    "scheduled_date": "2027-01-18",
+    "scheduled_time": "10:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-PAKD-2026-12-24-1423": {
+    "scheduled_date": "2026-12-24",
+    "scheduled_time": null,
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-ENGROH-2026-12-24-1252": {
+    "scheduled_date": "2026-12-24",
+    "scheduled_time": null,
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-JATM-2026-12-24-1157": {
+    "scheduled_date": "2026-10-28",
+    "scheduled_time": "09:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-ASTM-2026-12-24-1151": {
+    "scheduled_date": "2026-10-28",
+    "scheduled_time": "10:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-STL-2026-12-24-1115": {
+    "scheduled_date": "2027-01-15",
+    "scheduled_time": "15:00",
+    "method": "text"
+  },
+  "psx-annc-ILP-2026-12-24-1518": {
+    "scheduled_date": "2026-12-24",
+    "scheduled_time": "10:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-NGLEL-2026-12-24-1330": {
+    "scheduled_date": "2026-12-31",
+    "scheduled_time": "11:30",
+    "method": "text"
+  },
+  "psx-annc-SKRS-2026-12-24-1159": {
+    "scheduled_date": "2027-01-01",
+    "scheduled_time": "15:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-DWSM-2026-12-24-1100": {
+    "scheduled_date": "2026-12-30",
+    "scheduled_time": "15:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-GATI-2026-12-24-1006": {
+    "scheduled_date": "2026-12-28",
+    "scheduled_time": "12:30",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
+  },
+  "psx-annc-PNSC-2026-12-24-0923": {
+    "scheduled_date": "2026-12-23",
+    "scheduled_time": "11:00",
+    "method": "vision",
+    "model": "gemini-3.1-flash-lite"
   }
 }
