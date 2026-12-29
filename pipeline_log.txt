@@ -343,35 +343,34 @@ INFO: page 15 (offset=700): 51 rows
 INFO: page 16 (offset=750): 51 rows
 INFO: page 17 (offset=800): 51 rows
 INFO: page 18 (offset=850): 51 rows
-INFO: page 19 (offset=900): 5 rows
-INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Issuance of Short-Term Sukuk-2 Rupees 3 billion', 'Buy-Back Of Shares', 'Material Information']
-INFO: 23/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Sad Demise of Chairman', 'Sad Demise of Chairman', 'Sad Demise of Director']
+INFO: page 19 (offset=900): 49 rows
+INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Buy-Back of Shares', 'Material Information']
+INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Change of Management', 'Unusual Movement in Volume of the Shares of Safe M']
+INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Sad Demise of Director', 'UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF NAZIR ', 'UNUSUAL MOVEMENT IN VOLUME OF THE SHARES OF GHANI ']
 INFO: 2 cancelled/revoked events detected: [('PAKD', 'Resolution Adopted in 8th EOGM held on D'), ('PAKD', 'Resolution Adopted in 8th EOGM held on D')]
-INFO: 20/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Unusual Movement in volume of the shares of Allied', 'General Meetings / Briefing Sessions', 'Publication of Corrigendum to the Public Announcem']
-INFO: 26/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['GCIL | Ghani Chemical Industries Limited - Issuanc', 'Signing of contract for 1 MW Solar Project', 'General Meetings / Briefing Sessions']
-INFO: 19/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Change of Director', 'Supreme Court Detailed Reasons in Appeals against ']
-INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Usual Movement in Volume of the Shares of Kohinoor', 'Publication of Public Announcement of Intention by', 'DISCLOSURE OF EXEMPTED TRANSACTIONS PURSUANT TO SE']
-INFO: 1 cancelled/revoked events detected: [('SFAT', 'BOARD MEETING')]
-INFO: 27/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director', 'Material Information', 'UNUSUAL MOVEMENT IN VOLUME OF THE SHARES']
-INFO: 1 cancelled/revoked events detected: [('HAEL', 'Notice of Extraordinary General Meeting')]
-INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Implementation of the Scheme of Arrangement - PICI', 'Significant Progress in Implementation of the Cour', 'Newspaper Cuttings - Ghani Global Holdings Limited']
+INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['General Meetings / Briefing Sessions', 'Publication of Corrigendum to the Public Announcem', 'Unusual Movement in Price of the Shares of Elahi C']
+INFO: 24/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UNUSUAL MOVEMENT IN VOLUME OF THE SHARES', 'Unusual Movement of Share Price of the Company', 'Rebalancing of Meezan Pakistan Exchange Traded Fun']
+INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Change of Director', 'Supreme Court Detailed Reasons in Appeals against ', 'Issuance of Sukuk - V']
+INFO: 23/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Usual Movement in Volume of the Shares of Kohinoor', 'Publication of Public Announcement of Intention by', 'DISCLOSURE OF EXEMPTED TRANSACTIONS PURSUANT TO SE']
+INFO: 2 cancelled/revoked events detected: [('SFAT', 'BOARD MEETING'), ('HAEL', 'Notice of Extraordinary General Meeting')]
+INFO: 24/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Unusual Movement in Price of the Shares', 'PRESENTATION OF CBS DT 19-12-2026', 'Unusual Movement in Volume of the Shares of Habib ']
+INFO: 23/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Newspaper Cuttings - Ghani Global Holdings Limited', 'Unusual movement in price of the shares of WorldCa', 'Material Information']
 INFO: 1 cancelled/revoked events detected: [('GGL', 'Notice of Closure of Share Transfer Book')]
-INFO: 28/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Publication of Public Announcement of Offer to acq', 'Material Information', 'Declaration of interim bonus Shares']
+INFO: 28/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Material Information', 'Material Information']
 INFO: 1 cancelled/revoked events detected: [('ABHI', '120th Board of Directors Meeting of ABHI')]
-INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Removal of restrictions on issuance of Fresh Certi', 'Intimation Regarding Appointment of Acting Chief E', 'UNUSUAL MOVEMENT IN PRICE OF SHARES']
-INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Interim Distribution Alhamra Wada Plan XXII', 'BOP | The Bank of Punjab Auditors Certificate', 'Withdrawal of Public Announcement of Intention to ']
-INFO: 12/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['ANNOUNCEMENT', 'Communication regarding the news item published on', 'CHANGE OF NAME OF THE COMPANY']
-INFO: 20/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['New Appointment as Director', 'Approval of Shariah Compliant Brokerage Services t', 'Addendum Regarding Cessation of Chief Executive Of']
-INFO: 28/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UBLP-ETF Fund Manager Report For the month of Nove', 'Miscellaneous Information', 'FMR of Meezan Pakistan Exchange Traded Fund for th']
-INFO: 32/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UNUSUAL MOVEMENT IN THE PRICE/VOLIUME OF THE SHARE', 'Miscellaneous Information', 'Auditor Certificate for Subscribed Portion of Righ']
+INFO: 16/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['BALLOT PAPER FOR VOTING THROUGH POST FOR POLL TO B', 'Notice under Section 159(4) of Companies Act 2017,', 'Election of Directors of Ghani Glass Limited']
+INFO: 18/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Withdrawal of Public Announcement of Intention to ', 'WITHDRAWAL NOTICE - PUBLIC ANNOUNCEMENT OF INTENTI', 'Material Information - Faysal Bank Limited']
+INFO: 11/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['CHANGE OF NAME OF THE COMPANY', 'DISCLOSURE OF MATERIAL INFORMATION RE SCHEME OF RE', 'Unusual Movement in the volume of shares Amex Ltd']
+INFO: 19/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Approval of Shariah Compliant Brokerage Services t', 'Addendum Regarding Cessation of Chief Executive Of', 'UNUSUAL MOVEMENT IN VOLUME OF THE SHARES - GAMMON ']
+INFO: 33/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UBLP-ETF Fund Manager Report For the month of Nove', 'Miscellaneous Information', 'FMR of Meezan Pakistan Exchange Traded Fund for th']
+INFO: 30/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UNUSUAL MOVEMENT IN THE PRICE OF THE SHARES OF TAN', 'Rebalancing of JS Momentum Factor Exchange Traded ', 'Material Information']
 INFO: 3 cancelled/revoked events detected: [('HTL', 'Notice of Closure of Share Transfer Book'), ('HTL', 'Notice of Closure of Share Transfer Book'), ('HTL', 'Notice of Extraordinary General Meeting ')]
-INFO: 19/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UPDATE ON UBL UAE BRANCHES', 'General Meetings / Briefing Sessions', 'Board Decisions for the meeting dated December 3, ']
-INFO: 21/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DNCC | Dandot Cement Company Limited Auditors Cert', 'Submission of Updated Shariah Disclosures', 'UNUSUAL MOVEMENT IN VOLUME OF THE SHARES']
-INFO: 13/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['DISCLOSURE OF MATERIAL INFORMATION UNDER CLAUSE 5.', 'Mandatory Shariah Disclosure for the Year Ended 30', 'Re-Submission of Shariah Disclosure for the Year E']
-INFO: 2/4 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['UNUSUAL MOVEMENT IN PRICE OF SHARES OF ARM GREEN I', 'Election of directors - Fixation of number of dire']
+INFO: 17/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Material Information', 'Miscellaneous', 'UNUSUAL MOVEMENT IN PRICE OF M/S. LEATHER UP LIMIT']
+INFO: 22/50 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Submission of Updated Shariah Disclosures', 'UNUSUAL MOVEMENT IN VOLUME OF THE SHARES', 'MATERIAL INFORMATION - APPROVAL OF LISTING APPLICA']
+INFO: 13/48 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Re-Submission of Shariah Disclosure for the Year E', 'Disclosure of Material information', 'INTIMATION REGARDING CESSATION OF CHIEF OPERATING ']
 
-DONE: 6299 unique events written to events_psx_announcements.jsonl (79 duplicates dropped)
-OK    PSX announcements (169s)
+DONE: 6341 unique events written to events_psx_announcements.jsonl (81 duplicates dropped)
+OK    PSX announcements (146s)
 
 ============================================================
 RUNNING: PSX notices
@@ -398,19 +397,18 @@ INFO: page 1 (offset=0): 51 rows
 INFO: page 2 (offset=50): 51 rows
 INFO: page 3 (offset=100): 51 rows
 INFO: page 4 (offset=150): 51 rows
-INFO: page 5 (offset=200): 28 rows
+INFO: page 5 (offset=200): 33 rows
 INFO: 1 IPO-related notices found: [('2026-12-09', 'ipo_listing', 'LISTING OF JS KSE100 EXCHANGE TRADED FUND')]
 
-DONE: 573 unique events written to events_psx_notices.jsonl (3 duplicates dropped)
+DONE: 578 unique events written to events_psx_notices.jsonl (3 duplicates dropped)
 OK    PSX notices (16s)
 
 ============================================================
 RUNNING: PSX payouts
 ============================================================
-WARNING: fetch failed (attempt 1/3): 520 Server Error: <none> for url: https://pkdata.afireseeker.workers.dev/payouts. Retrying in 1s...
 INFO: page 1 (offset=0): 26 rows
 INFO: page 21 (offset=500): 26 rows
-INFO: reached last page at offset=750 (21 rows)
+INFO: reached last page at offset=750 (22 rows)
 WARNING: skipped malformed payout row: unexpected token count (1) in book closure cell: '08/09/2026  - 0/09//2026 '
 INFO: 1/25 rows skipped as malformed
 WARNING: skipped malformed payout row: time data '19/25/2026' does not match format '%d/%m/%Y'
@@ -418,7 +416,7 @@ INFO: 1/25 rows skipped as malformed
 WARNING: skipped malformed payout row: time data '13/13/2025' does not match format '%d/%m/%Y'
 INFO: 1/25 rows skipped as malformed
 
-DONE: 763 unique payout events written to events_psx_payouts.jsonl (4 duplicates dropped)
+DONE: 764 unique payout events written to events_psx_payouts.jsonl (4 duplicates dropped)
 OK    PSX payouts (36s)
 
 ============================================================
@@ -431,22 +429,22 @@ INFO: loaded 16 events from psx_holidays (events_holidays.json)
 INFO: loaded 15 events from sbp_remittances (events_remittances.json)
 INFO: loaded 65 events from sbp_fx_reserves (events_fx_reserves.json)
 INFO: loaded 15 events from sbp_current_account (events_current_account.json)
-INFO: loaded 6299 events from psx_announcements (events_psx_announcements.jsonl)
-INFO: loaded 573 events from psx_notices (events_psx_notices.jsonl)
-INFO: loaded 763 events from psx_payouts (events_psx_payouts.jsonl)
+INFO: loaded 6341 events from psx_announcements (events_psx_announcements.jsonl)
+INFO: loaded 578 events from psx_notices (events_psx_notices.jsonl)
+INFO: loaded 764 events from psx_payouts (events_psx_payouts.jsonl)
 INFO: loaded 97 events from finhisaab_announcements (events_finhisaab_company.json)
 INFO: 53 FinHisaab events dropped -- the same PSX document is already in the PSX feed
-INFO: 168 duplicate ids dropped on merge
+INFO: 169 duplicate ids dropped on merge
 INFO: 680 events trimmed outside [2026-09-30, 2027-12-29]
 
-DONE: 7082 total events written to events_merged.json
+DONE: 7129 total events written to events_merged.json
   window: 2026-09-30 to 2027-12-29
   pama_auto_sales         15
   pbs_calendar            95
-  psx_announcements     6213
+  psx_announcements     6254
   psx_holidays             2
-  psx_notices            490
-  psx_payouts            149
+  psx_notices            495
+  psx_payouts            150
   sbp_current_account     15
   sbp_fx_reserves         65
   sbp_mpc                 23
@@ -458,173 +456,155 @@ OK    Merge all sources (0s)
 ============================================================
 RUNNING: Meeting date extraction (text + vision OCR)
 ============================================================
-INFO: 125 events eligible (6957 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
-  [1/125] JDWS: vision
-  [2/125] PAKD: vision
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname M identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
-  warnings.warn("tzname {tzname} identified but not understood.  "
-  [3/125] SYS: text
+INFO: 119 events eligible (7010 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
+  [1/119] AKBL: vision
+  [2/119] LEUL: text
+  [3/119] CPHL: vision
+  [4/119] UNITY: vision
+  [5/119] HTL: vision
+  [6/119] ADAMS: vision
+  [7/119] FRSM: vision
+  [8/119] FPRM: vision
+  [9/119] SFAT: unresolved
+  [10/119] WAHDAT: unresolved
+  [11/119] FEM: unresolved
+  [12/119] TSPL: unresolved
+  [13/119] SBL: unresolved
+  [14/119] TELE: unresolved
+  [15/119] CHBL: unresolved
+  [16/119] SSGC: unresolved
+  [17/119] CTM: unresolved
 WARNING: Gemini call failed (attempt 1/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 1s...
-WARNING: Gemini call failed (attempt 2/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 2s...
-  [4/125] SHJS: vision
-  [5/125] SEARL: vision
-  [6/125] AABS: vision
-  [7/125] CHAS: vision
-  [8/125] SML: vision
-  [9/125] SFAT: unresolved
-  [10/125] TRG: text
-  [11/125] UBL: text
-  [12/125] SPAC2: vision
-  [13/125] WAHDAT: unresolved
-  [14/125] WAHDAT: vision
-  [15/125] FEM: unresolved
+  [18/119] ASIC: unresolved
+  [19/119] LSEFSL: unresolved
+  [20/119] LSECL: unresolved
+INFO: 20/119 processed -- 1 via text, 7 via vision
+  [21/119] SHJS: unresolved
+  [22/119] QUET: unresolved
+  [23/119] IML: unresolved
+  [24/119] SYS: unresolved
+  [25/119] ENGROH: unresolved
+  [26/119] GLOT: unresolved
+  [27/119] BAPL: unresolved
+  [28/119] MCBIM: unresolved
+  [29/119] CPHL: unresolved
+  [30/119] ASTM: unresolved
+  [31/119] DSL: unresolved
+  [32/119] JATM: unresolved
+  [33/119] EXIDE: unresolved
+  [34/119] SBL: unresolved
+  [35/119] YOUW: unresolved
 WARNING: Gemini call failed (attempt 1/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 1s...
-  [16/125] SLCL: vision
+  [36/119] AKDSL: unresolved
+  [37/119] ICCI: unresolved
+  [38/119] AHCL: unresolved
+  [39/119] ZAHID: unresolved
+  [40/119] CCM: unresolved
+INFO: 40/119 processed -- 1 via text, 7 via vision
+  [41/119] NNAR: unresolved
+  [42/119] SRR: unresolved
+  [43/119] GRR: unresolved
+  [44/119] DCR: unresolved
+  [45/119] PACE: unresolved
+  [46/119] ASTL: unresolved
+  [47/119] UDPL: unresolved
+  [48/119] LPGL: unresolved
+  [49/119] FCSC: unresolved
+  [50/119] CWHC: unresolved
+  [51/119] MDTL: unresolved
+  [52/119] FNEL: unresolved
+  [53/119] MSOT: unresolved
+  [54/119] AGHA: unresolved
+  [55/119] BUXL: unresolved
+  [56/119] KOSM: unresolved
+  [57/119] TOWL: unresolved
+  [58/119] BCL: unresolved
+  [59/119] PIBTL: unresolved
+  [60/119] PNSC: unresolved
+INFO: 60/119 processed -- 1 via text, 7 via vision
+  [61/119] INKL: unresolved
+  [62/119] UBDL: unresolved
+  [63/119] BFAGRO: unresolved
+  [64/119] ICL: unresolved
+  [65/119] NSRM: unresolved
 WARNING: Gemini call failed (attempt 1/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 1s...
-  [17/125] CHBL: vision
-  [18/125] TSPL: unresolved
-  [19/125] SBL: unresolved
-  [20/125] TELE: unresolved
-INFO: 20/125 processed -- 3 via text, 11 via vision
-  [21/125] CHBL: unresolved
-  [22/125] SSGC: unresolved
-  [23/125] CTM: unresolved
-  [24/125] ASIC: unresolved
-  [25/125] LSEFSL: unresolved
-  [26/125] LSECL: unresolved
-  [27/125] SHJS: unresolved
-  [28/125] QUET: unresolved
-  [29/125] IML: unresolved
-  [30/125] SYS: unresolved
-  [31/125] ENGROH: unresolved
+  [66/119] FTMM: unresolved
+  [67/119] TREET: unresolved
+  [68/119] KOIL: unresolved
+  [69/119] SHCM: unresolved
+  [70/119] ARCTM: unresolved
+  [71/119] PSO: unresolved
+  [72/119] KOHE: unresolved
+  [73/119] TREET: unresolved
+  [74/119] FTMM: unresolved
+  [75/119] IREIT: unresolved
+  [76/119] TREET: unresolved
+  [77/119] IMAGE: unresolved
+  [78/119] TSMF: unresolved
+  [79/119] FTSM: unresolved
+  [80/119] TBL: unresolved
+INFO: 80/119 processed -- 1 via text, 7 via vision
+  [81/119] WASL: unresolved
+  [82/119] CNERGY: unresolved
+  [83/119] ISIL: unresolved
+  [84/119] SHDT: unresolved
+  [85/119] BECO: unresolved
+  [86/119] SPL: unresolved
+  [87/119] GIL: unresolved
+  [88/119] SGABL: unresolved
+  [89/119] BFMOD: unresolved
+  [90/119] IDRT: unresolved
+  [91/119] FFL: unresolved
+  [92/119] BBFL: unresolved
+  [93/119] HAFL: unresolved
+  [94/119] BTL: unresolved
+  [95/119] FASM: unresolved
+  [96/119] BHAT: unresolved
+  [97/119] ELCM: unresolved
+  [98/119] ADMM: unresolved
+  [99/119] GIL: unresolved
+  [100/119] PRWM: unresolved
+INFO: 100/119 processed -- 1 via text, 7 via vision
+  [101/119] ORM: unresolved
+  [102/119] PGLC: unresolved
+  [103/119] STML: unresolved
+  [104/119] HAFL: unresolved
+  [105/119] IMS: unresolved
+  [106/119] SOYASUP: unresolved
+  [107/119] DINT: unresolved
+  [108/119] MUGHAL: unresolved
+  [109/119] CSAP: unresolved
+  [110/119] NCL: unresolved
+  [111/119] GEMMEL: unresolved
+  [112/119] KOHC: unresolved
+  [113/119] PTL: unresolved
+  [114/119] SARC: unresolved
+  [115/119] MFFL: unresolved
 WARNING: Gemini call failed (attempt 1/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 1s...
-WARNING: Gemini call failed (attempt 2/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 2s...
-  [32/125] GLOT: unresolved
-  [33/125] BAPL: unresolved
-  [34/125] MCBIM: unresolved
-  [35/125] CPHL: unresolved
-  [36/125] ASTM: unresolved
-  [37/125] DSL: unresolved
-  [38/125] JATM: unresolved
-  [39/125] EXIDE: unresolved
-  [40/125] SBL: unresolved
-INFO: 40/125 processed -- 3 via text, 11 via vision
-  [41/125] YOUW: unresolved
-  [42/125] AKDSL: unresolved
-  [43/125] ICCI: unresolved
-  [44/125] AHCL: unresolved
-  [45/125] ZAHID: unresolved
-  [46/125] CCM: unresolved
-  [47/125] NNAR: unresolved
-  [48/125] SRR: unresolved
-  [49/125] GRR: unresolved
-  [50/125] DCR: unresolved
-  [51/125] PACE: unresolved
-  [52/125] ASTL: unresolved
-  [53/125] UDPL: unresolved
-  [54/125] LPGL: unresolved
-  [55/125] FCSC: unresolved
-  [56/125] CWHC: unresolved
-  [57/125] MDTL: unresolved
-  [58/125] FNEL: unresolved
-  [59/125] MSOT: unresolved
-  [60/125] AGHA: unresolved
-INFO: 60/125 processed -- 3 via text, 11 via vision
-  [61/125] BUXL: unresolved
-  [62/125] KOSM: unresolved
-  [63/125] TOWL: unresolved
-  [64/125] BCL: unresolved
-  [65/125] PIBTL: unresolved
-  [66/125] PNSC: unresolved
-  [67/125] INKL: unresolved
-  [68/125] UBDL: unresolved
-  [69/125] BFAGRO: unresolved
-  [70/125] ICL: unresolved
-  [71/125] NSRM: unresolved
-  [72/125] FTMM: unresolved
-  [73/125] TREET: unresolved
-  [74/125] KOIL: unresolved
-  [75/125] SHCM: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [76/125] ARCTM: unresolved
-  [77/125] PSO: unresolved
-  [78/125] KOHE: unresolved
-  [79/125] TREET: unresolved
-  [80/125] FTMM: unresolved
-INFO: 80/125 processed -- 3 via text, 11 via vision
-  [81/125] IREIT: unresolved
-  [82/125] TREET: unresolved
-  [83/125] IMAGE: unresolved
-  [84/125] TSMF: unresolved
-  [85/125] FTSM: unresolved
-  [86/125] TBL: unresolved
-  [87/125] WASL: unresolved
-WARNING: https://dps.psx.com.pk/download/document/289753.pdf fetch failed (attempt 1/3): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')). Retrying in 1s...
-  [88/125] CNERGY: unresolved
-  [89/125] ISIL: unresolved
-  [90/125] SHDT: unresolved
-  [91/125] BECO: unresolved
-  [92/125] SPL: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [93/125] GIL: unresolved
-  [94/125] SGABL: unresolved
-  [95/125] BFMOD: unresolved
-  [96/125] IDRT: unresolved
-  [97/125] FFL: unresolved
-  [98/125] BBFL: unresolved
-  [99/125] HAFL: unresolved
-  [100/125] BTL: unresolved
-INFO: 100/125 processed -- 3 via text, 11 via vision
-  [101/125] FASM: unresolved
-  [102/125] BHAT: unresolved
-  [103/125] ELCM: unresolved
-  [104/125] ADMM: unresolved
-  [105/125] GIL: unresolved
-  [106/125] PRWM: unresolved
-  [107/125] ORM: unresolved
-  [108/125] PGLC: unresolved
-  [109/125] STML: unresolved
-  [110/125] HAFL: unresolved
-  [111/125] IMS: unresolved
-  [112/125] SOYASUP: unresolved
-  [113/125] DINT: unresolved
-  [114/125] MUGHAL: unresolved
-  [115/125] CSAP: unresolved
-WARNING: Gemini call failed (attempt 1/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 1s...
-  [116/125] NCL: unresolved
-  [117/125] GEMMEL: unresolved
-  [118/125] KOHC: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-WARNING: Gemini call failed (attempt 2/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 2s...
-  [119/125] PTL: unresolved
-  [120/125] SARC: unresolved
-INFO: 120/125 processed -- 3 via text, 11 via vision
-  [121/125] MFFL: unresolved
-  [122/125] LOADS: unresolved
-WARNING: Gemini call failed (attempt 1/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 1s...
-  [123/125] APL: unresolved
-  [124/125] 786: unresolved
-  [125/125] ITANZ: unresolved
+  [116/119] LOADS: unresolved
+  [117/119] APL: unresolved
+  [118/119] 786: unresolved
+  [119/119] ITANZ: unresolved
 
-DONE: 14/125 resolved this run (3 via text, 11 via vision), 1756 total events now show real scheduled dates, written to events_merged.json
-OK    Meeting date extraction (text + vision OCR) (2262s)
+DONE: 8/119 resolved this run (1 via text, 7 via vision), 1764 total events now show real scheduled dates, written to events_merged.json
+OK    Meeting date extraction (text + vision OCR) (1381s)
 
 ============================================================
 RUNNING: Sentiment classification
 ============================================================
-INFO: 3734 already cached, 0 rule-classified, 3305 skipped (no sentiment applicable), 43 need a Gemini call
+INFO: 3777 already cached, 0 rule-classified, 3318 skipped (no sentiment applicable), 34 need a Gemini call
 INFO: classifying batch 1/3 (15 events)...
 INFO: classifying batch 2/3 (15 events)...
 WARNING: Gemini call failed (attempt 1/3): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60). Retrying in 1s...
-INFO: classifying batch 3/3 (13 events)...
+INFO: classifying batch 3/3 (4 events)...
 
-DONE: 3777/7082 events now have sentiment, written to events_merged.json
-OK    Sentiment classification (91s)
+DONE: 3811/7129 events now have sentiment, written to events_merged.json
+OK    Sentiment classification (75s)
 
 ============================================================
 RUNNING: Fetch company domains
 ============================================================
-INFO: 552 symbols total, 552 already cached, 0 to fetch
+INFO: 554 symbols total, 554 already cached, 0 to fetch
 
 DONE: 510/561 symbols have a resolved website domain, written to company_domains_cache.json
 OK    Fetch company domains (0s)
@@ -632,18 +612,17 @@ OK    Fetch company domains (0s)
 ============================================================
 RUNNING: Attach company logos
 ============================================================
-DONE: logo_url attached to 5724 events, written to events_merged.json
+DONE: logo_url attached to 5764 events, written to events_merged.json
 OK    Attach company logos (0s)
 
 ============================================================
 RUNNING: Fetch EPS data
 ============================================================
-INFO: 552 symbols total, 0 not due, 552 to fetch or retry
+INFO: 554 symbols total, 505 not due, 49 to fetch or retry
 WARNING: ABL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 1s...
 WARNING: ABL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 2s...
 WARNING: ABL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ABL-FUNDS. Retrying in 4s...
 WARNING: giving up on ABL-FUNDS after 3 attempts
-INFO: 25/552 processed, 23 refreshed successfully, 2 unsuccessful
 WARNING: AKD-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 1s...
 WARNING: AKD-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 2s...
 WARNING: AKD-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/AKD-FUNDS. Retrying in 4s...
@@ -656,7 +635,6 @@ WARNING: ALHAML-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Ser
 WARNING: ALHAML-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 2s...
 WARNING: ALHAML-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ALHAML-FUNDS. Retrying in 4s...
 WARNING: giving up on ALHAML-FUNDS after 3 attempts
-INFO: 50/552 processed, 45 refreshed successfully, 5 unsuccessful
 WARNING: ATLAS-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 1s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 2s...
 WARNING: ATLAS-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/ATLAS-FUNDS. Retrying in 4s...
@@ -677,7 +655,6 @@ WARNING: BAHLTFC9 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: BAHLTFC9 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 2s...
 WARNING: BAHLTFC9 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BAHLTFC9. Retrying in 4s...
 WARNING: giving up on BAHLTFC9 after 3 attempts
-INFO: 75/552 processed, 63 refreshed successfully, 12 unsuccessful
 WARNING: BIPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 1s...
 WARNING: BIPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 2s...
 WARNING: BIPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC. Retrying in 4s...
@@ -686,16 +663,10 @@ WARNING: BIPLSC2 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: BIPLSC2 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 2s...
 WARNING: BIPLSC2 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/BIPLSC2. Retrying in 4s...
 WARNING: giving up on BIPLSC2 after 3 attempts
-INFO: 100/552 processed, 86 refreshed successfully, 14 unsuccessful
-INFO: 125/552 processed, 111 refreshed successfully, 14 unsuccessful
-INFO: 150/552 processed, 136 refreshed successfully, 14 unsuccessful
 WARNING: FAYSAL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 1s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 2s...
 WARNING: FAYSAL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/FAYSAL-FUNDS. Retrying in 4s...
 WARNING: giving up on FAYSAL-FUNDS after 3 attempts
-INFO: 175/552 processed, 160 refreshed successfully, 15 unsuccessful
-INFO: 200/552 processed, 185 refreshed successfully, 15 unsuccessful
-INFO: 225/552 processed, 210 refreshed successfully, 15 unsuccessful
 WARNING: HBL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 1s...
 WARNING: HBL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 2s...
 WARNING: HBL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBL-FUNDS. Retrying in 4s...
@@ -708,7 +679,6 @@ WARNING: HBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: HBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 2s...
 WARNING: HBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/HBLTFC3. Retrying in 4s...
 WARNING: giving up on HBLTFC3 after 3 attempts
-INFO: 250/552 processed, 232 refreshed successfully, 18 unsuccessful
 WARNING: JSBLTFC2 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC2. Retrying in 1s...
 WARNING: JSBLTFC2 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC2. Retrying in 2s...
 WARNING: JSBLTFC2 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC2. Retrying in 4s...
@@ -717,7 +687,6 @@ WARNING: JSBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: JSBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 2s...
 WARNING: JSBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC3. Retrying in 4s...
 WARNING: giving up on JSBLTFC3 after 3 attempts
-INFO: 275/552 processed, 255 refreshed successfully, 20 unsuccessful
 WARNING: JSBLTFC4 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC4. Retrying in 1s...
 WARNING: JSBLTFC4 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC4. Retrying in 2s...
 WARNING: JSBLTFC4 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSBLTFC4. Retrying in 4s...
@@ -726,11 +695,11 @@ WARNING: JSIL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Serve
 WARNING: JSIL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 2s...
 WARNING: JSIL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/JSIL-FUNDS. Retrying in 4s...
 WARNING: giving up on JSIL-FUNDS after 3 attempts
+INFO: 25/49 processed, 1 refreshed successfully, 24 unsuccessful
 WARNING: KFGB1 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 1s...
 WARNING: KFGB1 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 2s...
 WARNING: KFGB1 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/KFGB1. Retrying in 4s...
 WARNING: giving up on KFGB1 after 3 attempts
-INFO: 300/552 processed, 274 refreshed successfully, 26 unsuccessful
 WARNING: MCBIM-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 1s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 2s...
 WARNING: MCBIM-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MCBIM-FUNDS. Retrying in 4s...
@@ -739,7 +708,6 @@ WARNING: MEEZAN-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Ser
 WARNING: MEEZAN-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MEEZAN-FUNDS. Retrying in 2s...
 WARNING: MEEZAN-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MEEZAN-FUNDS. Retrying in 4s...
 WARNING: giving up on MEEZAN-FUNDS after 3 attempts
-INFO: 325/552 processed, 297 refreshed successfully, 28 unsuccessful
 WARNING: MMBLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 1s...
 WARNING: MMBLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 2s...
 WARNING: MMBLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/MMBLTFC. Retrying in 4s...
@@ -748,7 +716,6 @@ WARNING: NBP-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server
 WARNING: NBP-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 2s...
 WARNING: NBP-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NBP-FUNDS. Retrying in 4s...
 WARNING: giving up on NBP-FUNDS after 3 attempts
-INFO: 350/552 processed, 316 refreshed successfully, 34 unsuccessful
 WARNING: NIT-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 1s...
 WARNING: NIT-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 2s...
 WARNING: NIT-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/NIT-FUNDS. Retrying in 4s...
@@ -757,14 +724,10 @@ WARNING: OPENFUND fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: OPENFUND fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 2s...
 WARNING: OPENFUND fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/OPENFUND. Retrying in 4s...
 WARNING: giving up on OPENFUND after 3 attempts
-INFO: 375/552 processed, 338 refreshed successfully, 37 unsuccessful
 WARNING: PFSLTFC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 1s...
 WARNING: PFSLTFC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 2s...
 WARNING: PFSLTFC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/PFSLTFC. Retrying in 4s...
 WARNING: giving up on PFSLTFC after 3 attempts
-INFO: 400/552 processed, 362 refreshed successfully, 38 unsuccessful
-INFO: 425/552 processed, 387 refreshed successfully, 38 unsuccessful
-INFO: 450/552 processed, 412 refreshed successfully, 38 unsuccessful
 WARNING: SNBLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 1s...
 WARNING: SNBLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 2s...
 WARNING: SNBLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC3. Retrying in 4s...
@@ -773,8 +736,6 @@ WARNING: SNBLTFC4 fetch failed (attempt 1/3): 500 Server Error: Internal Server 
 WARNING: SNBLTFC4 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 2s...
 WARNING: SNBLTFC4 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/SNBLTFC4. Retrying in 4s...
 WARNING: giving up on SNBLTFC4 after 3 attempts
-INFO: 475/552 processed, 435 refreshed successfully, 40 unsuccessful
-INFO: 500/552 processed, 459 refreshed successfully, 41 unsuccessful
 WARNING: TPLSC fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 1s...
 WARNING: TPLSC fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 2s...
 WARNING: TPLSC fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLSC. Retrying in 4s...
@@ -783,7 +744,6 @@ WARNING: TPLTFC3 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: TPLTFC3 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLTFC3. Retrying in 2s...
 WARNING: TPLTFC3 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/TPLTFC3. Retrying in 4s...
 WARNING: giving up on TPLTFC3 after 3 attempts
-INFO: 525/552 processed, 481 refreshed successfully, 44 unsuccessful
 WARNING: UBL-FUNDS fetch failed (attempt 1/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBL-FUNDS. Retrying in 1s...
 WARNING: UBL-FUNDS fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBL-FUNDS. Retrying in 2s...
 WARNING: UBL-FUNDS fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBL-FUNDS. Retrying in 4s...
@@ -792,21 +752,20 @@ WARNING: UBLTFC5 fetch failed (attempt 1/3): 500 Server Error: Internal Server E
 WARNING: UBLTFC5 fetch failed (attempt 2/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 2s...
 WARNING: UBLTFC5 fetch failed (attempt 3/3): 500 Server Error: Internal Server Error for url: https://pkdata.afireseeker.workers.dev/company/UBLTFC5. Retrying in 4s...
 WARNING: giving up on UBLTFC5 after 3 attempts
-INFO: 550/552 processed, 503 refreshed successfully, 47 unsuccessful
 
-DONE: 511/561 symbols have EPS data. 505 refreshed successfully; 47 unsuccessful. Written to eps_data_cache.json
-OK    Fetch EPS data (1313s)
+DONE: 511/561 symbols have EPS data. 2 refreshed successfully; 47 unsuccessful. Written to eps_data_cache.json
+OK    Fetch EPS data (412s)
 
 ============================================================
 RUNNING: Attach EPS data
 ============================================================
-DONE: EPS data attached to 1338 results events, written to events_merged.json
+DONE: EPS data attached to 1343 results events, written to events_merged.json
 OK    Attach EPS data (0s)
 
 ============================================================
 RUNNING: Attach Shariah compliance
 ============================================================
-DONE: shariah_compliant attached to 5700 events, written to events_merged.json
+DONE: shariah_compliant attached to 5740 events, written to events_merged.json
 INFO: 53 symbols in your events had no match in the compliance list (funds/ETFs/ ecomposites not covered by this notice, or symbols that have since changed): ['786', 'ABHI', 'ABL-FUNDS', 'AKD-FUNDS', 'ALFALAH-FUNDS', 'ALHAML-FUNDS', 'ASLCPS', 'ASLPS', 'ATLAS-FUNDS', 'AWT-FUNDS', 'BAFLTFC6', 'BAHLTFC10', 'BAHLTFC9', 'BIPLSC', 'BIPLSC2']...
 OK    Attach Shariah compliance (0s)
 
@@ -821,7 +780,7 @@ INFO: BPM6 {'current_account': {'2025-11-30': 16.0, '2026-10-31': 65.0, '2026-11
 DONE: 0 values added or revised
 WARNING: CPI 2026-10: press release not found
 WARNING: MPC 2026-12-14: statement not found
-OK    Fetch macro values from SBP and PBS (26s)
+OK    Fetch macro values from SBP and PBS (21s)
 
 ============================================================
 RUNNING: Attach macro values (SBP/PBS first, FinHisaab fallback)
@@ -843,7 +802,7 @@ INFO: gemini-3.5-flash-lite HTTP 429, trying the next model
 INFO: gemini-3.1-flash-lite HTTP 429, trying the next model
 INFO: pbs-cpi_monthly-2027-01-02: None (0 sources) -> None
 DONE: 1 CPI/MPC events in the next 10 days, 0 carry a broker expectation
-OK    Broker expectations for CPI and MPC (6s)
+OK    Broker expectations for CPI and MPC (5s)
 
 ============================================================
 RUNNING: Confirm SBP FX reserves (real values)
@@ -858,11 +817,11 @@ OK    Confirm SBP FX reserves (real values) (4s)
 ============================================================
 RUNNING: Export upcoming.json for the portfolio tracker
 ============================================================
-DONE: 198 events (42 company, 156 macro) written to upcoming.json
+DONE: 209 events (53 company, 156 macro) written to upcoming.json
 OK    Export upcoming.json for the portfolio tracker (0s)
 
 ============================================================
-PIPELINE SUMMARY (65.4 min total)
+PIPELINE SUMMARY (35.0 min total)
 ============================================================
   OK    sbp
   OK    pbs
