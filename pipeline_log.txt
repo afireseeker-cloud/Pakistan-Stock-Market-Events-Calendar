@@ -363,7 +363,7 @@ INFO: 23/50 rows unclassified (expected -- most PSX announcements are disclosure
 INFO: 17/36 rows unclassified (expected -- most PSX announcements are disclosure noise, not calendar events): ['Certified True Copy of Resolutions Passed in the E', 'New Appointment CFO', 'New Appointment']
 
 DONE: 6101 unique events written to events_psx_announcements.jsonl (78 duplicates dropped)
-OK    PSX announcements (164s)
+OK    PSX announcements (157s)
 
 ============================================================
 RUNNING: PSX notices
@@ -393,7 +393,7 @@ INFO: page 5 (offset=200): 29 rows
 INFO: 1 IPO-related notices found: [('2026-12-09', 'ipo_listing', 'LISTING OF JS KSE100 EXCHANGE TRADED FUND')]
 
 DONE: 579 unique events written to events_psx_notices.jsonl (3 duplicates dropped)
-OK    PSX notices (15s)
+OK    PSX notices (16s)
 
 ============================================================
 RUNNING: PSX payouts
@@ -409,7 +409,7 @@ WARNING: skipped malformed payout row: time data '13/13/2025' does not match for
 INFO: 1/25 rows skipped as malformed
 
 DONE: 766 unique payout events written to events_psx_payouts.jsonl (4 duplicates dropped)
-OK    PSX payouts (32s)
+OK    PSX payouts (31s)
 
 ============================================================
 RUNNING: Merge all sources
@@ -448,154 +448,137 @@ OK    Merge all sources (0s)
 ============================================================
 RUNNING: Meeting date extraction (text + vision OCR)
 ============================================================
-INFO: 119 events eligible (6765 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
-  [1/119] GGL: unresolved
-  [2/119] LEUL: unresolved
-  [3/119] BAFS: unresolved
-  [4/119] BML: vision
-  [5/119] NGLEL: vision
-  [6/119] UPFL: vision
-  [7/119] UBL: text
-  [8/119] FIBLM: text
-  [9/119] HWQS: unresolved
-  [10/119] SFAT: unresolved
+INFO: 113 events eligible (6771 already cached, wrong type, or no PDF). Vision fallback: ON (Gemini)
+  [1/113] GGL: unresolved
+  [2/113] LEUL: unresolved
+  [3/113] BAFS: unresolved
+  [4/113] HWQS: unresolved
+  [5/113] SFAT: unresolved
+  [6/113] WAHDAT: unresolved
+  [7/113] FEM: unresolved
+  [8/113] TSPL: unresolved
+  [9/113] SBL: unresolved
+  [10/113] TELE: unresolved
+  [11/113] CHBL: unresolved
+  [12/113] SSGC: unresolved
+  [13/113] CTM: unresolved
+  [14/113] ASIC: unresolved
+  [15/113] LSEFSL: unresolved
+  [16/113] LSECL: unresolved
+  [17/113] SHJS: unresolved
+  [18/113] QUET: unresolved
+  [19/113] IML: unresolved
+  [20/113] SYS: unresolved
+INFO: 20/113 processed -- 0 via text, 0 via vision
+  [21/113] ENGROH: unresolved
+  [22/113] GLOT: unresolved
+  [23/113] MCBIM: unresolved
+  [24/113] CPHL: unresolved
+  [25/113] ASTM: unresolved
+  [26/113] DSL: unresolved
+  [27/113] JATM: unresolved
+  [28/113] EXIDE: unresolved
+  [29/113] SBL: unresolved
+  [30/113] YOUW: unresolved
+  [31/113] AKDSL: unresolved
 WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [11/119] WAHDAT: unresolved
-  [12/119] FEM: unresolved
-  [13/119] TSPL: unresolved
-  [14/119] SBL: unresolved
-  [15/119] TELE: unresolved
-  [16/119] CHBL: unresolved
-  [17/119] SSGC: unresolved
-  [18/119] CTM: unresolved
-  [19/119] ASIC: unresolved
-  [20/119] LSEFSL: unresolved
-INFO: 20/119 processed -- 2 via text, 3 via vision
-  [21/119] LSECL: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [22/119] SHJS: unresolved
-  [23/119] QUET: unresolved
-  [24/119] IML: unresolved
-  [25/119] SYS: unresolved
-  [26/119] ENGROH: unresolved
-  [27/119] GLOT: unresolved
-  [28/119] MCBIM: unresolved
-  [29/119] CPHL: unresolved
-  [30/119] ASTM: unresolved
-  [31/119] DSL: unresolved
-  [32/119] JATM: unresolved
-  [33/119] EXIDE: unresolved
-  [34/119] SBL: unresolved
-  [35/119] YOUW: unresolved
-  [36/119] AKDSL: unresolved
-  [37/119] ICCI: unresolved
-  [38/119] AHCL: unresolved
-  [39/119] ZAHID: unresolved
-  [40/119] CCM: unresolved
-INFO: 40/119 processed -- 2 via text, 3 via vision
-  [41/119] NNAR: unresolved
-  [42/119] SRR: unresolved
-  [43/119] GRR: unresolved
-  [44/119] DCR: unresolved
-  [45/119] PACE: unresolved
-  [46/119] ASTL: unresolved
-  [47/119] UDPL: unresolved
-  [48/119] LPGL: unresolved
-  [49/119] FCSC: unresolved
-  [50/119] CWHC: unresolved
-  [51/119] MDTL: unresolved
-  [52/119] FNEL: unresolved
-  [53/119] MSOT: unresolved
-  [54/119] AGHA: unresolved
-  [55/119] BUXL: unresolved
-  [56/119] KOSM: unresolved
-  [57/119] TOWL: unresolved
-  [58/119] BCL: unresolved
-  [59/119] PIBTL: unresolved
-  [60/119] PNSC: unresolved
-INFO: 60/119 processed -- 2 via text, 3 via vision
-  [61/119] INKL: unresolved
-  [62/119] UBDL: unresolved
-  [63/119] BFAGRO: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [64/119] ICL: unresolved
-  [65/119] NSRM: unresolved
-  [66/119] FTMM: unresolved
-  [67/119] TREET: unresolved
-  [68/119] KOIL: unresolved
-  [69/119] SHCM: unresolved
-  [70/119] ARCTM: unresolved
-  [71/119] PSO: unresolved
-  [72/119] KOHE: unresolved
-  [73/119] TREET: unresolved
-  [74/119] FTMM: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [75/119] IREIT: unresolved
-  [76/119] TREET: unresolved
-  [77/119] IMAGE: unresolved
-  [78/119] TSMF: unresolved
-  [79/119] FTSM: unresolved
-  [80/119] TBL: unresolved
-INFO: 80/119 processed -- 2 via text, 3 via vision
-  [81/119] WASL: unresolved
-  [82/119] CNERGY: unresolved
-  [83/119] ISIL: unresolved
-  [84/119] SHDT: unresolved
-  [85/119] BECO: unresolved
-  [86/119] SPL: unresolved
-  [87/119] GIL: unresolved
-  [88/119] SGABL: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [89/119] BFMOD: unresolved
-  [90/119] IDRT: unresolved
-  [91/119] FFL: unresolved
-  [92/119] BBFL: unresolved
-  [93/119] HAFL: vision
-  [94/119] BTL: unresolved
-  [95/119] FASM: unresolved
-  [96/119] BHAT: unresolved
-  [97/119] ELCM: unresolved
-  [98/119] ADMM: unresolved
-  [99/119] GIL: unresolved
-  [100/119] PRWM: unresolved
-INFO: 100/119 processed -- 2 via text, 4 via vision
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [101/119] ORM: unresolved
-  [102/119] PGLC: unresolved
-  [103/119] STML: unresolved
-  [104/119] HAFL: unresolved
-  [105/119] IMS: unresolved
-  [106/119] SOYASUP: unresolved
-  [107/119] DINT: unresolved
-  [108/119] MUGHAL: unresolved
-  [109/119] CSAP: unresolved
-  [110/119] NCL: unresolved
-  [111/119] GEMMEL: unresolved
-  [112/119] KOHC: unresolved
-  [113/119] PTL: unresolved
-  [114/119] SARC: unresolved
-  [115/119] MFFL: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [116/119] LOADS: unresolved
-  [117/119] APL: unresolved
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
-  [118/119] 786: unresolved
-  [119/119] ITANZ: unresolved
+  [32/113] ICCI: unresolved
+  [33/113] AHCL: unresolved
+  [34/113] ZAHID: unresolved
+  [35/113] CCM: unresolved
+  [36/113] NNAR: unresolved
+  [37/113] SRR: unresolved
+  [38/113] GRR: unresolved
+  [39/113] DCR: unresolved
+  [40/113] PACE: unresolved
+INFO: 40/113 processed -- 0 via text, 0 via vision
+  [41/113] ASTL: unresolved
+  [42/113] UDPL: unresolved
+  [43/113] LPGL: unresolved
+  [44/113] FCSC: unresolved
+  [45/113] CWHC: unresolved
+  [46/113] MDTL: unresolved
+  [47/113] FNEL: unresolved
+  [48/113] MSOT: unresolved
+  [49/113] AGHA: unresolved
+  [50/113] BUXL: unresolved
+  [51/113] KOSM: unresolved
+  [52/113] TOWL: unresolved
+  [53/113] BCL: unresolved
+  [54/113] PIBTL: unresolved
+  [55/113] PNSC: unresolved
+  [56/113] INKL: unresolved
+  [57/113] UBDL: unresolved
+  [58/113] BFAGRO: unresolved
+  [59/113] ICL: unresolved
+  [60/113] NSRM: unresolved
+INFO: 60/113 processed -- 0 via text, 0 via vision
+  [61/113] FTMM: unresolved
+  [62/113] TREET: unresolved
+  [63/113] KOIL: unresolved
+  [64/113] SHCM: unresolved
+  [65/113] ARCTM: unresolved
+  [66/113] PSO: unresolved
+  [67/113] KOHE: unresolved
+  [68/113] TREET: unresolved
+  [69/113] FTMM: unresolved
+  [70/113] IREIT: unresolved
+  [71/113] TREET: unresolved
+  [72/113] IMAGE: unresolved
+  [73/113] TSMF: unresolved
+  [74/113] FTSM: unresolved
+  [75/113] TBL: unresolved
+  [76/113] WASL: unresolved
+  [77/113] CNERGY: unresolved
+  [78/113] ISIL: unresolved
+  [79/113] SHDT: unresolved
+  [80/113] BECO: unresolved
+INFO: 80/113 processed -- 0 via text, 0 via vision
+  [81/113] SPL: unresolved
+  [82/113] GIL: unresolved
+  [83/113] SGABL: unresolved
+  [84/113] BFMOD: unresolved
+  [85/113] IDRT: unresolved
+  [86/113] FFL: unresolved
+  [87/113] BBFL: unresolved
+  [88/113] BTL: unresolved
+  [89/113] FASM: unresolved
+  [90/113] BHAT: unresolved
+  [91/113] ELCM: unresolved
+  [92/113] ADMM: unresolved
+  [93/113] GIL: unresolved
+  [94/113] PRWM: unresolved
+  [95/113] ORM: unresolved
+  [96/113] PGLC: unresolved
+  [97/113] STML: unresolved
+  [98/113] HAFL: unresolved
+  [99/113] IMS: unresolved
+  [100/113] SOYASUP: unresolved
+INFO: 100/113 processed -- 0 via text, 0 via vision
+  [101/113] DINT: unresolved
+  [102/113] MUGHAL: unresolved
+  [103/113] CSAP: unresolved
+  [104/113] NCL: unresolved
+  [105/113] GEMMEL: unresolved
+  [106/113] KOHC: unresolved
+  [107/113] PTL: unresolved
+  [108/113] SARC: unresolved
+  [109/113] MFFL: unresolved
+  [110/113] LOADS: unresolved
+  [111/113] APL: unresolved
+  [112/113] 786: unresolved
+  [113/113] ITANZ: unresolved
 
-DONE: 6/119 resolved this run (2 via text, 4 via vision), 1720 total events now show real scheduled dates, written to events_merged.json
-OK    Meeting date extraction (text + vision OCR) (1330s)
+DONE: 0/113 resolved this run (0 via text, 0 via vision), 1720 total events now show real scheduled dates, written to events_merged.json
+OK    Meeting date extraction (text + vision OCR) (1188s)
 
 ============================================================
 RUNNING: Sentiment classification
 ============================================================
-INFO: 3613 already cached, 0 rule-classified, 3239 skipped (no sentiment applicable), 32 need a Gemini call
-INFO: classifying batch 1/3 (15 events)...
-INFO: classifying batch 2/3 (15 events)...
-INFO: classifying batch 3/3 (2 events)...
-WARNING: Gemini call failed (attempt 1/3): 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent. Retrying in 1s...
+INFO: 3645 already cached, 0 rule-classified, 3239 skipped (no sentiment applicable), 0 need a Gemini call
 
 DONE: 3645/6884 events now have sentiment, written to events_merged.json
-OK    Sentiment classification (15s)
+OK    Sentiment classification (0s)
 
 ============================================================
 RUNNING: Fetch company domains
@@ -750,7 +733,7 @@ WARNING: UBLTFC5 fetch failed (attempt 3/3): 500 Server Error: Internal Server E
 WARNING: giving up on UBLTFC5 after 3 attempts
 
 DONE: 512/562 symbols have EPS data. 0 refreshed successfully; 45 unsuccessful. Written to eps_data_cache.json
-OK    Fetch EPS data (570s)
+OK    Fetch EPS data (565s)
 
 ============================================================
 RUNNING: Attach EPS data
@@ -773,8 +756,8 @@ INFO: BPM6 {'current_account': {'2025-11-30': 16.0, '2026-10-31': 65.0, '2026-11
   current_account  7 values, latest ('2026-11-30', -158.0)
   cpi_yoy          5 values, latest ('2026-11', 9.74)
   policy_rate      4 values, latest ('2026-12-14', 12.0)
-DONE: 2 values added or revised
-OK    Fetch macro values from SBP and PBS (50s)
+DONE: 0 values added or revised
+OK    Fetch macro values from SBP and PBS (2s)
 
 ============================================================
 RUNNING: Attach macro values (SBP/PBS first, FinHisaab fallback)
@@ -788,8 +771,15 @@ OK    Attach macro values (SBP/PBS first, FinHisaab fallback) (0s)
 ============================================================
 RUNNING: Broker expectations for CPI and MPC
 ============================================================
+INFO: gemini-3.5-flash HTTP 429, trying the next model
+INFO: gemini-3.6-flash HTTP 429, trying the next model
+INFO: gemini-3-flash HTTP 404, trying the next model
+INFO: gemini-2.5-flash HTTP 404, trying the next model
+INFO: gemini-3.5-flash-lite HTTP 429, trying the next model
+INFO: gemini-3.1-flash-lite HTTP 429, trying the next model
+INFO: pbs-cpi_monthly-2027-01-02: None (0 sources) -> None
 DONE: 1 CPI/MPC events in the next 10 days, 0 carry a broker expectation
-OK    Broker expectations for CPI and MPC (0s)
+OK    Broker expectations for CPI and MPC (5s)
 
 ============================================================
 RUNNING: Confirm SBP FX reserves (real values)
@@ -799,7 +789,7 @@ INFO: no prior week in history yet -- this is either the first run, or last week
 INFO: confirmed event for 2026-12-24
 
 DONE: written to events_merged.json
-OK    Confirm SBP FX reserves (real values) (4s)
+OK    Confirm SBP FX reserves (real values) (5s)
 
 ============================================================
 RUNNING: Export upcoming.json for the portfolio tracker
@@ -808,7 +798,7 @@ DONE: 213 events (55 company, 158 macro) written to upcoming.json
 OK    Export upcoming.json for the portfolio tracker (0s)
 
 ============================================================
-PIPELINE SUMMARY (36.4 min total)
+PIPELINE SUMMARY (32.8 min total)
 ============================================================
   OK    sbp
   OK    pbs
