@@ -14,6 +14,8 @@ challenge that blocks GitHub Actions, but its PDFs and Excel files don't):
                      macro_values.json, which travels on gh-pages between runs)
     cpi_yoy          PBS CPI press release PDF for each released month
                      https://www.pbs.gov.pk/wp-content/uploads/2020/07/Press-Release-<Month>-<YYYY>.pdf
+                     or, when PBS posts no press release (October 2026), the
+                     same month's Monthly-Review-<Month><YYYY>.pdf
     policy_rate      SBP Monetary Policy Statement PDF for each past MPC
                      meeting on the calendar (the rate stated in its first
                      paragraph, whether held, cut or raised)
@@ -149,6 +151,31 @@ def cpi_urls(y: int, m: int) -> list[str]:
     return [PBS_DIR + n for n in names]
 
 
+def review_urls(y: int, m: int) -> list[str]:
+    full = calendar.month_name[m]
+    return [PBS_DIR + n for n in (f"Monthly-Review-{full}{y}.pdf", f"Monthly-Review-{full}-{y}.pdf",
+                                  f"Monthly-Review-{full}-{y}-1.pdf", f"Monthly_Review_{full}_{y}.pdf")]
+
+
+def parse_review(text: str, y: int, m: int) -> float | None:
+    """National CPI YoY from PBS's Monthly Review. "Inflation in Brief" gives it
+    to one decimal; the national CPI section repeats it to two. The two-decimal
+    figure is used only when it rounds to the headline one."""
+    text, full = " ".join(text.split()), calendar.month_name[m]
+    head = re.search(r"CPI inflation General,? (increased|decreased) by (\d+(?:\.\d+)?)\s*% on "
+                     rf"year-on-year basis in {full},? {y}\b", text, re.I)
+    if not head:
+        return None
+    value = float(head.group(2))
+    for mm in re.finditer(r"\b(increased|decreased) by (\d+\.\d{2})\s*% over (?:the )?corresponding "
+                          rf"month of (?:the )?last year,? i\.e\.?,? {full},? {y - 1}\b", text, re.I):
+        same_way = mm.group(1).lower() == head.group(1).lower()
+        if same_way and abs(float(mm.group(2)) - value) <= 0.051:
+            value = float(mm.group(2))
+            break
+    return -value if head.group(1).lower() == "decreased" else value
+
+
 def fetch_cpi(y: int, m: int) -> tuple[float, str] | None:
     for url in cpi_urls(y, m):
         r = get(url)
@@ -161,6 +188,13 @@ def fetch_cpi(y: int, m: int) -> tuple[float, str] | None:
         mm = CPI_YOY_RE.search(text)
         if mm:
             return float(mm.group(1)), url
+    for url in review_urls(y, m):
+        r = get(url)
+        if not is_pdf(r):
+            continue
+        v = parse_review(pdf_text(r.content, 10), y, m)
+        if v is not None:
+            return v, url
     return None
 
 
@@ -183,6 +217,12 @@ def mps_urls(d: date) -> list[str]:
         name = f"MPS-{v}-{d.year}-Eng.pdf"
         urls += [f"{SBP}assets/document/publications/{name}",
                  f"{SBP}m_policy/{d.year}/{name}"]
+    # names with the meeting day in them, first seen for 14 December 2026
+    # (MPS-14-Dec-2026.pdf)
+    for v in variants:
+        for stem in (f"MPS-{d.day}-{v}-{d.year}", f"MPS-{v}-{d.day}-{d.year}", f"MPS-{v}-{d.year}"):
+            urls += [f"{SBP}assets/document/publications/{stem}{end}.pdf"
+                     for end in ("", "-Eng") if f"{stem}{end}" != f"MPS-{v}-{d.year}-Eng"]
     return urls
 
 
@@ -311,7 +351,8 @@ def main():
     print(f"DONE: {changed} values added or revised", file=sys.stderr)
     for f_ in failures:
         print(f"WARNING: {f_}", file=sys.stderr)
-    # a missing source is not fatal: FinHisaab fills the gap and the next run retries
+    # a missing source is not fatal here: the next run retries, and
+    # check_macro_values.py fails the run (after publishing) if a value is overdue
 
 
 if __name__ == "__main__":

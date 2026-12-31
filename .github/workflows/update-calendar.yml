@@ -111,3 +111,8 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./_site
           publish_branch: gh-pages
+
+      # Last on purpose: the calendar is already published. A failed run is
+      # what makes GitHub send an email.
+      - name: Check that no published macro figure is missing
+        run: python check_macro_values.py events_merged.json

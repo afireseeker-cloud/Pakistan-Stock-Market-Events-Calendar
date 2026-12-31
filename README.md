@@ -13,7 +13,7 @@ A calendar tracker for Pakistan Stock Exchange events — monetary policy, infla
 | PSX company announcements (via the pkdata relay) | `fetch_psx_announcements.py` + `parse_announcements.py` | Board meetings, results, AGMs, disclosures — classified from free-text titles |
 | PSX payouts | `fetch_psx_payouts.py` + `parse_payouts.py` | Dividends, book closures, computed ex-dates and last-buy-dates |
 | PSX notices | `fetch_psx_announcements.py --type E` + `parse_psx_notices.py` | IPOs (subscription, book building, prospectus, listing), delistings, trading halts |
-| SBP and PBS values | `fetch_macro_values.py` | Actual and prior values: remittances and current account (SBP BPM6 workbook), CPI YoY (PBS press release), policy rate (SBP monetary policy statement) |
+| SBP and PBS values | `fetch_macro_values.py` | Actual and prior values: remittances and current account (SBP BPM6 workbook), CPI YoY (PBS press release or Monthly Review), policy rate (SBP monetary policy statement) |
 | Broker expectations | `fetch_expectations.py` | Expected CPI YoY and policy rate for the next release or meeting within 10 days, from brokerage previews found with Gemini's Google Search grounding; blank unless a brokerage is named (cached in `expectations.json` on gh-pages) |
 | Portfolio tracker feed | `export_upcoming.py` | `upcoming.json` on gh-pages: upcoming company and macro events with last and expected values, read by the tracker's pkdata Worker for its Coming Up list |
 | FinHisaab (weekly fallback) | `ingest_finhisaab_announcements.py`, `data/finhisaab_values.json` | Fills company events and macro values the direct sources missed |
@@ -34,7 +34,7 @@ Both Gemini-based scripts need a free API key (no credit card) from https://aist
 
 ## Macro values (SBP and PBS, FinHisaab fallback)
 
-`fetch_macro_values.py` reads actual values straight from the source on every run: remittances and the current account from SBP's BPM6 summary workbook (`ecodata/Balancepayment_BPM6.xls`), CPI YoY from PBS's monthly press release PDF, and the policy rate from SBP's Monetary Policy Statement PDF for each past MPC meeting. SBP's HTML pages block GitHub Actions behind a Cloudflare challenge, but these static files don't. Values build up in `macro_values.json`, which travels on `gh-pages` between runs like the other caches.
+`fetch_macro_values.py` reads actual values straight from the source on every run: remittances and the current account from SBP's BPM6 summary workbook (`ecodata/Balancepayment_BPM6.xls`), CPI YoY from PBS's monthly press release PDF (or its Monthly Review PDF when there is no press release), and the policy rate from SBP's Monetary Policy Statement PDF for each past MPC meeting. SBP's HTML pages block GitHub Actions behind a Cloudflare challenge, but these static files don't. Values build up in `macro_values.json`, which travels on `gh-pages` between runs like the other caches. After publishing, `check_macro_values.py` fails the run if a past CPI, MPC, remittances or current account event still has no value, so a renamed file at the source gets noticed.
 
 FinHisaab is the fallback. A scheduled Claude task reads it through the FinHisaab connector once a week and commits `data/finhisaab_values.json`. `attach_finhisaab_values.py` applies both files; for the same period the SBP/PBS value wins. Weekly FX reserves still use `fetch_sbp_fx_reserves.py`; SPI events carry release dates only. `fetch_sbp_remittances.py` and `fetch_sbp_current_account.py` are no longer run.
 
