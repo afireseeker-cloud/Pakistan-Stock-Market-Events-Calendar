@@ -47,7 +47,7 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-12-31T00:09:12Z"
+      "last_sync": "2026-12-31T16:00:41Z"
     },
     "current_account": {
       "unit": "USD million",
@@ -96,7 +96,7 @@
           "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.xls"
         }
       ],
-      "last_sync": "2026-12-31T00:09:12Z"
+      "last_sync": "2026-12-31T16:00:41Z"
     },
     "cpi_yoy": {
       "unit": "percent",
@@ -121,13 +121,19 @@
           "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Press-Release-September-2026.pdf"
         },
         {
+          "period": "2026-10",
+          "value": 9.61,
+          "source": "pbs",
+          "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Monthly-Review-October2026.pdf"
+        },
+        {
           "period": "2026-11",
           "value": 9.74,
           "source": "pbs",
           "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Press-Release-November-2026.pdf"
         }
       ],
-      "last_sync": "2026-12-02T16:51:14Z"
+      "last_sync": "2026-12-31T16:00:52Z"
     },
     "policy_rate": {
       "unit": "percent",
@@ -150,15 +156,18 @@
           "value": 12.0,
           "source": "sbp",
           "url": "https://www.sbp.org.pk/assets/document/publications/MPS-Oct-2026-Eng.pdf"
+        },
+        {
+          "period": "2026-12-14",
+          "value": 12.0,
+          "source": "sbp",
+          "url": "https://www.sbp.org.pk/assets/document/publications/MPS-14-Dec-2026.pdf"
         }
       ],
-      "last_sync": "2026-10-26T23:28:27Z"
+      "last_sync": "2026-12-31T16:01:29Z"
     }
   },
   "_about": "Macro values fetched directly from SBP and PBS by fetch_macro_values.py. attach_finhisaab_values.py prefers these over data/finhisaab_values.json.",
-  "generated_at": "2026-12-31T00:09:37Z",
-  "failures": [
-    "CPI 2026-10: press release not found",
-    "MPC 2026-12-14: statement not found"
-  ]
+  "generated_at": "2026-12-31T16:01:29Z",
+  "failures": []
 }
